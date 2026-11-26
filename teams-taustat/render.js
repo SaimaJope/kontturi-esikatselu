@@ -2,7 +2,7 @@
 const { chromium } = require('playwright');
 const path = require('path');
 
-const variants = { 1: 'vaalea', 2: 'kuulas', 3: 'syva-sininen' };
+const variants = { 1: 'vaalea', 2: 'kuulas', 3: 'syva-sininen', 4: 'musta', 5: 'abstrakti' };
 
 (async () => {
   const browser = await chromium.launch();
