@@ -5,7 +5,7 @@
 <header class="news-story-heading"><h1 id="news-title">{{ page.title }}</h1><p class="page-lead">{{ page.intro }}</p></header>
 {% if cover %}<figure class="news-article-figure"><img alt="{{ page.cover_alt }}" decoding="async" loading="eager" src="{{ cover.url }}" width="{{ cover.width }}" height="{{ cover.height }}"></figure>{% endif %}
 <div class="news-story-copy">{{ safe_body }}{% if page.author %}<p>Kirjoittaja: <a href="/{{ page.author.profile_slug }}.html">{{ page.author.name }}</a>, {{ page.author.role }}</p>{% endif %}
-<div class="news-article-source">{% if page.source_url %}<p>Lähde: <a href="{{ page.source_url }}">{% if "asianajotoimisto.com" in page.source_url %}Kontturi &amp; Co:n alkuperäinen uutinen{% else %}Alkuperäinen uutinen{% endif %}</a></p>{% endif %}<a class="text-link" href="/ajankohtaista.html">Takaisin uutisiin <svg aria-hidden="true" class="link-arrow" focusable="false" height="24" viewBox="0 0 24 24" width="24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div></div>
+<div class="news-article-source">{% if show_source %}<p>Lähde: <a href="{{ page.source_url }}">{% if "asianajotoimisto.com" in page.source_url %}Kontturi &amp; Co:n alkuperäinen uutinen{% else %}Alkuperäinen uutinen{% endif %}</a></p>{% endif %}<a class="text-link" href="/ajankohtaista.html">Takaisin uutisiin <svg aria-hidden="true" class="link-arrow" focusable="false" height="24" viewBox="0 0 24 24" width="24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div></div>
 </div>
 </article>
 </main>

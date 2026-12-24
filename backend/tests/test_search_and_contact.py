@@ -3,10 +3,11 @@ import json
 import re
 from io import StringIO
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 from bs4 import BeautifulSoup
 from django.core import mail
-from django.core.cache import cache
+from django.core.cache import cache, caches
 from django.core.management import call_command
 from django.test import Client, SimpleTestCase, TestCase, override_settings
 
@@ -14,6 +15,7 @@ from content.contact import TOPICS
 from content.models import ArticlePage, LegacyPage, Office
 from content.old_site import PARTNERS, SECTIONS, SERVICES
 from content.seo import opening_hours
+from content.views import server_error
 
 MESSAGE = {"topic": "perhe", "message": "Tarvitsen apua.\nMääräaika on perjantai.", "name": "Testi Henkilö", "email": "testi@example.com", "phone": "", "office": "jyvaskyla", "website": ""}
 SENDING = {"CONTACT_FORM_ENABLED": True, "CONTACT_RECIPIENT": "vastaanottaja@example.com"}
@@ -27,7 +29,7 @@ class OpeningHoursTests(SimpleTestCase):
 
 
 @override_settings(ALLOWED_HOSTS=["testserver"], WAGTAILADMIN_BASE_URL="https://kontturi.example.invalid")
-class PublicSiteTests(TestCase):
+class SiteCase(TestCase):
     @classmethod
     def setUpClass(cls):
         cls.media = TemporaryDirectory()
@@ -56,6 +58,9 @@ class PublicSiteTests(TestCase):
     def data(self, path):
         return json.loads(self.soup(path).select_one('script[type="application/ld+json"]').string)["@graph"]
 
+
+@override_settings(ALLOWED_HOSTS=["testserver"], WAGTAILADMIN_BASE_URL="https://kontturi.example.invalid")
+class PublicSiteTests(SiteCase):
     def test_offices_are_described_with_the_edited_details(self):
         Office.objects.filter(identifier="jyvaskyla").update(phone="020 111 2222", tel="+358201112222")
         offices = {item["address"]["addressLocality"]: item for item in self.data("/") if item["@type"] == "LegalService"}
@@ -147,3 +152,70 @@ class BrokenBackend:
 
     def send_messages(self, messages):
         raise ConnectionError("testi@example.com")
+
+
+@override_settings(ALLOWED_HOSTS=["testserver"], WAGTAILADMIN_BASE_URL="https://kontturi.example.invalid")
+class DeliveryTests(SiteCase):
+    """Speed, video for iPhones and error pages."""
+
+    def setUp(self):
+        super().setUp()
+        caches["pages"].clear()
+
+    def test_a_kept_page_changes_as_soon_as_something_is_published(self):
+        with override_settings(PAGE_CACHE_ENABLED=True):
+            self.assertNotContains(self.client.get("/hinnasto.html"), "020 999 8888")
+            with patch("content.models.LegacyPage.get_url", side_effect=AssertionError("built again")):
+                self.assertEqual(self.client.get("/hinnasto.html").status_code, 200)
+            Office.objects.filter(identifier="joensuu").update(phone="020 999 8888")
+            self.assertContains(self.client.get("/hinnasto.html"), "020 999 8888")
+            page = LegacyPage.objects.get(source_file="hinnasto.html")
+            texts = list(page.texts.all())
+            texts[0].value = "Julkaistu muutos"
+            page.texts = texts
+            page.save_revision()
+            self.assertNotContains(self.client.get("/hinnasto.html"), "Julkaistu muutos")
+            page.save_revision().publish()
+            self.assertContains(self.client.get("/hinnasto.html"), "Julkaistu muutos")
+
+    def test_the_form_token_of_one_visitor_is_never_given_to_another(self):
+        with override_settings(PAGE_CACHE_ENABLED=True, **SENDING):
+            tokens = {BeautifulSoup(Client().get("/yhteydenotto.html").content, "html.parser").select_one("#contact-form")["data-csrf"] for _ in range(3)}
+        self.assertEqual(len(tokens), 3)
+
+    def test_video_is_sent_in_parts(self):
+        url = "/assets/office-meeting.mp4"
+        whole = b"".join(self.client.get(url).streaming_content)
+        part = self.client.get(url, headers={"Range": "bytes=10-19"})
+        self.assertEqual((part.status_code, part.content, part["Content-Range"]), (206, whole[10:20], f"bytes 10-19/{len(whole)}"))
+        self.assertEqual(self.client.get(url, headers={"Range": "bytes=-5"}).content, whole[-5:])
+        self.assertEqual(self.client.get(url, headers={"Range": f"bytes={len(whole)}-"}).status_code, 416)
+        for wrong in ("bytes=5-1,7-9", "lines=1-2", "bytes=-", "bytes=a-b"):
+            self.assertEqual(self.client.get(url, headers={"Range": wrong}).status_code, 200, wrong)
+
+    def test_unchanged_files_are_not_sent_again(self):
+        first = self.client.get("/styles.css")
+        again = self.client.get("/styles.css", headers={"If-Modified-Since": first["Last-Modified"]})
+        self.assertEqual((again.status_code, again.content), (304, b""))
+
+    def test_text_is_compressed_but_the_admin_and_images_are_not(self):
+        encoding = {"Accept-Encoding": "gzip"}
+        self.assertEqual(self.client.get("/", headers=encoding).get("Content-Encoding"), "gzip")
+        self.assertIsNone(self.client.get("/account/login/", headers=encoding).get("Content-Encoding"))
+        self.assertIsNone(self.client.get("/assets/k-syva.jpg", headers=encoding).get("Content-Encoding"))
+
+    def test_error_pages_are_in_finnish(self):
+        missing = self.client.get("/ei-ole-olemassa")
+        self.assertContains(missing, "ei vienyt perille", status_code=404)
+        self.assertContains(missing, 'href="/palvelut.html"', status_code=404)
+        self.assertEqual(self.client.get("/ei-ole.php").content.decode(), "Tiedostoa ei löytynyt.")
+        with self.assertNumQueries(0):
+            failure = server_error(None)
+        self.assertEqual(failure.status_code, 500)
+        self.assertIn("ei juuri nyt vastaa", failure.content.decode())
+
+    def test_link_to_the_old_article_disappears_when_the_domain_moves_here(self):
+        article = ArticlePage.objects.filter(source_url__contains="asianajotoimisto.com").first()
+        self.assertContains(self.client.get(article.url), "alkuperäinen uutinen")
+        with override_settings(ALLOWED_HOSTS=["testserver", "www.asianajotoimisto.com"]):
+            self.assertNotContains(self.client.get(article.url), "alkuperäinen uutinen")

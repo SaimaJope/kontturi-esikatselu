@@ -3,9 +3,20 @@ import ipaddress
 from django.conf import settings
 from django.contrib.auth.views import redirect_to_login
 from django.http import HttpResponseForbidden, HttpResponsePermanentRedirect, HttpResponseRedirect
+from django.middleware.gzip import GZipMiddleware
 from django.urls import reverse
 
 from .auth import demo_password_login_enabled
+
+
+class CompressTextMiddleware(GZipMiddleware):
+    """Compress public text. Images and video are compressed already."""
+    TYPES = ("text/html", "text/css", "text/javascript", "application/xml", "image/svg+xml")
+
+    def process_response(self, request, response):
+        if request.path.startswith(("/admin", "/account/")) or not response.get("Content-Type", "").startswith(self.TYPES):
+            return response
+        return super().process_response(request, response)
 
 
 class LoopbackOnlyMiddleware:

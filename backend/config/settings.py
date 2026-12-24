@@ -97,6 +97,7 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
+    "config.middleware.CompressTextMiddleware",
     "config.middleware.SecurityHeadersMiddleware",
     "config.middleware.LoopbackOnlyMiddleware",
     "config.middleware.CanonicalHostMiddleware",
@@ -162,6 +163,13 @@ MEDIA_URL = "/media/"
 STORAGES = {
     "default": {"BACKEND": "django.core.files.storage.FileSystemStorage"},
     "staticfiles": {"BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage"},
+}
+# Finished public pages are kept in memory until something is published. Locally
+# they are always built again, so a change in a layout file is visible at once.
+PAGE_CACHE_ENABLED = not (LOCAL_DEMO or SHARED_DEMO)
+CACHES = {
+    "default": {"BACKEND": "django.core.cache.backends.locmem.LocMemCache", "LOCATION": "default"},
+    "pages": {"BACKEND": "django.core.cache.backends.locmem.LocMemCache", "LOCATION": "pages", "TIMEOUT": 24 * 3600, "OPTIONS": {"MAX_ENTRIES": 400}},
 }
 MEDIA_STORAGE = os.environ.get("MEDIA_STORAGE", "filesystem")
 if MEDIA_STORAGE not in {"filesystem", "s3"}:

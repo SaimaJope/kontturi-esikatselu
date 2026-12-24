@@ -7,11 +7,12 @@ import re
 from functools import lru_cache
 from hashlib import sha256
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 import nh3
 from bs4 import BeautifulSoup, Comment, NavigableString
 from django.conf import settings
+from django.core.cache import caches
 from django.core.paginator import Paginator
 from django.db.models import F
 from django.http import Http404
@@ -22,7 +23,7 @@ from wagtail.rich_text import expand_db_html
 from .contact import prepare_contact_form
 from .blocks import blocks_for
 from .seo import add_search_data
-from .demo import append_refresh_script, render_version
+from .demo import append_refresh_script, published_version, render_version
 
 GUIDE_FILE = "ensimmainen-yhteydenotto.html"
 ARTICLE_LAYOUT = "uutinen-katri-virtanen-lakimieheksi.html"
@@ -281,6 +282,27 @@ def render_news_list(soup, page, request):
         count.string = f"Sivu {pagination.number} / {pagination.paginator.num_pages}"
 
 
+def cached_page(render, page, request):
+    """Keep the finished page until any published content changes.
+
+    The key holds the same digest of public content as the demo refresh, so a
+    draft never shows and a publication is visible on the next request.
+    """
+    if not settings.PAGE_CACHE_ENABLED or getattr(request, "is_preview", False):
+        return render(page, request)
+    number = request.GET.get("page", "") if getattr(page, "source_file", "") == "ajankohtaista.html" else ""
+    if number and not re.fullmatch(r"\d{1,3}", number):
+        return render(page, request)
+    key = f"{published_version()}:{page.pk}:{number}"
+    html = caches["pages"].get(key)
+    if html is None:
+        html = render(page, request)
+        # The contact form carries a security token of one visitor.
+        if "data-csrf=" not in html:
+            caches["pages"].set(key, html)
+    return html
+
+
 def render_legacy(page, request=None):
     demo_version = render_version(request)
     soup = source_document(page.source_file)
@@ -309,15 +331,33 @@ def render_legacy(page, request=None):
     return str(soup)
 
 
+def shows_source(url):
+    """After the domain change the old address leads back to this same page."""
+    host = (urlsplit(url).hostname or "").removeprefix("www.")
+    own = {name.removeprefix("www.") for name in settings.ALLOWED_HOSTS}
+    return bool(url) and host not in own
+
+
 def render_article(page, request=None):
     demo_version = render_version(request)
     guide = page.legacy_file == GUIDE_FILE
     soup = source_document(GUIDE_FILE if guide else ARTICLE_LAYOUT)
-    markup = render_to_string("content/article_main.html" if guide else "content/news_main.html", {"page": page, "safe_body": mark_safe(sanitize_rich_text(page.body))})
+    markup = render_to_string("content/article_main.html" if guide else "content/news_main.html", {"page": page, "show_source": shows_source(page.source_url), "safe_body": mark_safe(sanitize_rich_text(page.body))})
     soup.main.replace_with(BeautifulSoup(markup, "html.parser"))
     apply_shared_content(soup)
     set_metadata(soup, page)
     add_search_data(soup, page)
     root_relative_assets(soup)
     append_refresh_script(soup, demo_version)
+    return str(soup)
+
+
+def render_failure():
+    """The page for a failure of the site, built from the layout file alone."""
+    soup = source_document("404.html")
+    soup.title.string = "Häiriö sivustolla · Kontturi & Co"
+    soup.select_one("main .eyebrow").string = "Häiriö"
+    soup.select_one("main h1").string = "Sivusto ei juuri nyt vastaa."
+    soup.select_one("main .page-lead").string = "Yritä hetken kuluttua uudelleen. Voit myös soittaa meille tai lähettää sähköpostia."
+    root_relative_assets(soup)
     return str(soup)

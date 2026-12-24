@@ -4,6 +4,7 @@ from django.http import Http404, HttpResponse, HttpResponsePermanentRedirect
 from django.shortcuts import get_object_or_404
 from django.views.decorators.http import require_safe
 from .models import ArticlePage, LegacyPage, Office, Person, SiteProfile
+from .rendering import cached_page, render_failure, render_legacy
 
 
 @require_safe
@@ -37,3 +38,26 @@ def site_data(request):
     response = HttpResponse(f"export const people = {encode(people)};\nexport const offices = {encode(offices)};\nexport const site = {encode(site)};\n", content_type="text/javascript; charset=utf-8")
     response["Cache-Control"] = "no-cache"
     return response
+
+
+def _plain_error(text, status):
+    return HttpResponse(text, status=status, content_type="text/plain; charset=utf-8")
+
+
+def not_found(request, exception=None):
+    """The firm's own page in Finnish. A missing file gets one line."""
+    if re.search(r"\.(?!html$)[a-zA-Z0-9]{1,6}$", request.path):
+        return _plain_error("Tiedostoa ei löytynyt.", 404)
+    try:
+        page = LegacyPage.objects.live().public().filter(source_file="404.html").first()
+        return HttpResponse(cached_page(render_legacy, page, request), status=404)
+    except Exception:
+        return _plain_error("Sivua ei löytynyt.", 404)
+
+
+def server_error(request):
+    """Must work without the database, which may be what has failed."""
+    try:
+        return HttpResponse(render_failure(), status=500)
+    except Exception:
+        return _plain_error("Sivustolla on häiriö. Yritä hetken kuluttua uudelleen.", 500)

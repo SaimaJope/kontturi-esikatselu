@@ -10,6 +10,9 @@ account_patterns = [path("account/login/", auth.login, name="login")] + [
     pattern for pattern in two_factor_urls[0] if getattr(pattern, "name", None) != "login"
 ]
 
+handler404 = "content.views.not_found"
+handler500 = "content.views.server_error"
+
 urlpatterns = [
     path("", include((account_patterns, "two_factor"))),
     path("admin/", include(wagtailadmin_urls)),

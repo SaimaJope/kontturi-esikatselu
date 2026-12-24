@@ -112,8 +112,8 @@ class LegacyPage(Page):
     url = property(get_url)
 
     def serve(self, request, *args, **kwargs):
-        from .rendering import render_legacy
-        return HttpResponse(render_legacy(self, request))
+        from .rendering import cached_page, render_legacy
+        return HttpResponse(cached_page(render_legacy, self, request))
 
 
 class LegacyText(Orderable):
@@ -192,8 +192,8 @@ class ArticlePage(Page):
     url = property(get_url)
 
     def serve(self, request, *args, **kwargs):
-        from .rendering import render_article
-        return HttpResponse(render_article(self, request))
+        from .rendering import cached_page, render_article
+        return HttpResponse(cached_page(render_article, self, request))
 
 
 class ImportedAsset(models.Model):

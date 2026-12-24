@@ -1,6 +1,6 @@
 # LTS application stack. requirements.txt pins the complete resolved environment.
-Django>=5.2.15,<5.3
-wagtail==7.4.3
+Django>=5.2.20,<5.3
+wagtail>=7.4.3,<7.5
 django-two-factor-auth[phonenumberslite]>=1.17,<2
 django-axes>=8,<9
 beautifulsoup4>=4.13,<5
