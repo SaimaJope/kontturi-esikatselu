@@ -17,7 +17,7 @@
 
 /* Home footer: blue band with the logo only, then the main menu */
 body[data-page] .site-footer.site-footer--simple{padding:0 0 24px}
-.footer-band{background:linear-gradient(112deg,#1479c8 0%,#0569b5 52%,#034b7e 100%);background:var(--brand-gradient,linear-gradient(112deg,#1479c8 0%,#0569b5 52%,#034b7e 100%));padding:72px 0;position:relative;isolation:isolate;overflow:clip}
+.footer-band{background:linear-gradient(112deg,#1479c8 0%,#006bb6 52%,#073a5e 100%);background:var(--brand-gradient,linear-gradient(112deg,#1479c8 0%,#006bb6 52%,#073a5e 100%));padding:72px 0;position:relative;isolation:isolate;overflow:clip}
 .footer-band>.wrap{position:relative;z-index:1}
 .footer-band-brand{display:block;width:320px;max-width:78%}
 .footer-band-brand img{display:block;width:100%;height:auto}

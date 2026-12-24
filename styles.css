@@ -1,7 +1,7 @@
 /* 1. Shared design values and base */
 @font-face{font-family:Montserrat;src:url("assets/montserrat-400.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:Montserrat;src:url("assets/montserrat-500.woff2") format("woff2");font-style:normal;font-weight:500;font-display:swap}
-:root{--blue:#0569b5;--blue-dark:#034b7e;--ink:#1e1e1e;--muted:#59636d;--pale:#f2f6f8;--line:#d8e0e5;--white:#fff;--gutter:clamp(20px,4vw,64px);--section:clamp(64px,7.5vw,112px);--ease:180ms ease}
+:root{--blue:#006bb6;--blue-dark:#073a5e;--ink:#0a1f33;--muted:#59636d;--pale:#f2f6f8;--line:#d8e0e5;--white:#fff;--gutter:clamp(20px,4vw,64px);--section:clamp(64px,7.5vw,112px);--ease:180ms ease}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:112px}
 /* Native scrollbar keeps dragging, wheel and keyboard behaviour. */
@@ -52,7 +52,7 @@ a:hover .link-arrow,button:hover .link-arrow{transform:translateX(3px)}
 .button-white:hover{background:#eaf2f8;border-color:#eaf2f8;color:var(--blue-dark)}
 .skip-link{position:fixed;top:8px;left:20px;background:var(--white);color:var(--blue);padding:10px 18px;transform:translateY(-160%);z-index:100}
 .skip-link:focus{transform:translateY(0)}
-.back-to-top{position:fixed;z-index:30;right:20px;bottom:max(24px,env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;box-shadow:0 5px 18px #034b7e1a;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(6px);transition:opacity 240ms ease,transform 280ms cubic-bezier(.22,1,.36,1),visibility 0s linear 280ms,background var(--ease)}
+.back-to-top{position:fixed;z-index:30;right:20px;bottom:max(24px,env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;box-shadow:0 5px 18px #073a5e1a;opacity:0;visibility:hidden;pointer-events:none;transform:translateY(6px);transition:opacity 240ms ease,transform 280ms cubic-bezier(.22,1,.36,1),visibility 0s linear 280ms,background var(--ease)}
 .back-to-top.is-visible{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0);transition-delay:0s}
 .back-to-top-arrow{width:24px;height:24px;stroke-width:1.8;transition:transform 220ms cubic-bezier(.22,1,.36,1)}
 .back-to-top:hover{background:var(--blue-dark);color:#fff}
@@ -71,7 +71,7 @@ a:hover .link-arrow,button:hover .link-arrow{transform:translateX(3px)}
 .breadcrumb{display:flex;align-items:center;flex-wrap:wrap;gap:12px;font-size:14px;line-height:1.5;color:var(--muted);padding-top:28px}
 .breadcrumb a:hover{text-decoration:underline}
 .breadcrumb [aria-current]{color:var(--ink)}
-.closing{background:linear-gradient(112deg,#1479c8 0%,#0569b5 52%,#034b7e 100%);color:white;overflow:clip}
+.closing{background:linear-gradient(112deg,#1479c8 0%,#006bb6 52%,#073a5e 100%);color:white;overflow:clip}
 .closing-inner{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(48px,8vw,120px);align-items:start;padding:64px 0;min-height:320px}
 .closing-copy,.closing-action{position:relative;z-index:1;min-width:0}
 .closing h2{font-size:clamp(36px,3.45vw,50px);line-height:1.18;max-width:660px}
@@ -91,7 +91,7 @@ a:hover .link-arrow,button:hover .link-arrow{transform:translateX(3px)}
 .footer-bottom{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px;color:var(--muted);font-size:14px}
 /* 3. Home and reusable content components */
 
-.home-hero{position:relative;overflow:hidden;background:linear-gradient(110deg,#0879c5 0%,#0569b5 62%,#055994 100%);color:white}
+.home-hero{position:relative;overflow:hidden;background:linear-gradient(110deg,#0879c5 0%,#006bb6 62%,#055994 100%);color:white}
 .hero-inner{position:relative;display:flex;align-items:center;min-height:550px}
 .hero-copy{position:relative;z-index:1;padding-block:80px 86px;max-width:760px}
 .hero-copy .eyebrow{color:#fff;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin-bottom:26px}

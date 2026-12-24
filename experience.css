@@ -2,7 +2,7 @@
 :root{--ease-out:cubic-bezier(.22,1,.36,1);--duration:680ms;--section:clamp(76px,8.5vw,136px);--ink:#152431;--muted:#53616c;--pale:#f1f5f7}
 html{scroll-padding-top:112px}
 body{font-size:17px}
-::selection{background:#0569b5;color:#fff}
+::selection{background:#006bb6;color:#fff}
 h1,h2,h3{font-weight:500}
 h2{font-size:clamp(32px,3.75vw,54px);line-height:1.13;letter-spacing:-.045em}
 .eyebrow{letter-spacing:.1em}
@@ -13,7 +13,7 @@ h2{font-size:clamp(32px,3.75vw,54px);line-height:1.13;letter-spacing:-.045em}
 .desktop-nav{gap:36px}
 .desktop-nav>a:not(.nav-contact)::before{content:"";height:1px;position:absolute;bottom:8px;left:0;right:0;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform 320ms var(--ease-out)}
 .desktop-nav>a:hover::before{transform:scaleX(1);transform-origin:left}
-.home-hero{background:linear-gradient(112deg,#0879c5 0%,#0569b5 64%,#034b7e 100%)}
+.home-hero{background:linear-gradient(112deg,#0879c5 0%,#006bb6 64%,#073a5e 100%)}
 .hero-inner{min-height:clamp(560px,46vw,700px)}
 .hero-copy{max-width:960px;padding-block:104px 112px}
 .hero-copy h1{font-size:clamp(48px,6.05vw,88px);line-height:1.065;letter-spacing:-.055em;margin-bottom:32px}
@@ -24,7 +24,7 @@ h2{font-size:clamp(32px,3.75vw,54px);line-height:1.13;letter-spacing:-.045em}
 .hero-context>.wrap{min-height:76px}
 .hero-context>.wrap>p:last-child{font-size:13px;letter-spacing:.015em}
 .button{min-height:58px;padding:16px 24px;gap:38px;transition:background 250ms,color 250ms,border-color 250ms,box-shadow 350ms,transform 350ms var(--ease-out)}
-.button:hover{box-shadow:0 12px 25px #034b7e1a;transform:translateY(-2px)}
+.button:hover{box-shadow:0 12px 25px #073a5e1a;transform:translateY(-2px)}
 .button:active{transform:translateY(0);box-shadow:none}
 .link-arrow{transition:transform 380ms var(--ease-out)}
 a:hover .link-arrow{transform:translateX(5px)}
@@ -32,7 +32,7 @@ a:hover .link-arrow{transform:translateX(5px)}
 .section-heading>p,.heading-aside{max-width:420px}
 .services-section{padding-top:112px}
 .service-list{gap:46px}
-.service-entry{border-top-color:#0569b5;transition:border-color 300ms}
+.service-entry{border-top-color:#006bb6;transition:border-color 300ms}
 .service-entry h3{font-size:clamp(25px,2.1vw,31px);letter-spacing:-.04em}
 .service-entry>p{line-height:1.8}
 .service-entry:hover{border-top-color:#152431}
@@ -49,7 +49,7 @@ a:hover .link-arrow{transform:translateX(5px)}
 .person-caption h3{font-size:23px;letter-spacing:-.04em}
 .person-role{color:#53616c}
 .round-arrow{width:38px;height:38px;flex-basis:38px;transition:background 300ms,border-color 300ms,color 300ms}
-.person-card-link:hover .round-arrow{background:#0569b5;border-color:#0569b5;color:white}
+.person-card-link:hover .round-arrow{background:#006bb6;border-color:#006bb6;color:white}
 .people-controls{padding-top:26px;margin-top:30px}
 .people-arrows button{width:54px;height:54px}
 .process-section>.wrap{grid-template-columns:1fr 1.15fr;gap:100px}
@@ -92,7 +92,7 @@ a:hover .link-arrow{transform:translateX(5px)}
 .contact-form-area{padding:40px 42px 44px;background:#edf3f6}
 .contact-layout{gap:80px}
 .field input,.field select,.field textarea{font-size:16px;min-height:52px;border-color:#bac8d1;transition:border-color 220ms,box-shadow 220ms}
-.field :is(input,select,textarea):focus{border-color:var(--blue);box-shadow:0 0 0 3px #0569b514}
+.field :is(input,select,textarea):focus{border-color:var(--blue);box-shadow:0 0 0 3px #006bb614}
 .field textarea{min-height:150px}
 .reveal-pending{opacity:0;transform:translateY(8px);transition:opacity 380ms cubic-bezier(.2,.65,.3,1),transform 560ms cubic-bezier(.2,.65,.3,1)}
 .reveal-pending.is-visible{opacity:1;transform:translateY(0)}
@@ -123,7 +123,7 @@ html{scroll-padding-top:96px}
 .editorial-hero { padding: clamp(64px,8vw,124px) 0; }
 .editorial-hero h1 { max-width: 1120px; font-size: clamp(42px,6.1vw,88px); line-height: 1.06; letter-spacing: -.055em; font-weight: 500; white-space: pre-line; overflow-wrap: anywhere; margin: 24px 0 32px; }
 .editorial-hero .page-lead { max-width: 780px; margin: 0; }
-.editorial-hero-blue { color: white; background: linear-gradient(112deg,#0878c3,#0569b5 62%,#034b7e); }
+.editorial-hero-blue { color: white; background: linear-gradient(112deg,#0878c3,#006bb6 62%,#073a5e); }
 .editorial-hero-blue .eyebrow,.editorial-hero-blue .page-lead { color: white; }
 .editorial-split { display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:start; }
 .editorial-split .text-link { display:table; margin-top:24px; }
@@ -132,7 +132,7 @@ html{scroll-padding-top:96px}
 .practice-areas { list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px; }
 .practice-areas li { border-top:1px solid #9aabb8;padding-top:24px; }
 .practice-areas h3 { font-size:24px;line-height:1.4;max-width:310px; }
-.index-number { font-size:13px;letter-spacing:.12em;color:#0569b5; }
+.index-number { font-size:13px;letter-spacing:.12em;color:#006bb6; }
 .practice-directory { padding-top:0; }
 .practice-row { display:grid;grid-template-columns:48px 1fr 32px;gap:32px;align-items:start;border-top:1px solid #d8e0e5;padding:34px 0;text-decoration:none;transition:background .25s,padding .25s; }
 .practice-row:last-child { border-bottom:1px solid #d8e0e5; }
@@ -140,14 +140,14 @@ html{scroll-padding-top:96px}
 .practice-row p { color:#53616c;max-width:740px;margin:0;line-height:1.7; }
 .practice-row .index-number,.practice-row>.link-arrow { margin-top:10px; }
 .practice-row:hover { background:#edf3f6;padding-left:16px;padding-right:16px; }
-.practice-row:hover h2 { color:#0569b5; }
+.practice-row:hover h2 { color:#006bb6; }
 .location-grid { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px; }
 .location-card { border-top:1px solid #d8e0e5;padding-top:28px; }
 .location-card h2 { font-size:clamp(28px,3vw,42px);margin:0 0 26px; }
 .location-card address,.location-detail address { font-style:normal;line-height:1.9; }
 .location-card .text-link { margin-top:28px; }
 .location-detail { display:grid;grid-template-columns:1fr 1fr;gap:10%; }
-.address-panel { border-top:2px solid #0569b5;padding-top:36px; }
+.address-panel { border-top:2px solid #006bb6;padding-top:36px; }
 .address-panel h2 { font-size:clamp(30px,3.5vw,48px); }
 .location-detail .direct-links { margin:32px 0;overflow-wrap:anywhere; }
 .location-detail .text-link { margin-top:24px; }
