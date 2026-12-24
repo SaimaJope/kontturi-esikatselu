@@ -61,3 +61,20 @@ h1,h2,.home-page h2,body[data-page="home"] h2,.closing h2{font-weight:400!import
   .service-portrait--irti::before{width:560px;height:560px;top:-62px;-webkit-mask-image:linear-gradient(transparent,#000 30%);mask-image:linear-gradient(transparent,#000 30%)}
   .service-hero-surface:has(.service-portrait--irti) .service-person-caption{padding-bottom:28px}
 }
+/* Asiantuntijan oma sivu: henkilö seisoo suoraan vaaleansinisellä, ei laatikkoa. */
+.profile-hero:has(.profile-portrait--irti){align-items:stretch;padding-bottom:0;border-image:linear-gradient(#fff 0,#f1f7fb 38%,#d3e5f1 100%) fill 0/0/0 100vw}
+.profile-hero:has(.profile-portrait--irti) .profile-copy{align-self:center;padding-bottom:64px;position:relative;z-index:2}
+.profile-hero .profile-portrait--irti{height:640px;aspect-ratio:auto;background:none;box-shadow:none;overflow:visible;position:relative;align-self:end}
+.profile-portrait--irti::after{display:none}
+.profile-portrait--irti::before{content:"";position:absolute;z-index:0;left:50%;top:-74px;width:840px;height:714px;transform:translateX(-49%);background:url(assets/k-slides-sininen.webp) top center/840px 840px no-repeat;opacity:.1}
+.profile-hero .profile-portrait--irti img{position:absolute;z-index:1;left:50%;bottom:0;width:640px;height:640px;max-width:none;transform:translateX(-50%);object-fit:contain;mix-blend-mode:normal}
+@media(max-width:1120px){.profile-hero .profile-portrait--irti,.profile-hero .profile-portrait--irti img{height:540px}.profile-hero .profile-portrait--irti img{width:540px}.profile-portrait--irti::before{width:700px;height:600px;top:-60px;background-size:700px 700px}}
+@media(max-width:700px){
+  .profile-hero:has(.profile-portrait--irti){gap:8px}
+  .profile-hero:has(.profile-portrait--irti) .profile-copy{padding-bottom:0}
+  .profile-hero .profile-portrait--irti,.profile-hero .profile-portrait--irti img{height:430px}
+  .profile-hero .profile-portrait--irti img{width:430px}
+  .profile-portrait--irti::before{width:560px;height:480px;top:-50px;background-size:560px 560px}
+}
+main:has(.profile-portrait--irti){overflow-x:clip}
+@media(min-width:701px) and (max-width:900px){.profile-hero .profile-portrait--irti,.profile-hero .profile-portrait--irti img{height:460px}.profile-hero .profile-portrait--irti img{width:460px}.profile-portrait--irti::before{width:600px;height:510px;top:-50px;background-size:600px 600px}}
