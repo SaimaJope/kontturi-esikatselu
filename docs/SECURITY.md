@@ -56,7 +56,10 @@ The CMS contains public marketing/editorial content only. Uploaded images are
 public assets, including images selected for draft pages if their URL is known;
 do not upload confidential material. There are no client accounts, confidential
 enquiry APIs, attachment intake, public registration or embedded third-party
-tracking. The original contact form remains explicitly non-sending.
+tracking. The contact form is non-sending unless `CONTACT_FORM=1` is set in
+production. Then messages go to the office by email over TLS and are not stored
+in the CMS. The form has CSRF validation, a hidden robot trap and a limit of 60
+messages an hour per server process; logs contain no message contents.
 
 Account recovery, TLS, database/media backups, monitoring, edge traffic controls
 and patching need an identified owner before production. The supplied

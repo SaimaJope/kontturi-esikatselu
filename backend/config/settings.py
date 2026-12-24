@@ -99,6 +99,7 @@ MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
     "config.middleware.SecurityHeadersMiddleware",
     "config.middleware.LoopbackOnlyMiddleware",
+    "config.middleware.CanonicalHostMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",
     "django.middleware.common.CommonMiddleware",
@@ -236,6 +237,18 @@ EMAIL_HOST_PASSWORD = os.environ.get("EMAIL_HOST_PASSWORD", "")
 EMAIL_USE_TLS = True
 DEFAULT_FROM_EMAIL = os.environ.get("DEFAULT_FROM_EMAIL", "cms@localhost")
 SERVER_EMAIL = DEFAULT_FROM_EMAIL
+EMAIL_TIMEOUT = 15
+# The public form sends only when it is switched on and a mail server is set.
+# Demonstrations never send. CONTACT_RECIPIENT overrides the general address of
+# the site, for example while testing.
+CONTACT_FORM_ENABLED = not CMS_DEMO_MODE and os.environ.get("CONTACT_FORM") == "1"
+CONTACT_RECIPIENT = os.environ.get("CONTACT_RECIPIENT", "")
+if CONTACT_FORM_ENABLED and not (EMAIL_HOST and os.environ.get("DEFAULT_FROM_EMAIL")):
+    raise ImproperlyConfigured("CONTACT_FORM needs EMAIL_HOST and DEFAULT_FROM_EMAIL.")
+# With several domains, visitors and search engines are led to this one.
+CANONICAL_HOST = "" if CMS_DEMO_MODE else os.environ.get("CANONICAL_HOST", "")
+if CANONICAL_HOST and CANONICAL_HOST not in ALLOWED_HOSTS:
+    raise ImproperlyConfigured("CANONICAL_HOST must be one of DJANGO_ALLOWED_HOSTS.")
 LOGGING = {
     "version": 1, "disable_existing_loggers": False,
     "handlers": {"console": {"class": "logging.StreamHandler"}},

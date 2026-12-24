@@ -92,3 +92,12 @@ the whole live-site migration.
 - Yhteystiedot päivittyvät vain, jos niitä ei ole muokattu. Poistettu uutinen ei palaa.
 
 Ota tietokannasta varmuuskopio ennen päivitystä.
+
+## Julkaisupäivä: verkkotunnus, vanhat osoitteet ja lomake
+
+- `CMS_BASE_URL` on sivuston lopullinen osoite, esimerkiksi `https://kontturi.fi`. Siitä muodostuvat hakukoneille annettavat osoitteet ja `/sitemap.xml`.
+- `CANONICAL_HOST` on sama osoite ilman `https://`-alkua. Muut verkkotunnukset lisätään `DJANGO_ALLOWED_HOSTS`-asetukseen, ja ne ohjautuvat tähän.
+- `INDEX_SITE=1` avaa sivuston hakukoneille. Sitä ennen sivut ovat piilossa hauilta.
+- Vanhan asianajotoimisto.com-sivuston osoitteet ohjautuvat uusille sivuille (`content/old_site.py`). Vanhan uutisen osoite löytyy uutisen kentästä "Alkuperäinen lähde", joten älä tyhjennä sitä.
+- Tietosuojaseloste on vielä vanhalla sivustolla. Se tarvitsee oman sivun ennen verkkotunnuksen vaihtoa, tai linkki katkeaa.
+- Lomake lähettää, kun `CONTACT_FORM=1` ja `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD` sekä `DEFAULT_FROM_EMAIL` on annettu. Viestit menevät sivuston yleiseen sähköpostiin. Kokeile ensin omalla osoitteella: `CONTACT_RECIPIENT`.

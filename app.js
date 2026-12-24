@@ -231,7 +231,7 @@ if (form) {
     formView.hidden = true; receipt.hidden = false;
     if (focus) byId('receipt-title').focus();
   }
-  // Attach prevention before enabling the demo. No network send or storage.
+  // Attach prevention before enabling the form. Without data-send-to nothing is sent or stored.
   form.addEventListener('submit', event => {
     event.preventDefault();
     const invalid = requiredIds.filter(id => !validateField(id));
@@ -241,9 +241,36 @@ if (form) {
       byId(invalid[0]).focus(); return;
     }
     rememberDraft();
+    if (form.dataset.sendTo) { sendMessage(); return; }
     history.pushState({ ...history.state, contactPreview: true }, '', location.href);
     showReceipt(true);
   });
+  // The content management version marks the form when it really sends.
+  async function sendMessage() {
+    const button = form.querySelector('button[type="submit"]');
+    if (button.disabled) return;
+    button.disabled = true;
+    const body = new FormData();
+    for (const id of ['topic', 'message', 'name', 'email', 'phone', 'office', 'website']) body.append(id, byId(id).value);
+    let sent = false;
+    try {
+      const response = await fetch(form.dataset.sendTo, { method: 'POST', body, headers: { 'X-CSRFToken': form.dataset.csrf }, credentials: 'same-origin' });
+      sent = response.ok && (await response.json()).ok;
+    } catch { /* The message below tells what to do. */ }
+    button.disabled = false;
+    if (!sent) {
+      errorSummary.textContent = 'Viestin lähetys ei onnistunut. Soita meille tai lähetä sähköpostia osoitteeseen ' + site.email + '.';
+      errorSummary.hidden = false;
+      return;
+    }
+    showReceipt();
+    byId('receipt-title').textContent = 'Kiitos, viestisi on lähetetty.';
+    byId('receipt-title').nextElementSibling.textContent = 'Toimistomme ottaa sinuun yhteyttä. Alla näet lähettämäsi tiedot.';
+    byId('back-to-form').hidden = true;
+    byId('receipt-title').focus();
+    draft = null;
+    form.reset();
+  }
   byId('back-to-form').addEventListener('click', () => {
     if (history.state?.contactPreview) history.back(); else showForm(true);
   });

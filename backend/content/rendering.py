@@ -19,7 +19,9 @@ from django.template.loader import render_to_string
 from django.utils.safestring import mark_safe
 from wagtail.rich_text import expand_db_html
 
+from .contact import prepare_contact_form
 from .blocks import blocks_for
+from .seo import add_search_data
 from .demo import append_refresh_script, render_version
 
 GUIDE_FILE = "ensimmainen-yhteydenotto.html"
@@ -299,7 +301,9 @@ def render_legacy(page, request=None):
         render_news_list(soup, page, request)
     hide_blocks(soup, page)
     apply_shared_content(soup, page.source_file)
+    prepare_contact_form(soup, request)
     set_metadata(soup, page)
+    add_search_data(soup, page)
     root_relative_assets(soup)
     append_refresh_script(soup, demo_version)
     return str(soup)
@@ -313,6 +317,7 @@ def render_article(page, request=None):
     soup.main.replace_with(BeautifulSoup(markup, "html.parser"))
     apply_shared_content(soup)
     set_metadata(soup, page)
+    add_search_data(soup, page)
     root_relative_assets(soup)
     append_refresh_script(soup, demo_version)
     return str(soup)

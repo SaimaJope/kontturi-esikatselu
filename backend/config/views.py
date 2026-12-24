@@ -62,5 +62,6 @@ def health(request):
 
 @require_safe
 def robots(request):
-    body = "User-agent: *\nDisallow: /admin/\nDisallow: /account/\n" if settings.INDEX_SITE else "User-agent: *\nDisallow: /\n"
+    sitemap = "Sitemap: " + settings.WAGTAILADMIN_BASE_URL.rstrip("/") + "/sitemap.xml\n"
+    body = "User-agent: *\nDisallow: /admin/\nDisallow: /account/\n" + sitemap if settings.INDEX_SITE else "User-agent: *\nDisallow: /\n"
     return HttpResponse(body, content_type="text/plain")

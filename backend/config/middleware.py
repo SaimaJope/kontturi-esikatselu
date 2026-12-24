@@ -2,7 +2,7 @@ import ipaddress
 
 from django.conf import settings
 from django.contrib.auth.views import redirect_to_login
-from django.http import HttpResponseForbidden, HttpResponseRedirect
+from django.http import HttpResponseForbidden, HttpResponsePermanentRedirect, HttpResponseRedirect
 from django.urls import reverse
 
 from .auth import demo_password_login_enabled
@@ -26,6 +26,18 @@ class LoopbackOnlyMiddleware:
                 allowed = False
             if not allowed:
                 return HttpResponseForbidden("Local demonstration: loopback access only.")
+        return self.get_response(request)
+
+
+class CanonicalHostMiddleware:
+    """Lead the other domains of the firm to the main one."""
+    def __init__(self, get_response):
+        self.get_response = get_response
+
+    def __call__(self, request):
+        host = settings.CANONICAL_HOST
+        if host and request.method in {"GET", "HEAD"} and request.path != "/healthz" and request.get_host() != host:
+            return HttpResponsePermanentRedirect("https://" + host + request.get_full_path())
         return self.get_response(request)
 
 
