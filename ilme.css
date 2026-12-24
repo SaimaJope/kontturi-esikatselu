@@ -1,7 +1,7 @@
 /* Uusi sininen ilme: samat pinnat kuin vaaleassa PowerPointissa. */
 :root{--syva:#073a5e;--brand-gradient:linear-gradient(118deg,#1b6fb0 0%,#0a5d9c 45%,#073a5e 100%)}
 .site-header .header-utility{background:var(--syva)}
-.service-hero-surface,.home-hero--video,.editorial-hero-blue,.footer-band{background:#0a5590 url(assets/k-syva.jpg) right center/cover no-repeat}
+.service-hero-surface,.editorial-hero-blue,.footer-band{background:#0a5590 url(assets/k-syva.jpg) right center/cover no-repeat}
 .service-hero-surface .eyebrow,.service-hero-surface .service-person-caption span>.service-person-label{color:#cfe4f5}
 .service-hero-surface .body-copy,.service-hero-surface .service-person-caption span>span{color:#e4eff8}
 .service-hero-surface .service-person-caption>.link-arrow{color:#fff}
@@ -9,14 +9,10 @@
 .service-hero-surface .button:hover{background:#edf4f8;color:var(--syva)}
 .service-hero-surface .service-portrait{box-shadow:0 24px 48px -24px #04223a99}
 .breadcrumb{padding-block:22px}
-.home-hero--video::after,.home-hero--video .hero-media{display:none}
-.home-hero--video .hero-inner{padding-inline:64px}
-.home-hero--video .hero-copy h1{font-weight:400}
 .footer-band-k{display:none}
 @media(max-width:700px){
   .breadcrumb{padding-block:16px}
-  .home-hero--video .hero-inner{padding:56px 24px}
-  .home-hero--video,.service-hero-surface{background-position:72% center}
+  .service-hero-surface{background-position:72% center}
 }
 h1,h2,.home-page h2,body[data-page="home"] h2,.closing h2{font-weight:400!important}
 .footer-bottom{padding-right:0!important}
