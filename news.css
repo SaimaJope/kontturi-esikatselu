@@ -227,3 +227,11 @@
   .news-pagination,.news-guide,.news-article-source .text-link { display: none; }
   .news-item-link { break-inside: avoid; }
 }
+/* Muotoilut, joita voi käyttää sisällönhallinnassa kirjoitetuissa uutisissa. */
+.news-article-page .news-story-copy > :is(h2,h3) { margin: 36px 0 14px; font-size: 24px; line-height: 1.35; }
+.news-article-page .news-story-copy > h3 { font-size: 19px; }
+.news-article-page .news-story-copy > :is(ul,ol) { margin: 0 0 22px; padding-left: 22px; font-size: 16px; line-height: 1.8; }
+.news-article-page .news-story-copy > ul { list-style: disc; }
+.news-article-page .news-story-copy > ol { list-style: decimal; }
+.news-article-page .news-story-copy > blockquote { margin: 0 0 22px; padding-left: 22px; border-left: 3px solid var(--blue); font-size: 18px; line-height: 1.7; }
+.news-article-page .news-story-copy > p a { color: var(--blue); text-decoration: underline; }

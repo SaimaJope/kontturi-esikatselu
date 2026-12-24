@@ -1,5 +1,6 @@
 import json
-from django.http import Http404, HttpResponse
+import re
+from django.http import Http404, HttpResponse, HttpResponsePermanentRedirect
 from django.shortcuts import get_object_or_404
 from django.views.decorators.http import require_safe
 from .models import ArticlePage, LegacyPage, Office, Person, SiteProfile
@@ -13,6 +14,9 @@ def home(request):
 
 @require_safe
 def legacy_page(request, filename):
+    archive = re.fullmatch(r"uutiset-([2-9])", filename)
+    if archive:  # Page addresses of the static news archive.
+        return HttpResponsePermanentRedirect("/ajankohtaista.html?page=" + archive[1])
     source = filename + ".html"
     page = LegacyPage.objects.live().public().filter(source_file=source).first()
     if page is None:

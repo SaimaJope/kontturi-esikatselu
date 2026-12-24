@@ -55,6 +55,10 @@ def main():
         from content.models import LegacyPage
         if not LegacyPage.objects.filter(source_file="index.html").exists():
             raise RuntimeError("Content is missing. Import the snapshot before opening the site.")
+        # Bring saved content to the layouts of this release. Editors' own
+        # texts are kept, and nothing changes when the layouts are the same.
+        from django.core.management import call_command
+        call_command("seed_site")
         from wagtail.models import Site
         origin = urlsplit(os.environ["CMS_BASE_URL"])
         Site.objects.filter(is_default_site=True).update(hostname=origin.hostname, port=443)

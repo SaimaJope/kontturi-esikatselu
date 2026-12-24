@@ -4,6 +4,7 @@ Original HTML is application code. Nothing entered in the CMS is treated as a
 template, a filesystem path, or unrestricted HTML.
 """
 import re
+from functools import lru_cache
 from hashlib import sha256
 from pathlib import Path
 from urllib.parse import quote
@@ -12,6 +13,7 @@ import nh3
 from bs4 import BeautifulSoup, Comment, NavigableString
 from django.conf import settings
 from django.core.paginator import Paginator
+from django.db.models import F
 from django.http import Http404
 from django.template.loader import render_to_string
 from django.utils.safestring import mark_safe
@@ -19,6 +21,10 @@ from wagtail.rich_text import expand_db_html
 
 from .blocks import blocks_for
 from .demo import append_refresh_script, render_version
+
+GUIDE_FILE = "ensimmainen-yhteydenotto.html"
+ARTICLE_LAYOUT = "uutinen-katri-virtanen-lakimieheksi.html"
+ARTICLES_PER_PAGE = 9
 
 
 def source_document(filename):
@@ -29,6 +35,10 @@ def source_document(filename):
     if path.parent != root or not path.is_file():
         raise Http404("Unknown page layout")
     return BeautifulSoup(path.read_text(encoding="utf-8"), "html.parser")
+
+
+# The news list is built from the published articles, never edited as page text.
+GENERATED = ["news-list", "news-pagination"]
 
 
 def editable_nodes(soup):
@@ -45,15 +55,34 @@ def editable_nodes(soup):
             continue
         if any(parent.get("aria-hidden") == "true" for parent in node.parents if getattr(parent, "attrs", None)):
             continue
+        if node.find_parent(class_=GENERATED) or is_page_count(node):
+            continue
         nodes.append(node)
     return nodes
+
+
+def is_page_count(node):
+    return node.parent.name == "p" and "news-heading" in (node.parent.parent.get("class") or [])
 
 
 def editable_images(soup):
     main = soup.find("main")
     if main is None:
         return []
-    return [node for node in main.find_all("img") if node.get("src") and node.get("aria-hidden") != "true"]
+    return [node for node in main.find_all("img") if node.get("src") and node.get("aria-hidden") != "true" and not node.find_parent(class_=GENERATED)]
+
+
+def belongs_to(text, node):
+    """Does a saved text still belong to this place in the layout?
+
+    Rows saved before the layout changed carry only a label, whose end is the
+    start of the text they replaced. Never put an old edit in a wrong place.
+    """
+    current = str(node).strip()
+    if text.original:
+        return text.original == current
+    _kind, separator, start = text.label.partition(" · ")
+    return not separator or current.startswith(start)
 
 
 def replace_text(node, value):
@@ -121,8 +150,14 @@ def apply_shared_content(soup, source_file=""):
         _replace_values(soup, {original.get("name"): person.name}, attributes=True)
         if person.image:
             for image in soup.find_all("img"):
-                if re.fullmatch(r"/?assets/" + re.escape(original.get("image", "__none__")) + r"(?:-\d+)?\.webp", image.get("src", "")):
+                if re.fullmatch(r"/?assets/" + re.escape(original.get("image", "__none__")) + r"(?:-irti)?(?:-\d+)?\.webp", image.get("src", "")):
                     _set_image(image, person.image)
+                    # The layout without a frame needs a cut-out portrait. An
+                    # ordinary uploaded photo gets the framed layout instead.
+                    frame = image.parent
+                    frame["class"] = [name for name in frame.get("class", []) if not name.endswith("--irti")]
+                    if not image.get("class"):
+                        image["class"] = ["portrait-image"]
         for option in soup.select("#person option"):
             if option.get("value") == person.identifier:
                 option.string = person.name
@@ -170,17 +205,24 @@ def apply_shared_content(soup, source_file=""):
                     node.replace_with(NavigableString(str(node).replace(brand, profile.name)))
 
 
+@lru_cache(maxsize=64)
+def _fingerprint(path, _modified):
+    return sha256(Path(path).read_bytes()).hexdigest()[:12]
+
+
 def root_relative_assets(soup):
-    # The source stylesheet has a one-hour browser cache. A content fingerprint
+    # The stylesheets have a one-hour browser cache. A content fingerprint
     # makes published layout fixes available without editing every source page.
-    stylesheet_version = sha256((Path(settings.PROJECT_ROOT) / "styles.css").read_bytes()).hexdigest()[:12]
     for tag in soup.find_all(True):
         for attribute in ("src", "href", "poster"):
             value = tag.get(attribute)
             if isinstance(value, str) and value and not value.startswith(("/", "#")) and not re.match(r"[a-zA-Z][a-zA-Z0-9+.-]*:", value):
                 tag[attribute] = "/" + value
-        if tag.name == "link" and "stylesheet" in tag.get("rel", []) and re.fullmatch(r"/styles\.css(?:[?#].*)?", tag.get("href", "")):
-            tag["href"] = "/styles.css?v=" + stylesheet_version
+        stylesheet = re.fullmatch(r"/([a-z0-9-]+\.css)(?:[?#].*)?", tag.get("href", "")) if tag.name == "link" and "stylesheet" in tag.get("rel", []) else None
+        if stylesheet:
+            path = Path(settings.PROJECT_ROOT) / stylesheet[1]
+            if path.is_file():
+                tag["href"] = f"/{stylesheet[1]}?v={_fingerprint(str(path), path.stat().st_mtime_ns)}"
         if tag.get("srcset"):
             parts = []
             for candidate in tag["srcset"].split(","):
@@ -218,28 +260,41 @@ def hide_blocks(soup, page):
                 node.decompose()
 
 
+def render_news_list(soup, page, request):
+    from .models import ArticlePage
+    articles = (ArticlePage.objects.live().public().child_of(page).exclude(legacy_file=GUIDE_FILE)
+                .select_related("cover_image").order_by(F("publication_date").desc(nulls_last=True), "-first_published_at", "-pk"))
+    pagination = Paginator(articles, ARTICLES_PER_PAGE).get_page(request.GET.get("page", 1) if request else 1)
+    fragment = BeautifulSoup(render_to_string("content/article_list.html", {"articles": pagination, "pagination": pagination}), "html.parser")
+    for selector in (".news-list", ".news-pagination"):
+        old, new = soup.select_one(selector), fragment.select_one(selector)
+        if old and new:
+            old.replace_with(new)
+        elif old:
+            old.decompose()
+    count = soup.select_one(".news-heading p")
+    if count:
+        count.string = f"Sivu {pagination.number} / {pagination.paginator.num_pages}"
+
+
 def render_legacy(page, request=None):
     demo_version = render_version(request)
     soup = source_document(page.source_file)
     nodes = editable_nodes(soup)
     for text in page.texts.all():
-        if text.key < len(nodes):
+        if text.key < len(nodes) and belongs_to(text, nodes[text.key]):
             replace_text(nodes[text.key], text.value)
     images = editable_images(soup)
     for replacement in page.images.select_related("image"):
         if replacement.key < len(images):
             node = images[replacement.key]
+            if Path(node["src"]).name != replacement.label:
+                continue
             node["alt"] = replacement.alt_text
             if replacement.image:
                 _set_image(node, replacement.image)
     if page.source_file == "ajankohtaista.html":
-        from .models import ArticlePage
-        articles = ArticlePage.objects.live().public().child_of(page).select_related("author", "cover_image").order_by("-publication_date", "-first_published_at")
-        pagination = Paginator(articles, 12).get_page(request.GET.get("page", 1) if request else 1)
-        markup = render_to_string("content/article_list.html", {"articles": pagination, "pagination": pagination})
-        section = soup.select_one(".editorial-story")
-        if section:
-            section.find_parent("section").replace_with(BeautifulSoup(markup, "html.parser"))
+        render_news_list(soup, page, request)
     hide_blocks(soup, page)
     apply_shared_content(soup, page.source_file)
     set_metadata(soup, page)
@@ -250,8 +305,9 @@ def render_legacy(page, request=None):
 
 def render_article(page, request=None):
     demo_version = render_version(request)
-    soup = source_document("ensimmainen-yhteydenotto.html")
-    markup = render_to_string("content/article_main.html", {"page": page, "safe_body": mark_safe(sanitize_rich_text(page.body))})
+    guide = page.legacy_file == GUIDE_FILE
+    soup = source_document(GUIDE_FILE if guide else ARTICLE_LAYOUT)
+    markup = render_to_string("content/article_main.html" if guide else "content/news_main.html", {"page": page, "safe_body": mark_safe(sanitize_rich_text(page.body))})
     soup.main.replace_with(BeautifulSoup(markup, "html.parser"))
     apply_shared_content(soup)
     set_metadata(soup, page)

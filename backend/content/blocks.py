@@ -8,14 +8,13 @@ markup. Deleting the section from the source files would shift those edits.
 # (key, CSS selector, label shown to editors, visible by default)
 PAGE_BLOCKS = {
     "index.html": (
-        ("hero-buttons", ".hero-actions", "Videon päällä olevat painikkeet (Kerro tilanteestasi, Tutustu palveluihin)", False),
         ("hero-locations", ".hero-context", "Paikkakuntapalkki videon alla", True),
         ("process", ".process-section", "Ensimmäinen askel on yhteydenotto -osio", True),
-        ("services", ".services-section", "Osaamisemme-osio (kolme palvelukorttia)", True),
+        ("services", ".services-section", "Osaamisemme-osio", True),
         ("people", ".people-section", "Asiantuntijat-osio", True),
+        ("offices", ".offices-section", "Kolme kaupunkia. Sama toimisto. -osio", True),
     ),
     "palvelut.html": (
-        ("service-cards", ".services-gateways", "Kolme palvelualuekorttia sivun yläosassa", False),
         ("intro-photo", ".services-intro-photo", "Yläosan valokuva", True),
         ("catalog-help", ".catalog-help", "Autamme alkuun -linkki listan alla", True),
     ),

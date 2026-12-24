@@ -119,6 +119,9 @@ class LegacyText(Orderable):
     key = models.PositiveIntegerField(editable=False)
     label = models.CharField("Kohta", max_length=200, editable=False)
     value = models.TextField("Teksti", max_length=20000)
+    # Text of the layout this row belongs to. Rows are placed by position, so
+    # this proves that the position still means the same sentence.
+    original = models.TextField(blank=True, default="", editable=False)
     panels = [FieldPanel("label", read_only=True), FieldPanel("value")]
 
     class Meta(Orderable.Meta):
@@ -144,6 +147,8 @@ class LegacyImage(Orderable):
     label = models.CharField("Alkuperäinen kuva", max_length=200, editable=False)
     image = models.ForeignKey("wagtailimages.Image", null=True, blank=True, on_delete=models.SET_NULL, related_name="legacy_replacements", verbose_name="Korvaava kuva", help_text="Tyhjä valinta säilyttää alkuperäisen kuvan.")
     alt_text = models.CharField("Vaihtoehtoinen teksti", max_length=500, blank=True)
+    source = models.CharField(max_length=250, blank=True, default="", editable=False)
+    original_alt = models.CharField(max_length=500, blank=True, default="", editable=False)
     panels = [FieldPanel("label", read_only=True), FieldPanel("image"), FieldPanel("alt_text")]
 
     class Meta(Orderable.Meta):
@@ -155,14 +160,18 @@ class ArticlePage(Page):
     intro = models.TextField("Johdanto", max_length=1000)
     category = models.CharField("Aihe", max_length=100, default="Ajankohtaista")
     body = RichTextField("Artikkelin sisältö", features=["h2", "h3", "bold", "italic", "ol", "ul", "link", "blockquote", "hr"])
-    cover_image = models.ForeignKey("wagtailimages.Image", null=True, blank=True, on_delete=models.SET_NULL, related_name="article_covers", verbose_name="Artikkelikuva")
+    cover_image = models.ForeignKey("wagtailimages.Image", null=True, blank=True, on_delete=models.SET_NULL, related_name="article_covers", verbose_name="Artikkelikuva", help_text="Tyhjä valinta säilyttää vanhan uutisen alkuperäisen kuvan.")
+    # Picture of a news item imported from the old site, a file under assets/.
+    cover_asset = models.CharField(max_length=250, blank=True, default="", editable=False)
+    show_cover = models.BooleanField("Näytä kuva", default=True)
     cover_alt = models.CharField("Kuvan vaihtoehtoinen teksti", max_length=300, blank=True)
     author = models.ForeignKey(Person, null=True, blank=True, on_delete=models.SET_NULL, related_name="articles", verbose_name="Kirjoittaja")
     publication_date = models.DateField("Julkaisupäivä", default=timezone.localdate, null=True, blank=True)
+    source_url = models.URLField("Alkuperäinen lähde", max_length=500, blank=True, help_text="Linkki näkyy uutisen lopussa. Jätä tyhjäksi, jos uutinen on oma.")
     legacy_file = models.CharField(max_length=180, blank=True, editable=False)
     parent_page_types = ["content.LegacyPage"]
     subpage_types = []
-    content_panels = Page.content_panels + [FieldPanel("category"), FieldPanel("intro"), FieldPanel("body"), MultiFieldPanel([FieldPanel("cover_image"), FieldPanel("cover_alt")], heading="Artikkelikuva"), FieldPanel("author"), FieldPanel("publication_date")]
+    content_panels = Page.content_panels + [FieldPanel("category"), FieldPanel("intro"), FieldPanel("body"), MultiFieldPanel([FieldPanel("cover_image"), FieldPanel("show_cover"), FieldPanel("cover_alt")], heading="Artikkelikuva"), FieldPanel("author"), FieldPanel("publication_date"), FieldPanel("source_url")]
     search_fields = Page.search_fields + [index.SearchField("intro"), index.SearchField("body")]
 
     class Meta:
