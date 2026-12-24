@@ -100,4 +100,21 @@ Ota tietokannasta varmuuskopio ennen päivitystä.
 - `INDEX_SITE=1` avaa sivuston hakukoneille. Sitä ennen sivut ovat piilossa hauilta.
 - Vanhan asianajotoimisto.com-sivuston osoitteet ohjautuvat uusille sivuille (`content/old_site.py`). Vanhan uutisen osoite löytyy uutisen kentästä "Alkuperäinen lähde", joten älä tyhjennä sitä.
 - Tietosuojaseloste on vielä vanhalla sivustolla. Se tarvitsee oman sivun ennen verkkotunnuksen vaihtoa, tai linkki katkeaa.
+- Sivut `yritysjuristi.html` ja `osuuskaupan-asiakasomistaja.html` linkittävät asiakkaiden kirjautumiseen vanhalla sivustolla. Kysy Kontturilta, ovatko ne käytössä, ja siirrä vanha sivusto tarvittaessa omaan osoitteeseen ennen verkkotunnuksen vaihtoa.
+- Verkkotunnuksista muutetaan vain A- tai CNAME-tietue (pääosoite ja www). Nimipalvelimiin, MX- ja TXT-tietueisiin ei kosketa, koska sähköposti kulkee niiden kautta.
 - Lomake lähettää, kun `CONTACT_FORM=1` ja `EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD` sekä `DEFAULT_FROM_EMAIL` on annettu. Viestit menevät sivuston yleiseen sähköpostiin. Kokeile ensin omalla osoitteella: `CONTACT_RECIPIENT`.
+
+## Nopeus
+
+Julkaistut sivut pidetään palvelimen muistissa ja vaihtuvat heti, kun jotain julkaistaan (`cached_page`). Lomakesivua ei pidetä muistissa, koska jokaisella kävijällä on oma tunnisteensa. Kuvan lisääminen puhelimesta voi viedä hetkellisesti noin 400 Mt muistia, joten 512 Mt on pienin mahdollinen palvelin.
+
+## Varmuuskopio ja palautus
+
+Palvelimen oma varmuuskopio ei yksin riitä. Ota lisäksi oma kopio kuukausittain ja aina ennen päivitystä, samoilla ympäristömuuttujilla kuin sivustolla:
+
+```
+python scripts/backup.py save kontturi-2027-01-18.zip
+python scripts/backup.py restore kontturi-2027-01-18.zip
+```
+
+Kopiossa ovat tietokanta ja kuvat. Se sisältää myös käyttäjätilit, joten säilytä se salattuna. Palautus toimii vain tyhjään tietokantaan. Kokeile palautus ennen julkaisua ja sen jälkeen puolivuosittain.

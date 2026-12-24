@@ -81,7 +81,7 @@ class UploadSecurityTests(TestCase):
                 self.assertEqual(get_image_model().objects.count(), before)
 
     def test_oversized_image_is_rejected(self):
-        response = self.upload("oversized.png", self.png_bytes() + b"\0" * (8 * 1024 * 1024))
+        response = self.upload("oversized.png", self.png_bytes() + b"\0" * (15 * 1024 * 1024))
         self.assertEqual(response.status_code, 200)
         self.assertIn("file", response.context["form"].errors)
         self.assertEqual(get_image_model().objects.filter(title="Security upload test").count(), 0)

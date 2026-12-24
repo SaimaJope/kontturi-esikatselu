@@ -55,7 +55,7 @@ Henkilötiedoissa pidä nimi, tehtävänimike, sähköposti ja puhelinnumero yhd
 
 ## Kuvat
 
-Käytä sivustolla julkaistavaksi hyväksyttyjä kuvia. Anna kuvalle tunnistettava nimi ja kuvaava vaihtoehtoinen teksti, kun lomake sitä pyytää. Kuvapalvelu hyväksyy JPG-, PNG- ja WebP-kuvat. Enimmäiskoko on 8 Mt ja 24 megapikseliä.
+Käytä sivustolla julkaistavaksi hyväksyttyjä kuvia. Anna kuvalle tunnistettava nimi ja kuvaava vaihtoehtoinen teksti, kun lomake sitä pyytää. Kuvapalvelu hyväksyy JPG-, PNG- ja WebP-kuvat. Enimmäiskoko on 15 Mt ja 26 megapikseliä.
 
 Sivuston kuvakirjasto ja julkaistut kuvat ovat julkista verkkosisältöä. Asiakasasiakirjat, toimeksiantojen tiedot ja muu luottamuksellinen aineisto eivät kuulu sisällönhallintaan.
 
