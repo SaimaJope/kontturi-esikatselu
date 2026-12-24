@@ -34,3 +34,47 @@ h1,h2,.home-page h2,body[data-page="home"] h2,.closing h2{font-weight:400!import
 .closing,.trainee-apply{background:var(--brand-gradient)}
 @media(min-width:901px){.closing{position:relative;overflow:hidden}.closing .closing-k{display:block;position:absolute;width:440px;right:-190px;top:50%;transform:translateY(-50%);opacity:.14}}
 @media(max-width:900px){.closing-k{display:none}}
+
+/* Henkilö suoraan sinisellä: K-viiva pään takana, vartalo häipyy alas. */
+.service-hero-surface:has(.service-portrait--irti){background:radial-gradient(ellipse 60% 90% at 82% 40%,#1c71b4 0,#1c71b400 100%),linear-gradient(112deg,#10609f 0,#0a5590 48%,#073a5e 100%)}
+.service-hero-surface:has(.service-portrait--irti) .service-hero{padding-bottom:0;align-items:stretch}
+.service-hero-surface:has(.service-portrait--irti) .service-hero-copy{align-self:center;padding-bottom:72px}
+.service-hero-surface:has(.service-portrait--irti) .service-hero-person{position:relative;align-self:end;max-width:none}
+.service-hero-surface .service-portrait--irti{height:580px;background:none;box-shadow:none;overflow:visible;position:relative}
+.service-portrait--irti::after{display:none}
+/* Yhteinen häivytys: vartalo ja K-viiva liukenevat samaan siniseen. */
+.service-hero-surface:has(.service-portrait--irti)::after{content:"";position:absolute;z-index:1;inset:auto 0 0;height:270px;pointer-events:none;background:linear-gradient(#0b4c8200 0,#0b4c824d 25%,#0b4c82b3 45%,#0b4c82ed 64%,#0b4c82 80%)}
+.service-hero-surface:has(.service-portrait--irti) :is(.service-hero-copy,.service-person-caption){z-index:2}
+.service-hero-surface:has(.service-portrait--irti) .service-hero-copy{position:relative}
+.service-portrait--irti::before{content:"";position:absolute;z-index:0;left:50%;top:-96px;width:780px;height:780px;transform:translateX(-49%);background:url(assets/k-slides-white.png) center/contain no-repeat;opacity:.17}
+.service-hero-surface .service-portrait--irti img{position:absolute;z-index:1;left:50%;bottom:0;width:580px;height:580px;max-width:none;transform:translateX(-50%);object-fit:contain}
+.service-hero-surface:has(.service-portrait--irti) .service-person-caption{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:0 0 40px}
+@media(max-width:900px){.service-hero-surface .service-portrait--irti{height:470px}.service-hero-surface .service-portrait--irti img{width:470px;height:470px}.service-portrait--irti::before{width:630px;height:630px;top:-76px}}
+@media(max-width:700px){
+  .service-hero-surface:has(.service-portrait--irti){background:radial-gradient(circle 340px at 55% calc(100% - 270px),#1c71b4 0,#1c71b400 100%),#0a5590}
+  .service-hero-surface:has(.service-portrait--irti)::after{height:230px}
+  .service-hero-surface:has(.service-portrait--irti) .service-hero{gap:16px}
+  .service-hero-surface:has(.service-portrait--irti) .service-hero-copy{padding-bottom:0}
+  .service-hero-surface:has(.service-portrait--irti) .service-hero-person{width:100%;max-width:none}
+  .service-hero-surface .service-portrait--irti{height:430px;aspect-ratio:auto}
+  .service-hero-surface .service-portrait--irti img{width:430px;height:430px}
+  .service-portrait--irti::before{width:560px;height:560px;top:-62px;-webkit-mask-image:linear-gradient(transparent,#000 30%);mask-image:linear-gradient(transparent,#000 30%)}
+  .service-hero-surface:has(.service-portrait--irti) .service-person-caption{padding-bottom:28px}
+}
+/* Asiantuntijan oma sivu: henkilö seisoo suoraan vaaleansinisellä, ei laatikkoa. */
+.profile-hero:has(.profile-portrait--irti){align-items:stretch;padding-bottom:0;border-image:linear-gradient(#fff 0,#f1f7fb 38%,#d3e5f1 100%) fill 0/0/0 100vw}
+.profile-hero:has(.profile-portrait--irti) .profile-copy{align-self:center;padding-bottom:64px;position:relative;z-index:2}
+.profile-hero .profile-portrait--irti{height:640px;aspect-ratio:auto;background:none;box-shadow:none;overflow:visible;position:relative;align-self:end}
+.profile-portrait--irti::after{display:none}
+.profile-portrait--irti::before{content:"";position:absolute;z-index:0;left:50%;top:-74px;width:840px;height:714px;transform:translateX(-49%);background:url(assets/k-slides-sininen.webp) top center/840px 840px no-repeat;opacity:.1}
+.profile-hero .profile-portrait--irti img{position:absolute;z-index:1;left:50%;bottom:0;width:640px;height:640px;max-width:none;transform:translateX(-50%);object-fit:contain;mix-blend-mode:normal}
+@media(max-width:1120px){.profile-hero .profile-portrait--irti,.profile-hero .profile-portrait--irti img{height:540px}.profile-hero .profile-portrait--irti img{width:540px}.profile-portrait--irti::before{width:700px;height:600px;top:-60px;background-size:700px 700px}}
+@media(max-width:700px){
+  .profile-hero:has(.profile-portrait--irti){gap:8px}
+  .profile-hero:has(.profile-portrait--irti) .profile-copy{padding-bottom:0}
+  .profile-hero .profile-portrait--irti,.profile-hero .profile-portrait--irti img{height:430px}
+  .profile-hero .profile-portrait--irti img{width:430px}
+  .profile-portrait--irti::before{width:560px;height:480px;top:-50px;background-size:560px 560px}
+}
+main:has(.profile-portrait--irti){overflow-x:clip}
+@media(min-width:701px) and (max-width:900px){.profile-hero .profile-portrait--irti,.profile-hero .profile-portrait--irti img{height:460px}.profile-hero .profile-portrait--irti img{width:460px}.profile-portrait--irti::before{width:600px;height:510px;top:-50px;background-size:600px 600px}}
