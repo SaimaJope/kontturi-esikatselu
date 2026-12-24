@@ -101,7 +101,7 @@ class EditorialPermissionTests(TestCase):
     def test_editor_can_save_a_section_switch(self):
         from content.models import LegacyBlock
 
-        block = LegacyBlock.objects.create(page=self.home, key="hero-buttons", label="Painikkeet", visible=False)
+        block = LegacyBlock.objects.create(page=self.home, key="process", label="Ensimmäinen askel", visible=False)
         self.home.save_revision()
         data = self.legacy_form_data() | {
             "blocks-TOTAL_FORMS": "1", "blocks-INITIAL_FORMS": "1",

@@ -155,17 +155,18 @@ class HiddenBlockTests(TestCase):
 
         return BeautifulSoup(render_legacy(page), "html.parser")
 
-    def test_hero_buttons_and_service_cards_are_hidden_by_default(self):
+    def test_removed_buttons_and_cards_are_gone_and_the_rest_is_visible(self):
         self.assertIsNone(self.render(self.home).select_one(".hero-actions"))
         self.assertIsNone(self.render(self.services).select_one(".services-gateways"))
+        self.assertIsNotNone(self.render(self.home).select_one(".hero-video"))
         self.assertIsNotNone(self.render(self.home).select_one(".hero-lead"))
         self.assertIsNotNone(self.render(self.services).select_one(".practice-results"))
 
     def test_editor_can_switch_a_block_on_and_another_off(self):
-        LegacyBlock.objects.create(page=self.home, key="hero-buttons", label="x", visible=True)
+        LegacyBlock.objects.create(page=self.home, key="offices", label="x", visible=True)
         LegacyBlock.objects.create(page=self.home, key="people", label="x", visible=False)
         soup = self.render(self.home)
-        self.assertIsNotNone(soup.select_one(".hero-actions"))
+        self.assertIsNotNone(soup.select_one(".offices-section"))
         self.assertIsNone(soup.select_one(".people-section"))
         self.assertIsNotNone(soup.select_one(".process-section"))
 
@@ -173,7 +174,7 @@ class HiddenBlockTests(TestCase):
         from content.rendering import editable_nodes, source_document
 
         nodes = editable_nodes(source_document("index.html"))
-        key = next(i for i, node in enumerate(nodes) if "Etkö ole varma" in node)
+        key = next(i for i, node in enumerate(nodes) if "Palvelemme Joensuussa" in node)
         LegacyText.objects.create(page=self.home, key=key, label="x", value="Muokattu kappale")
         self.assertIn("Muokattu kappale", self.render(self.home).get_text())
 
@@ -193,6 +194,6 @@ class BlockMigrationTests(TestCase):
         home.refresh_from_db()
         draft = home.get_latest_revision_as_object()
         state = {block.key: block.visible for block in draft.blocks.all()}
-        self.assertEqual(state["hero-buttons"], False)
+        self.assertEqual(state["offices"], True)
         self.assertEqual(state["people"], True)
         self.assertIn("blocks", home.live_revision.content)

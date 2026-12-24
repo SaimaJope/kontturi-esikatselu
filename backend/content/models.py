@@ -29,7 +29,7 @@ class Person(index.Indexed, models.Model):
     profile_slug = models.SlugField(editable=False)
     topic = models.CharField("Yhteydenoton oletusaihe", max_length=30, blank=True, choices=[("yritys", "Yritysjuridiikka"), ("kiinteistot", "Kiinteistöt"), ("perhe", "Perhe ja perintö"), ("muu", "Muu")])
     image = models.ForeignKey("wagtailimages.Image", null=True, blank=True, on_delete=models.SET_NULL, related_name="person_portraits", verbose_name="Uusi henkilökuva")
-    sort_order = models.PositiveIntegerField("Järjestys", default=0)
+    sort_order = models.PositiveIntegerField("Järjestys etusivulla", default=0, help_text="Asiantuntijat-sivu on aina sukunimen mukaan aakkosjärjestyksessä.")
     original = models.JSONField(default=dict, editable=False)
 
     panels = [HelpPanel(content="Yhteystietojen muutokset näkyvät heti kaikilla sivuilla. Esittelytekstiä muokataan asiantuntijan omalla sivulla. Tyhjä kuvavalinta säilyttää alkuperäisen kuvan."), FieldPanel("name"), FieldPanel("role"), FieldPanel("phone"), FieldPanel("tel"), FieldPanel("email"), FieldPanel("topic"), FieldPanel("image"), FieldPanel("sort_order")]
@@ -109,6 +109,8 @@ class LegacyPage(Page):
     def get_url(self, request=None, current_site=None):
         return "/" if self.source_file == "index.html" else "/" + self.source_file
 
+    url = property(get_url)
+
     def serve(self, request, *args, **kwargs):
         from .rendering import render_legacy
         return HttpResponse(render_legacy(self, request))
@@ -186,6 +188,8 @@ class ArticlePage(Page):
         if self.legacy_file:
             return "/" + self.legacy_file
         return super().get_url(request=request, current_site=current_site)
+
+    url = property(get_url)
 
     def serve(self, request, *args, **kwargs):
         from .rendering import render_article

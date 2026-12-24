@@ -162,7 +162,9 @@ def apply_shared_content(soup, source_file=""):
             if option.get("value") == person.identifier:
                 option.string = person.name
 
-    for container in soup.select("#people-cards, .directory-grid"):
+    # The expert directory stays in alphabetical order, as Kontturi asked. The
+    # editable order applies to the people on the home page.
+    for container in soup.select("#people-cards"):
         cards = list(container.select(":scope > .person-card"))
         for person in people:
             for card in cards:
@@ -237,7 +239,7 @@ def set_metadata(soup, page):
     robots = soup.find("meta", attrs={"name": "robots"})
     if robots and getattr(settings, "INDEX_SITE", False) and getattr(page, "source_file", "") not in {"404.html", "index-tumma.html"}:
         robots["content"] = "index, follow"
-    if soup.title:
+    if soup.title and (page.seo_title or getattr(page, "source_file", "") != "index.html"):
         soup.title.string = (page.seo_title or page.title) + " · Kontturi & Co"
     description_text = page.search_description or getattr(page, "intro", "")[:250]
     if description_text:

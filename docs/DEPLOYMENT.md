@@ -81,3 +81,14 @@ obtain the actual old URL list and configure approved mappings in Wagtail's
 redirects UI or at the hosting edge before domain migration. An `INDEX_SITE=1`
 deployment still needs a content/SEO review; this demo does not claim to complete
 the whole live-site migration.
+
+## Sivupohjan päivittäminen, kun sisältöä on jo muokattu
+
+`start_render.py` ajaa käynnistyksessä migraatiot ja komennon `seed_site`. Komento tuo uudet sivut, henkilöt ja uutiset ja siirtää tallennetut muokkaukset uuteen sivupohjaan:
+
+- Muokattu teksti tai kuva seuraa omaa kohtaansa, vaikka sivulle tulee tai siltä poistuu muuta. Sama koskee julkaisematonta luonnosta.
+- Muokkaamaton kohta saa sivupohjan uuden tekstin.
+- Jos muokattu kohta on poistunut sivupohjasta, teksti jää näkyviin sivun historiaan ja komennon tulosteeseen. Sitä ei koskaan näytetä väärässä paikassa.
+- Yhteystiedot päivittyvät vain, jos niitä ei ole muokattu. Poistettu uutinen ei palaa.
+
+Ota tietokannasta varmuuskopio ennen päivitystä.

@@ -1,5 +1,5 @@
 {% load content_images %}{% article_cover page "width-1200" as cover %}<main id="main">
-<article aria-labelledby="news-title" class="news-story{% if cover.wide or not cover %} news-story--wide{% endif %} wrap">
+<article aria-labelledby="news-title" class="news-story{% if cover.wide or not cover %} news-story--wide{% endif %}{% if not cover %} news-story--plain{% endif %} wrap">
 <div class="news-article-meta"><a href="/ajankohtaista.html">Ajankohtaista</a>{% if page.publication_date %}<time class="news-date" datetime="{{ page.publication_date|date:'Y-m-d' }}">{{ page.publication_date|date:'d.m.Y' }}</time>{% endif %}{% if page.category and page.category != "Ajankohtaista" %}<span>{{ page.category }}</span>{% endif %}</div>
 <div class="news-story-layout">
 <header class="news-story-heading"><h1 id="news-title">{{ page.title }}</h1><p class="page-lead">{{ page.intro }}</p></header>
