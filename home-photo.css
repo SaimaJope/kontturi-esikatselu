@@ -55,8 +55,8 @@
 .home-hero--video .hero-lead { color: #fff; max-width: 600px; font-size: 17px; line-height: 1.7; }
 .home-hero--video .hero-actions { margin-top: 28px; gap: 16px 24px; }
 .home-hero--video .hero-actions .text-link { color: #fff; }
-.home-hero--video .button-white { color: #0569b5; background: #fff; border-color: #fff; box-shadow: none; }
-.home-hero--video .button-white:hover { background: #edf4f8; color: #034b7e; }
+.home-hero--video .button-white { color: #006bb6; background: #fff; border-color: #fff; box-shadow: none; }
+.home-hero--video .button-white:hover { background: #edf4f8; color: #073a5e; }
 .home-hero--video a:focus-visible { outline-color: #fff; }
 .home-hero--video :is(.hero-line > span, .hero-copy > *) { animation: none; opacity: 1; transform: none; }
 .hero-motion-toggle {

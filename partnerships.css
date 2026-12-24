@@ -16,8 +16,8 @@ html{scroll-padding-top:164px}
 .social-links{display:flex;align-items:center;gap:4px;color:#426880}
 .social-links a{display:flex;align-items:center;justify-content:center;width:32px;min-height:40px}
 .social-links svg{flex:none}
-.utility-emergency{display:flex;align-items:center;gap:10px;min-height:40px;padding-left:24px;border-left:1px solid #dae5ed;font-size:12px;line-height:1.4;color:#355b75;white-space:nowrap}.utility-phone-icon{color:#0569b5;stroke-width:1.5}.utility-emergency>span{font-size:11px}
-.utility-emergency strong{font-size:12px;font-weight:500;color:#0569b5;white-space:nowrap}
+.utility-emergency{display:flex;align-items:center;gap:10px;min-height:40px;padding-left:24px;border-left:1px solid #dae5ed;font-size:12px;line-height:1.4;color:#355b75;white-space:nowrap}.utility-phone-icon{color:#006bb6;stroke-width:1.5}.utility-emergency>span{font-size:11px}
+.utility-emergency strong{font-size:12px;font-weight:500;color:#006bb6;white-space:nowrap}
 
 .site-header{top:-154px}
 .site-header.header-visible,.site-header:focus-within,.site-header:has(.mobile-navigation[open]){top:0}
@@ -74,18 +74,18 @@ html{scroll-padding-top:164px}
 .annual-fee>div span{font-size:36px}
 .annual-fee p{font-size:13px}
 .annual-fee>span{display:block;margin-top:28px;font-size:12px;line-height:1.8;max-width:230px}
-.trainee-hero{background:#fff;color:#1e1e1e;padding:70px 0 0}
+.trainee-hero{background:#fff;color:#0a1f33;padding:70px 0 0}
 .trainee-heading{padding-bottom:64px}
-.trainee-heading .eyebrow{color:#0569b5}
-.trainee-heading>p:last-child{font-size:20px;line-height:1.8;color:#1e1e1e;margin-top:30px}
+.trainee-heading .eyebrow{color:#006bb6}
+.trainee-heading>p:last-child{font-size:20px;line-height:1.8;color:#0a1f33;margin-top:30px}
 .trainee-hero figure{margin:0;max-height:480px;overflow:hidden;box-shadow:0 18px 52px -25px #0009}
 .trainee-hero img{width:100%;height:440px;object-fit:cover;object-position:center 43%}
 .trainee-tasks{list-style:none;padding:0;margin:28px 0 32px}
 .trainee-tasks li{padding:16px 0;border-top:1px solid #d3e0e8;color:#41627a;font-size:15px}
-.trainee-apply{background:#0569b5;color:#fff}
+.trainee-apply{background:#006bb6;color:#fff}
 .trainee-apply .eyebrow{color:#fff}
 .trainee-apply .feature-lead{color:#fff;margin-bottom:30px}
-.trainee-apply .button-white{background:#fff;color:#0569b5;border-color:#fff;box-shadow:none}
+.trainee-apply .button-white{background:#fff;color:#006bb6;border-color:#fff;box-shadow:none}
 .trainee-apply .button-white:hover{background:#f4f8fb}
 .trainee-apply a:focus-visible{outline-color:#fff}
 .application-email{display:block;font-size:14px;margin-top:24px;color:#fff;overflow-wrap:anywhere}

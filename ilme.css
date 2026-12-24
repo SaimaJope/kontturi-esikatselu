@@ -1,0 +1,36 @@
+/* Uusi sininen ilme: samat pinnat kuin vaaleassa PowerPointissa. */
+:root{--syva:#073a5e;--brand-gradient:linear-gradient(118deg,#1b6fb0 0%,#0a5d9c 45%,#073a5e 100%)}
+.site-header .header-utility{background:var(--syva)}
+.service-hero-surface,.home-hero--video,.editorial-hero-blue,.footer-band{background:#0a5590 url(assets/k-syva.jpg) right center/cover no-repeat}
+.service-hero-surface .eyebrow,.service-hero-surface .service-person-caption span>.service-person-label{color:#cfe4f5}
+.service-hero-surface .body-copy,.service-hero-surface .service-person-caption span>span{color:#e4eff8}
+.service-hero-surface .service-person-caption>.link-arrow{color:#fff}
+.service-hero-surface .button{background:#fff;color:#006bb6;border-color:#fff;box-shadow:none}
+.service-hero-surface .button:hover{background:#edf4f8;color:var(--syva)}
+.service-hero-surface .service-portrait{box-shadow:0 24px 48px -24px #04223a99}
+.breadcrumb{padding-block:22px}
+.home-hero--video::after,.home-hero--video .hero-media{display:none}
+.home-hero--video .hero-inner{padding-inline:64px}
+.home-hero--video .hero-copy h1{font-weight:400}
+.footer-band-k{display:none}
+@media(max-width:700px){
+  .breadcrumb{padding-block:16px}
+  .home-hero--video .hero-inner{padding:56px 24px}
+  .home-hero--video,.service-hero-surface{background-position:72% center}
+}
+h1,h2,.home-page h2,body[data-page="home"] h2,.closing h2{font-weight:400!important}
+.footer-bottom{padding-right:0!important}
+.footer-bottom>:last-child{margin-right:0!important;padding-right:0!important}
+@media(min-width:901px){body:not([data-page="home"]) main>.section{padding-block:96px!important}}
+@media(max-width:700px){.service-hero-surface{background-image:linear-gradient(180deg,#0a5590 0,#0a5590 38%,#0a559000 62%),url(assets/k-syva.jpg);background-position:center,72% center}}
+@media(min-width:901px){.people-section h2{max-width:5.5em}}
+/* Linkin nuoli pysyy tekstin vieressä. */
+.editorial-split .text-link{display:flex;width:fit-content;justify-content:flex-start}
+/* Toimipaikkasivut: palstat alkavat samalta korkeudelta. */
+.location-detail>div{padding-top:30px;border-top:1px solid #a6bfce}
+.location-detail>div>h2{margin-bottom:20px;font-size:clamp(28px,3.2vw,42px)}
+.article-body section h2{margin-bottom:16px}
+/* Loppukehotus: pieni K-viiva oikeassa reunassa, ei tekstin alla. */
+.closing,.trainee-apply{background:var(--brand-gradient)}
+@media(min-width:901px){.closing{position:relative;overflow:hidden}.closing .closing-k{display:block;position:absolute;width:440px;right:-190px;top:50%;transform:translateY(-50%);opacity:.14}}
+@media(max-width:900px){.closing-k{display:none}}
