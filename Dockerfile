@@ -12,4 +12,4 @@ RUN KONTTURI_ENV=local python backend/manage.py collectstatic --noinput --verbos
 ENV KONTTURI_ENV=production MEDIA_ROOT=/var/lib/kontturi/media
 EXPOSE 8000
 WORKDIR /app/backend
-CMD ["waitress-serve", "--listen=0.0.0.0:8000", "--threads=4", "--max-request-body-size=12582912", "--ident=", "config.wsgi:application"]
+CMD ["waitress-serve", "--listen=0.0.0.0:8000", "--threads=4", "--max-request-body-size=17825792", "--ident=", "config.wsgi:application"]

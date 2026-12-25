@@ -64,7 +64,7 @@ def main():
         Site.objects.filter(is_default_site=True).update(hostname=origin.hostname, port=443)
     serve(application, listen="0.0.0.0:" + os.environ.get("PORT", "8000"),
           threads=4, url_scheme="https", clear_untrusted_proxy_headers=True,
-          max_request_body_size=12582912, ident="")
+          max_request_body_size=17825792, ident="")
 
 
 if __name__ == "__main__":
