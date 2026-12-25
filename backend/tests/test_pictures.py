@@ -101,8 +101,10 @@ class UploadedSizeTests(PictureTestCase):
         self.assertIn("width-1080", shown["src"])
         self.assertEqual(shown["srcset"].count("w,"), 5)
         self.assertNotIn("original_images", str(shown))
-        self.assertTrue(shown["blur"].startswith("data:image/webp;base64,"))
-        self.assertLess(len(shown["blur"]), 500)
+        self.assertTrue(shown["blur"].startswith("data:image/svg+xml,"))
+        self.assertIn("data:image/webp;base64,", shown["blur"])
+        self.assertNotRegex(shown["blur"], r"[\s()\"'<>#]")  # It stands unquoted in url().
+        self.assertLess(len(shown["blur"]), 1200)
 
     def test_small_picture_is_never_enlarged(self):
         image = self.upload(data=picture_bytes((350, 200)))
@@ -214,7 +216,7 @@ class RenderedPictureTests(PictureTestCase):
         self.assertEqual((photo["width"], photo["height"], photo["alt"]), ("1200", "1600", "Oma kuva"))
         self.assertEqual(photo["sizes"], "(max-width: 700px) calc(100vw - 40px), 500px")
         self.assertRegex(photo["srcset"], r"^/media/images/\S+ 320w, .* 1200w$")
-        self.assertRegex(photo["style"], r"^object-position:top;--sumu:url\(data:image/webp;base64,[\w+/=]+\)$")
+        self.assertRegex(photo["style"], r"^object-position:top;--sumu:url\(data:image/svg\+xml,[^()\s\"']+\)$")
         for url in [photo["src"]] + re.findall(r"/media/\S+", photo["srcset"]):
             response = self.client.get(url)
             self.assertEqual((response.status_code, response["Content-Type"]), (200, "image/webp"))
@@ -368,7 +370,7 @@ class NewsCoverTests(PictureTestCase):
             article.save_revision().publish()
         for image in self.covers(article):
             self.assertIn(" 1500w", image["srcset"])
-            self.assertIn("--sumu:url(data:image/webp", image["style"])
+            self.assertIn("--sumu:url(data:image/svg+xml", image["style"])
             self.assertNotIn("original_images", str(image))
 
 

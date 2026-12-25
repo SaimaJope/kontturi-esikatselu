@@ -15,6 +15,7 @@ from functools import lru_cache
 from io import BytesIO
 from pathlib import Path
 from threading import Lock
+from urllib.parse import quote
 
 from django.conf import settings
 from django.core.files.storage import default_storage
@@ -62,8 +63,26 @@ def original_picture(relative):
 @lru_cache(maxsize=512)
 def _placeholder(_image, name):
     with default_storage.open(name, "rb") as file:
-        data = "data:image/webp;base64," + b64encode(file.read()).decode()
-    return data if len(data) <= LONGEST_PLACEHOLDER else ""
+        content = file.read()
+    data = "data:image/webp;base64," + b64encode(content).decode()
+    if len(data) > LONGEST_PLACEHOLDER:
+        return ""
+    with PillowImage.open(BytesIO(content)) as tiny:
+        return soft_placeholder(data, *tiny.size, tiny.has_transparency_data)
+
+
+def soft_placeholder(data, width, height, clear):
+    """Blur the tiny picture at its final size; merely stretched it would show as squares.
+
+    The same wrapper as in tools/kuvat.py of the static site.
+    """
+    height = round(320 * height / width)
+    # The blur would fade at the edges. An opaque picture gets its full cover back.
+    edges = "" if clear else "<feColorMatrix values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 99 0'/>"
+    svg = (f"<svg xmlns='http://www.w3.org/2000/svg' width='320' height='{height}' viewBox='0 0 320 {height}'>"
+           f"<filter id='s' x='0' y='0' width='1' height='1' color-interpolation-filters='sRGB'><feGaussianBlur stdDeviation='13'/>{edges}</filter>"
+           f"<image width='320' height='{height}' preserveAspectRatio='none' filter='url(#s)' href='{data}'/></svg>")
+    return "data:image/svg+xml," + quote(svg, safe=":/=;,+")
 
 
 def uploaded_picture(image):
