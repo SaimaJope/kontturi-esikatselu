@@ -76,12 +76,21 @@ if (peopleCards) {
   const pageSize = () => 3;
   const remembered = Number.isInteger(history.state?.peopleStart) ? history.state.peopleStart : 0;
   let start = Math.floor(Math.max(0, Math.min(remembered, cards.length - 1)) / pageSize()) * pageSize();
+  let controlsSeen = false;
+  // Fetch the groups behind the arrows in advance, so their portraits are sharp at once.
+  function loadNeighbours() {
+    const size = pageSize();
+    for (const card of cards.slice(Math.max(0, start - size), start + size * 3)) {
+      card.querySelectorAll('img[loading="lazy"]').forEach(img => { img.loading = 'eager'; });
+    }
+  }
   function showPeople() {
     const size = pageSize();
     const end = Math.min(start + size, cards.length);
     cards.forEach((card, index) => { card.hidden = index < start || index >= end; });
     previous.disabled = start === 0;
     next.disabled = end === cards.length;
+    if (controlsSeen) loadNeighbours();
     range.textContent = (size === 1 ? String(start + 1) : `${start + 1}–${end}`) + ` / ${cards.length}`;
     range.setAttribute('aria-label', `Näytetään asiantuntijat ${start + 1}–${end}, yhteensä ${cards.length}`);
     // Keep the current group when returning from an expert profile.
@@ -97,6 +106,19 @@ if (peopleCards) {
   next.addEventListener('click', () => move(1));
   controls.hidden = false;
   showPeople();
+  // Only for a visitor who comes near the portraits, and after the page itself is ready.
+  const whenPageReady = () => {
+    if (!('IntersectionObserver' in window)) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      controlsSeen = true;
+      loadNeighbours();
+    }, { rootMargin: '600px 0px' });
+    observer.observe(peopleCards);
+  };
+  if (document.readyState === 'complete') whenPageReady();
+  else addEventListener('load', whenPageReady, { once: true });
 }
 if (search) {
   const cards = [...document.querySelectorAll('[data-person-name]')];

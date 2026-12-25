@@ -118,3 +118,19 @@ a:hover { color:#b6ddf8; }
   .hero-lead,.closing-action>p { color:#333; }
   .theme-compare { display:none; }
 }
+
+/* Only this stylesheet knows the dark theme. A viewer or a browser add-on may set data-theme
+   on the other pages, which have no dark version, and must not darken them in part. */
+[data-theme="dark"] .header-utility{background:#111920;border-color:#253746}
+[data-theme="dark"] .utility-navigation,[data-theme="dark"] .social-links,[data-theme="dark"] .utility-emergency{color:#bed1df}
+[data-theme="dark"] .utility-emergency strong{color:#9acded}
+[data-theme="dark"] .emergency-period{color:#93aab9}
+[data-theme="dark"] .utility-emergency{border-color:#2b414f}[data-theme="dark"] .utility-phone-icon{color:#9acded}
+:root[data-theme="dark"] .site-footer{background:#0c1117;box-shadow:inset 0 1px 0 var(--line)}
+@supports selector(::-webkit-scrollbar) {
+  html[data-theme="dark"] {
+    scrollbar-color: auto;
+    --scrollbar-header-color: #0b0f13;
+    --scrollbar-track-color: #0c0f13;
+  }
+}

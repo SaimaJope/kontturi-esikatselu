@@ -21,6 +21,7 @@ import re
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
+from urllib.parse import quote
 
 from PIL import Image, ImageCms, ImageFilter, ImageOps
 
@@ -159,7 +160,7 @@ def pakkaa(kuva, src, r):
 
 
 def sumu(kuva):
-    """Pieni sumea esikuva data-osoitteena (alle 520 merkkiä), läpinäkyvyys säilyy."""
+    """Pieni sumea esikuva data-osoitteena (alle 1200 merkkiä), läpinäkyvyys säilyy."""
     lapikuultava = kuva.mode == 'RGBA'
     for w, laatu, alfa in ((24, 60, 60), (24, 45, 40), (22, 35, 30), (20, 25, 20), (18, 10, 10)):
         if kuva.width < kuva.height:
@@ -180,7 +181,18 @@ def sumu(kuva):
         uri = 'data:image/webp;base64,' + base64.b64encode(data).decode()
         if len(uri) < 520:
             break
-    return uri
+    return pehmea(uri, w, h, lapikuultava)
+
+
+def pehmea(uri, w, h, lapikuultava):
+    """Kääre, joka sumentaa esikuvan vasta näytön koossa: pelkkä venytetty pikkukuva näkyisi ruutuina."""
+    korkeus = round(320 * h / w)
+    # Reunalla sumennus haalistuisi. Peittävässä kuvassa läpinäkyvyys palautetaan täyteen.
+    reunat = '' if lapikuultava else "<feColorMatrix values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 99 0'/>"
+    svg = (f"<svg xmlns='http://www.w3.org/2000/svg' width='320' height='{korkeus}' viewBox='0 0 320 {korkeus}'>"
+           f"<filter id='s' x='0' y='0' width='1' height='1' color-interpolation-filters='sRGB'><feGaussianBlur stdDeviation='13'/>{reunat}</filter>"
+           f"<image width='320' height='{korkeus}' preserveAspectRatio='none' filter='url(#s)' href='{uri}'/></svg>")
+    return 'data:image/svg+xml,' + quote(svg, safe=":/=;,+")
 
 
 def kasittele(src):

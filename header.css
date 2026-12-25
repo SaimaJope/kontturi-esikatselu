@@ -8,11 +8,6 @@ html {
   --scrollbar-track-color: #e8e8e8;
 }
 @supports selector(::-webkit-scrollbar) {
-  html[data-theme="dark"] {
-    scrollbar-color: auto;
-    --scrollbar-header-color: #0b0f13;
-    --scrollbar-track-color: #0c0f13;
-  }
   html::-webkit-scrollbar, body::-webkit-scrollbar {
     background: linear-gradient(to bottom,
       #0a1f33 0 var(--scrollbar-utility-bottom),
