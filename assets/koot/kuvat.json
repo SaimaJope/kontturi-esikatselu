@@ -1,0 +1,1195 @@
+{
+ "assets/anniina-korjus-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRkYBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSI4AAAART6CgjSQ1dS6Y7yEiAjAOMf1EuI1tW1XO/xUouZM7sUPqEDvETu4VvH/qfVpCRP8nAHIu8qDNbQeRbvJ9lDTBOWXL07zIkSb7Jle+5kMeNRVh0hbkKTZ5JqqKs7Yg/81IMREkHyUPQHBJSXLpA8h+KB+lilA8YwBtTQJgnCr+0kSTAbDWlIDgTFXZ6mUAVlA4IJIAAADQBACdASoYABgAPt1cqU0opSQiKA1REBuJZA28xUbwdGzsrdtFBJCchzl+E0/1LgD+6NCWf+G1ykMSkcQ/8F9eK3h+0QN2K09S+VAWyKzKlcOfrSBIxkFQOFkDG4tPdPhRz3kuVoZhsdH7/k6UDe/ykRsP1jicgCiQ0bhnFLoxMf+IHzcemXAgC7zvBzyeIV5AAA=="
+ },
+ "assets/anniina-korjus.webp": {
+  "size": [
+   353,
+   600
+  ],
+  "widths": [
+   240,
+   353
+  ],
+  "blur": "data:image/webp;base64,UklGRmoBAABXRUJQVlA4WAoAAAAQAAAAEQAAHgAAQUxQSKAAAAART6AmAAg2psPefCIiAHf8c07gtrb2tPmkCWQYINxzak7vyn24Ng+AE9jfvIIZIvo/AQCgYFYb37R+74Uh6mKpqYS/wJCyMkxqp9DQuPRL7TSwv/uAeo5kGQKTmmS/BNaNtgJOgyUatSXU05aSZBViUmu/wBJLTLKW5ENAnbORPArAe47kQwBKiyWgElpSkj8JTGq3fwBMGpJVAKwHLXQBVlA4IKQAAABwBQCdASoSAB8APt1apUyopSOiMAgBEBuJQBfpP1Ra9bfbDbimvP4Tei9CW2hnD3Yt0qQ4AP7Y59A1z5ZAPQI7qqNlGrjmiaePThMuZLq6gL1S2EOQgWfwQ5GxAYw5Scz6CPhdWYXX2twHj/QHAePTMScuUjlgLmGMoWwP6hWppN8bG4mjXSpBYHDTLJDX5Zpf7tLomRZvosiTS+2hlC8hIAAAAA=="
+ },
+ "assets/harri-kontturi-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRmQBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSKMAAAARb6CgbRs2VARnfxERyJrYrqnvIZzYtu0mNwkD6B4FtjcZicRhQYLDInuTyFg6yF58nwDkjob//mIIEf2fAADwJpJ+iHa3HxG8reerYAhTsmaqwnuyoTWyhB3pCN4t6XiECekEhbHLaymg8V6V/D/2wSXfq6wBeFtPknxXTSC8o9IJArGbahMC7LvqGgGKHyEKlL+qdw6oaNWlvFYBqLs6zT8BAFZQOCCaAAAAsAQAnQEqGAAYAD6lQppJpiOioTf6qADAFIljAMq0IgkrrmFZjZhDue8n3kocAAD+6Obbl7uRPc131F7x+tc3RHDTA0+Q101iBEVTcDqG34dDynmGqp1ODM70Lgsz72GaHmv3f+f/O5vxFEgpTe9FMhjZOx72SYhQLtnNVADVLEZj/MOYUJlFC+VOgeNN1+gdgaFSoA5F3HAAAA=="
+ },
+ "assets/harri-kontturi.webp": {
+  "size": [
+   480,
+   600
+  ],
+  "widths": [
+   240,
+   360,
+   480
+  ],
+  "blur": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4WAoAAAAQAAAAFAAAGQAAQUxQSKYAAAARb6CgbRsWF8HbjYgA99677/ouOK217U3ePyyQwgAddAeLDK4pJKo5cMXF4opD9rICvmYB8n/TfN9/YISI/k8AADgOjIluRRlap5lnmEa3uGQH+p6TEOh73jDRYV1J/SgcpZWBbgOPJTaa6JZjhQcRhb4C0PgSEY1ZK2JzC0BfWLCJsIz9ZytotmSBMLZMoa8Aey3UAdg7+slXJmqylWY9BSAQxhYAVlA4IJAAAABwBACdASoVABoAPrVEn0onI6KhsBgMAOAWiWcAwZAPCcpGJPeBzY85VdZ6PAD+FjKr4ymeS1Sz6w2amqmc16WYHMT2W0lOdBn+ZnEdM9zD+FjkMhX9PLF2Jt4z716t7c8vjIOcEhhTpekFmw4In7WhCOK5WzAzDIt/1cKS24l2Ydj8gVh/i+Yf8tzBs5QAAAA="
+ },
+ "assets/heidi-hamalainen-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRjwBAABXRUJQVlA4WAoAAAAQAAAAFQAAFQAAQUxQSH0AAAARP6CgbRsWF8vdiYiAI74FR40kOVL1IrAAzv79/T2AtQDONIKZ4q/uGR2EiP5PAABUtcAv7486sf9qm+git175Ji/ifciXtwj/2QVyLpx9zLhGUhsBUPYk+awB7IPRswAd3akAek9blG+P25yXZMwN+oRu0SV4xjUmLtiHFABWUDggmAAAAJAEAJ0BKhYAFgA/AXCtUKsmJCKoDVFgIAlkAFZ1A6XONlByd55VCqP651c6gAD+U/ibCPx7DU+NWVrfmyxqSxUyrXrvViB9jBB65X9ZXCFZ2LnBbjbm7ePuPSFsl99Xv7cdKtpHlHURSkQoS2neUVQykYbVgq9BgyrZDJf70JSVe6kMh3jcbvtRW7ZBxbPS2MTNHCVYAAAA"
+ },
+ "assets/heidi-hamalainen.webp": {
+  "size": [
+   429,
+   600
+  ],
+  "widths": [
+   240,
+   360,
+   429
+  ],
+  "blur": "data:image/webp;base64,UklGRkIBAABXRUJQVlA4WAoAAAAQAAAAEgAAGgAAQUxQSHwAAAARP6CgbRs2VSbt/omIgP6YlXAQSZIi9a6CIwHw/wJYAK2AQwFPCvbafwxoiOj/BMBf9ME4zrVWjDwE7cObI2lt5hqVY+ZaaRv/+wCgGEimCKD9kPzXIpPkAcBxE7dgJccafV22ireFQaQA4C5uYhDJsUageCu19fc0Fg8uVlA4IKAAAABwBACdASoTABsAPwF0sFKrJqQiqAqpYCAJQAJ45BSz3/vof3Sw6FM1ViKB6AD+r2aTN4zukjWUAhx6eayv7st/lXo/HJJ0c9uqwlRDPqE6Us7lnn98gXmgEC/4He4Xn/UfiFjD5lrPu0PIArgc42V1I02/jjRRdHLiobYZYRHePu+uXaVdR67man0KM9QvNr3vJpIlBd901+56BOLjUgAA"
+ },
+ "assets/helmi-helotie-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRloBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJ8AAAART6CgbSM3diD2vvuPiAAt/zkvEW4jSXaVff8noH20rcHW2BpsrOejA/gqAbHxvnc/hoj+TwAAeO0A8ug8U9Ix06HgvVj0hVZC7pWQknfHNkxJ7Qol+Y+ElCz6tpYxVw24t3iriqQOjdG7JvmPjGNFksXAeNQG5wC8J60LBXgv214BrcR2d4BWatMOMCwFFxhVtn8ILKXIKBoc6rw2ihgAVlA4IJQAAADQBACdASoYABgAPt1krE8opaSiKAqpEBuJYgAAJbzMdtJF5hifK+2r/QFW9jOnWAD+402Uq+7nw76FxHgzOMueDj+8+Cuebdw0q5YuGu/9U6cdKjAVvLzmmIJ6MBW0UzuLwVlGDPJVzli0vuRU9rr9JVLfn8ZNjm+Vm3b4+bvkqsVVeN/PSxCmnfyMnJ32pZpdaAAA"
+ },
+ "assets/helmi-helotie.webp": {
+  "size": [
+   429,
+   600
+  ],
+  "widths": [
+   240,
+   360,
+   429
+  ],
+  "blur": "data:image/webp;base64,UklGRlgBAABXRUJQVlA4WAoAAAAQAAAAEwAAGwAAQUxQSJYAAAART6CgbRsWF8bdiYhA/hj9C05s23aT+8MEUj1dg4qOAktUNN13fBojSO5433t/DBH9nwD4h3NnFNelcexzp4QPVoH25N3jl1r/lTJryNyJciArET5I3gNRk/xNAEwbkYiW5D8FsBlEBmCrrEU3+jEHMG0pHBCeRpJ7B6AQlTiIewCg9CgGa9ZaYU1y58SD/K8EjiN/CQBWUDggnAAAADAFAJ0BKhQAHAA+3WCmTqiloyIoDVEQG4ljAMoADIIb1zagWAXcM8nD71L10/jY6KBwAP72kX+aGTYxKoseuB3TQCIsz53H3LKXJSFYLKosZegHx1NCkFXOh1QPxF/ZYezpH3bXebivSCpTOsvsDa8cEwtp7e5mjOxDfsG+kPNHaOdzdx4zXPlIFOYoQY5MxGbYUKqffucwqiAAAA=="
+ },
+ "assets/hillevi-kontturi-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRloBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJQAAAART6CobSM2VRbr1usiItDjb14V3NbW3ia/7AUkh544QKbOUGfqDHWmd5xA+uZVOIwQ0f8JICLi1YDs1fU0sC3zb4+Z+BNYWCopcPNNLQn8ItNQAqVNAWX8F+kgVgoom1pl/QaAecCIhrnSvrOQ+FHBWDSJJ7AOWCWzLVhL2vbeUNnu3sHhFz7gED0dyih1iXOXpnICVlA4IKAAAABQBQCdASoYABgAPt1cpUyopSOiMAgBEBuJZAC+d46BGGc5v907Uvhu6JEvy/lw6mge4sAA6O1YGcWWmL9Hsyw8PfSDQ4Uj/1h4MbNOeL4afaA0aT3AjHO6k2fUxJcbV+5NVKkSiQLhb6MOvOFkZ66vMlZoif8/p727qu0U12S+RYok1Y8YFzun3bpDhUsf4Lf9ZPeeW33YtVvfFx54gAAA"
+ },
+ "assets/hillevi-kontturi.webp": {
+  "size": [
+   443,
+   600
+  ],
+  "widths": [
+   240,
+   360,
+   443
+  ],
+  "blur": "data:image/webp;base64,UklGRmQBAABXRUJQVlA4WAoAAAAQAAAAFAAAGwAAQUxQSKEAAAART6AmABI2SAe4hpdEREC7fDzCUW3tafQlNZCkFcACBvc8e549C2ABJQXtrzdkIaL/EwBfkSrb/J5bxKXZMFNc0plbKnqGpkFHf5OYOwxvPf1zBkBcG6J2rQDEJRHRrwAw67R2yoBtr9GGQbzIeOaIS9OTY1CZ/iEGtSVC/O4NbQQxrw2/CEgqrT0qIDY8M+bA4VMaAq3S/qFLBGDQebURAABWUDggnAAAAHAEAJ0BKhUAHAA+3WSnUCilIyKoCqkQG4lAGJ8f4BzSA9yPnKCbmqrMnqegAP0U/u3kNBnboDjyi5MtpM9WcOo8TjGUQRppgOfc8rCrTXUc/0HKYN8JL2GKKPGn2jpYDlAGFpTAok/aeD//hCOWeg0z4R1iE+9+UOwdWpJ5RanFhC2GEH/5ixzX3nPLq6uo7EMhI31Fj10YQKAAAA=="
+ },
+ "assets/janika-pelkonen-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRmIBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJwAAAARb6CgjSQ1dQqY7yEiAspw3AI/Ggec2No2JS8/G5jJmjRCkm2QHJpWmkOzUYnEv9LMkMjOG0De1fzDcQkR/Z8AqPMA5uyyFqbDS8YGr5m+uakjd45udidLq6v4S0/WBq8ja9dGRrqsJ4dNoHjnF8nbygGQ9iT5LQWAYlQoIwDVpBkSwGup/S6A9GFTjDb7n2EJHCebypTDa6xaWgBWUDggoAAAABAFAJ0BKhgAGAA+tUieSackIqEwGAwA4BaJZQDE2YvWQRuLdGy9VGzwDuoSfSWvv2AAvxop/zCQZxNqQUAyntAXmhFVoXFgDe+oYEUX4kBoRfyvGWsjOuXgCrza1pTnZm4+CtNAjLHIAIEHUsudpOg2hZ15c50o9sVZpkHD2RjSMqvjL0KHvZrajW+vd6riU3E2cL7CzN13zyKyRnZ2wAA="
+ },
+ "assets/janika-pelkonen.webp": {
+  "size": [
+   600,
+   600
+  ],
+  "widths": [
+   240,
+   360,
+   480,
+   600
+  ],
+  "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwBACdASoYABgAPrVMoEqnJCMhqA1Q4BaJZwDIXBDR1zkd8VXgKfSYeLXq+2JaYAAA/vizEUIylS35ZvDFkXpyLErtQcLRV7wsrZKZuzVBohEe6ZK8N8mFLg357dGRCPFr6YEkr9LEssABaZYeDf6ehYHSqkmbylkAAA=="
+ },
+ "assets/janika-raty-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRlgBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJwAAAART6CojRQ4ti5O4EVEBDxf7l3htrb2NvmkCRx7co0q12RaXLkmU2cGSFoA+ZvX/88MEf2fAACIOgl0t5slSrT5PnpK60VfGGn4IyvFBfJopVEgn6lSkz6TVo1cKhuZtG70hWhD0hcGQDR+k+QxBdC61g0/AOACxYUBylqqLLBWThbRmfIzRfRSfIbWW+vDBW2AkcbCjGptaco/KgtWUDgglgAAADAFAJ0BKhgAGAA+3WCnTiilo6IoDVEQG4lAGRqCIS3Q37dlgN7wvdWfErNbpg/JWNLiAP7uhaei/4ZWUpLs4Yk8pe9tMyImQCwdFyNHvBuqvgEX4jrJr3Whjd6ilLBqoB8iqdGxBjd/lsYIwrMFd4ediGfb19tXR8Em9EAgT7alPV5HjoLucjJBeghRSX4KyhxhEwAAAA=="
+ },
+ "assets/janika-raty.webp": {
+  "size": [
+   429,
+   600
+  ],
+  "widths": [
+   240,
+   360,
+   429
+  ],
+  "blur": "data:image/webp;base64,UklGRmQBAABXRUJQVlA4WAoAAAAQAAAAEwAAGwAAQUxQSLQAAAARb6CgbRs2VALdvxER8GnLWp+vIpxm++cmv7sJklA0CjQOZC+ytxVweXA4sDhQRfamewag3ALk/tPcHx5GiOj/BACAbYO3qnnJxdfTEFd+ejHO9VWSG2pVEoY10dThVvQlfibqBwBYvSfRoSWByEkTqVkQSD2IiLwoUP4YKgG4PlMSGGiDOsIac11pLbi+tJbcSFoTRnUlXN/wigKphzEPAZEVEwSspXEMf/Ni/1CMNhI/lARWUDggigAAALAEAJ0BKhQAHAA+tVCiTCckoyIoCqjgFollAMkQENEIdSXRIdSKH5BO7Qy86AAA/vDOPbm72jIcJoC5mhQpjjenzPfKmnr72jVjZjsNFVt3iSP7c3+0pHozMDx19OLgJnYuMYccRSwrmq++xpy69Zzi+ZNtxXRT0+T2BnOZpk6rOZ1DFjK7/SqoAA=="
+ },
+ "assets/jyrki-piiparinen-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRmoBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSKcAAAARb6C2bRs25D29JyICecdrv9O7BKjZtr2p3j8T0HUHWxQ2EovMCnGo5nqTvVkc2A4DwDn/BPzvNOT7Z4jo/wQAQKicURDdYSMmhHp/z4oSDkZ70pm0OBj60szQd4LQMWxL9S99ZaE9ITQ32nMCQrUrOc0FlFZf8llVAEK9P5KcRgEkL+bnmABQfPNXVwC4gqcs2HZs9jGgKJzigCu8Cja6qizYdmyOcQBWUDggnAAAABAFAJ0BKhgAGAA+rUacSaYjoqEwDADAFYlAFvcxeZbE47SmFzBZ/YkIElBE9DQag4AA/lRL0OTej5yGMYgkpPYMq2kIu/0guWYn0/wzly70TpvbZti/2W/tnGRWKJHgnpsGcay908GQJBevCwAothv+hMZ8A3cRErvk1fpJa7KJ4Z+s3Ma6CQXykfkjq0v5DWwR+dGKvYAXtwAAAA=="
+ },
+ "assets/jyrki-piiparinen.webp": {
+  "size": [
+   480,
+   600
+  ],
+  "widths": [
+   240,
+   360,
+   480
+  ],
+  "blur": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4WAoAAAAQAAAAFAAAGQAAQUxQSIQAAAART6AmABI2RwY+cBsRAb3m/EW4rbVtTb4/E+gAQWuH2umd2umdAWIL8Oeb18IIEf2fACjreZI76Rmh/dr5wsh+w3+0Na2fop1I7th+61z7WeQLQ9yjRbwFJIoRMW8wCSLi0Cj2mpuj+IaKvKHAhVHsnTIxszAA7oPkA3JnmgAAh0KxlABWUDggkAAAANAEAJ0BKhUAGgA+3WasUSilJCKoCAEQG4ljAMhoEdIisIJetAkwbTLxgJAGU6MAANWk2IB6dOAij/fPfNFMkLEImEuKW3iLoloGS93LL7Cpw3pGnGergnHU2PVqOQT7dj/EpbS32JPvzaffwDYsbf0VdM8auhZV9C68rPY+ckpbhfGzMk+ORnMIbu1BaugAAA=="
+ },
+ "assets/katri-virtanen-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRlIBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJMAAAART6AmABI2Rwe4cBsRAd18p59wW217qny5E+TKAHjv1A61U3t6vNdMQL55yR9WiOj/BACALiQKYn42SKTJ+1YW9NHZtvLlnuQ4aBUJL9KkIfewLMQK1Z+yR3e/pG0lAHT37EiakgJyJ0eSdhQB1Re9JgU6X989AybOZ8vAWqpAbyi2lT5KI6VP0irSD8mkuad0/wMAVlA4IJgAAAAwBQCdASoYABgAPt1gp04opaOiMBgIARAbiUAZQADxilezaJf3qqCZwQQQdS8XAy96QAD547rMMWGokOgEy2yQtf71TkKrYRZ2eDaq1UK8msb3lm3zvY2SOw5xLxE48IsQLhpXGPk4/tZufRhXxgqxk2UzaRWszUlPR5eGJd2e4ndERapaQqVlz8sIF9VnSVs0/SdndkwAAA=="
+ },
+ "assets/katri-virtanen.webp": {
+  "size": [
+   660,
+   900
+  ],
+  "widths": [
+   240,
+   360,
+   480,
+   660
+  ],
+  "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBQCdASoVAB0APrVMoEsnJCMhsBgIAOAWiWMAw3AQ8M/OBKMj9oLQzbntCsTbRTvZ5sjAAP701+vVMV6SDJYGYQi3U6W9TOGBenTwkdamrV/dAFQIrI5VqaAoqsslbaBiqDDSkZUtOVbq9y8LGAEwsLMMTc1Oln8nPAUywR75XBFmM7VvKF/TiJi+PvDCnfEPMAAA"
+ },
+ "assets/matti-tolvanen-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRkIBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJEAAAART6CobSM2VxDjxut6ERHY283kCbexbavKudCA599zPHZih9jJnQK+vAp4t16elRDR/wnAv1+D3ltPa7ph/ol1Byn6uqPkOakqd3aEg+SBiUig9h8sYlL465zFLiIA/iln5uJaBzDM+V8kAI5SwXNC5cHqPaGSam4leLpvGV6ma1i0fhrRxNAgxkLqEhx0PDAjAFZQOCCKAAAA0AQAnQEqGAAYAD7dYqhOKKWjojAYCAEQG4lAF2ABXS2F1FnPf6D6sxypOYsTppAA+dxuHQlnGrrSHddGYBqGC+7pW8dUxSFdUAulxc/lIBKYP72wD2jr4tYKyV/C8lPl5F2j42zrEFYxAJv1RXgmfiH/K6r59JJetYE1xJmzWRQzLulIGjWqkTgA"
+ },
+ "assets/matti-tolvanen.webp": {
+  "size": [
+   600,
+   600
+  ],
+  "widths": [
+   240,
+   360,
+   480,
+   600
+  ],
+  "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABQBQCdASoYABgAPrVOo0unJCMhqAqo4BaJZQDBzBDetIj37P1ur+nNhRcQZ33JvdG65AAA/vizHe17IVNdwYxo55bx63gPoJAcx3QD/L8oASiP6ZRsB2Dig22BXJtmfShgywcoBBlsyi85Hr05N5w5Q+QgkJXB2r3K41gVZUN4he9L9LNhdmJyo9CGa/EssK1JO+NJAAA="
+ },
+ "assets/news/news-anniina-korjus-asianajajaksi.jpg": {
+  "size": [
+   540,
+   540
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   540
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYABgAPp1AmEmlpCKhN+gAsBOJQAARHNpqBgIuxGK38CqsAAD+8pfeb0bRbpx+/mSI4nIoOjJc5pdhruwl+RuvcIjDE6qS863CxjG9kSV5x/LVMGST4OiytsAAAA=="
+ },
+ "assets/news/news-cloudian-yritysjarjestely.png": {
+  "size": [
+   360,
+   360
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   360
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBQCdASoYABgAPrVQo0unJKMhqAqo4BaJZwDH5A6/54fnff4udbxiNiZsxmSs6EXvrth1sAD+8rS4p+rvTsmnD2HTQk8DUUQLqJL1y87+mMaIcRXp0/XiLpv3wJlPX/F4MZTljSD7j77vApeOCTVPMEWtgqogZyBGLkYpF/+1Mw5A20xtLV5YAAA="
+ },
+ "assets/news/news-heidi-hamalainen-toimistopaallikoksi.jpg": {
+  "size": [
+   1080,
+   1080
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   800,
+   960,
+   1080
+  ],
+  "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwBACdASoYABgAPrVEnkqnI6KhsBgMAOAWiWUAxnwQtfszkG0JLobUnE+yYzUCvfAA/u6IbYKogZsKz5QbV0nSF9fh7Rzcf548c7VfiHB/RlvBciRoVgUn79Eu7kZkdhoSs4uhqYHOy9dV7g9npBQmG3F0AZgA"
+ },
+ "assets/news/news-hillevi-kontturi-karvinen-asianajajaksi.jpg": {
+  "size": [
+   300,
+   300
+  ],
+  "widths": [
+   160,
+   200,
+   300
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBQCdASoYABgAPrVQo0wnJKMiKAqo4BaJZQC90BDetE8otcRa8VLDAicY4i60r5fdgAD++LMYyfjFkVCkq5xqtjwuwgSS+F1nq2SMM53Q7NvK6Ede/b32KaYPzQUYUa04ozH3nIco5TUYIkC79tcqI+hBPS+9ZNtkKr1CJrFI3Aj0sLycWfUAAAA="
+ },
+ "assets/news/news-hillevi-palasi-tyosuhdeasioihin.jpg": {
+  "size": [
+   1080,
+   1080
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   800,
+   960,
+   1080
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQBACdASoYABgAPp1AmUmlpCKhN+gAsBOJZQDOODJQcYSqq+mIl3iBr7z5hCAA/vKj4Jg2PsnpTS0SC1pUS55dZzYKQVoLmmp/ir7gOwmC3NJ+Uq/vd2q6CDhf8eDjkn+bldY0vwoOOqcBoAA="
+ },
+ "assets/news/news-janika-pelkonen-lakimieheksi.jpg": {
+  "size": [
+   1080,
+   1080
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   960,
+   1080
+  ],
+  "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACwBACdASoYABgAPrVKoEonJCMhqA1Q4BaJZwDKtBDQthGiUtBvVTCJyqp40g4AAP74sxFCMpUt+WbwsIXQSocDEsVytdLPhp/r1tyz3B0ss3IBXrnyukmdu+Xr73LhXdnQOcCBnNVD0ZJxVT3FyTfk8H/bKs8irwAAAA=="
+ },
+ "assets/news/news-janika-raty-asianajajaksi.jpg": {
+  "size": [
+   1080,
+   1080
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   800,
+   960,
+   1080
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQBACdASoYABgAPqlGnUmmJCMhMAwAwBUJYwAAW+qtvmy+HiXR6dhwdVIAAP7wxZime3ZefR+/PggsWPV/QMoJSIe250t4VUCqjQTffqVdrv0veCEzenj899RhBDHwAAA="
+ },
+ "assets/news/news-janika-raty-lakimieheksi.jpg": {
+  "size": [
+   1772,
+   1772
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   800,
+   960,
+   1080,
+   1200
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwBACdASoYABgAPrVKnkmnJCKhMAgA4BaJZwDAKCHfjYdhQtlk6BDEXQAA/vaJoS94+263lorWy9qKtI/1yZ+5/857zdyuVSlq3UkWFNBi+QAbplmbaH6Mw3PFyBHSHUyVAw3Y9AAAAA=="
+ },
+ "assets/news/news-janika-raty-osakkaaksi.jpg": {
+  "size": [
+   2550,
+   3569
+  ],
+  "widths": [
+   160,
+   200,
+   303,
+   423,
+   633,
+   961,
+   1081,
+   1201
+  ],
+  "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwBACdASoUABwAPrVQoEqnJKMhsBgIAOAWiWcAyrQQ3dhc8Q9hpKcHfkNSnxmkuAAA/vi5qmgZSWqRCT8/ibxqLXiAEhonFb97toU90mqolbCYfJyqXSX4RxxWkm1sLbW3ufAJqmP68tRgGtdO58D+LeejgVHGHRg9LRpDHBQqFbRilvWCITnKQp/bOrjRf9bKRakAAAA="
+ },
+ "assets/news/news-jyrki-piiparinen-yrittajien-varapuheenjohtajaksi.jpg": {
+  "size": [
+   1080,
+   1080
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   800,
+   960,
+   1080
+  ],
+  "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBQCdASoYABgAPrVKoEsnJCMhsBgIAOAWiUAYyAIVS/tjd9/JW9H0D99ZBg6FVbinAAD++Lhi/qES6eVyKz6t9BsvVqDeGnnghzQnrK2DVIYbwDwW8oxOwlfoQ9h1FslGM6+QGYCrnl7DzeJlJXscCUnvbM8uZ+h/B+7qEFocTrvLlXMk2+F7XuhOaROcASEAkAAA"
+ },
+ "assets/news/news-katri-virtanen-lakimieheksi.jpg": {
+  "size": [
+   2550,
+   3824
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   649,
+   813,
+   975,
+   1079,
+   1199
+  ],
+  "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBQCdASoUAB4APrVKnUonJCKhsAgA4BaJZwAAW/FdS2H4tfjx27UeR+VYDThN4IsggAD+8dz+RmbCPfQMFjLKoUlyMpHcP3IL9tpYwfbmOibfY0LgU6oBTNth0/ByN7Udw77i0B9DRuXmVZlTVL8xWolRnuYcVoKci1AAAAA="
+ },
+ "assets/news/news-kristiina-vola-asianajajaksi.jpg": {
+  "size": [
+   526,
+   595
+  ],
+  "widths": [
+   160,
+   198,
+   305,
+   526
+  ],
+  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACwBQCdASoXABoAPrVOoUmnJKOhMAgA4BaJZQCsBrbw8EQ1yuikUHHW1J01IGhyhUwniOkLfYgA/sRTXc3a7f2IP6/63WRyr8Rz6eKCw4Oq6NJhF3/J+QogZZ8K53q8dUPACM4w9Z3hk4UXPulxKTH+T4c08XmV+ZGNx9MhAIoLvu49SoXoRsvJPWm+2hukeYVmcM77TilrpfKwJ1EpAjJ13ikL2FyZ8Hjas2pmI5CRtkO1ob0j7FjM/1yAAA=="
+ },
+ "assets/news/news-laajentuminen-lappeenrantaan.jpg": {
+  "size": [
+   2000,
+   649
+  ],
+  "widths": [
+   160,
+   197,
+   302,
+   416,
+   641,
+   792,
+   946,
+   1094,
+   1208,
+   1809,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoYAAgAPrVKoUqnJCMhsAgA4BaJZwAAW+zlPvy15NMSRUAA/us24FYUwQcHo6LKtoHCOE+3PvaoX9I4MyS+cDd1g1vtwCb6xwqAAA=="
+ },
+ "assets/news/news-lappeenrannan-toimisto-avattiin.jpg": {
+  "size": [
+   2000,
+   649
+  ],
+  "widths": [
+   160,
+   197,
+   302,
+   416,
+   641,
+   792,
+   946,
+   1094,
+   1208,
+   1809,
+   2000
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoYAAgAPrVKoUqnJCMhsAgA4BaJZwAAW+zlPvy15NMSRUAA/us24FYUwQcHo6LKtoHCOE+3PvaoX9I4MyS+cDd1g1vtwCb6xwqAAA=="
+ },
+ "assets/news/news-matti-tolvanen-advokaatissa.jpg": {
+  "size": [
+   1080,
+   1080
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   800,
+   960,
+   1080
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwBACdASoYABgAPrVOo0unJCMhqAqo4BaJZQDH5BEczghfvhGbDNw1ojGVcMAXpjAA/vizFj5zn7ckJIUsaXw+esNCgyhLjwDHUGnYtTqT7fgJ2D2meqhk4TweGI28ag2fw1AeSufoqFL4cW82J33zjR7LE+SvQ6yNGuqMITgVTXv7P7oXgUsHJBDF+uqqF14AAA=="
+ },
+ "assets/news/news-matti-tolvanen-neuvottelevaksi-lakimieheksi.jpg": {
+  "size": [
+   1080,
+   1080
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   800,
+   960,
+   1080
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwBACdASoYABgAPrVOo0unJCMhqAqo4BaJZQDH5BEczghfvhGbDNw1ojGVcMAXpjAA/vizFj5zn7ckJIUsaXw+esNCgyhLjwDHUGnYtTqT7fgJ2D2meqhk4TweGI28ag2fw1AeSufoqFL4cW82J33zjR7LE+SvQ6yNGuqMITgVTXv7P7oXgUsHJBDF+uqqF14AAA=="
+ },
+ "assets/news/news-niina-kukkonen-osakkaaksi.jpg": {
+  "size": [
+   700,
+   700
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   700
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoYABgAPrVIoUunI6MhsBgIAOAWiWcAyrQQ7/HjHTJOZPZWoAD+8MlxwME4i4pPtY+dLFQRI/6kAhdxY3tyHxkXwvZDqCh+zbFJ/Hb9ERRDGgAA"
+ },
+ "assets/news/news-nina-huikuri-sihteeriksi.png": {
+  "size": [
+   1266,
+   2048
+  ],
+  "widths": [
+   162,
+   199,
+   298,
+   416,
+   646,
+   803,
+   960,
+   1083,
+   1266
+  ],
+  "blur": "data:image/webp;base64,UklGRiYBAABXRUJQVlA4WAoAAAAQAAAAEAAAGwAAQUxQSIQAAAARP6CgjSQ1dTqYniEiAobO8wvhqLZttbk/Cj4JCM65czaAAgJPQfL899NaVRDRf4Vt2zZMuucdiIZUwtfdtP/Kc7O+hZukmepgmqynWKgWAOT1oLv5Oa/MVAPyycw8uceck4BcnEdEhnx3vhEGrYdMUH0M5Ovwt6Df/f8jX/z/Q/5FngRWUDggfAAAALAEAJ0BKhEAHAA/AWqwUSslpKKwGAgBYCAJYwDE2BA/nKXOht5hZ5gKw8edGgAA9yVbl6AVPs3ZRKun8iX+BunacDfh4V3PQTJcyEbIj+wMMuEs5uFC8ZUPsjfoA7RqTUvZ9D8zVrPzLXBzfprnwP/8dx4/wBbWlLQAAAA="
+ },
+ "assets/news/news-oikeusjaksaa-kampanja.png": {
+  "size": [
+   1280,
+   1280
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   800,
+   960,
+   1080,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADQBACdASoYABgAPrVKoEqnJCMhqA1Q4BaJaAC06A9lOIOK0t19uxC9YZ0erkDCoAD+8aXTuAncPH3P5Gu2tnuzkFO0elso/k6/OkpLZR/IOHgD5FL3HF8EWDwCF/jAtMusU6+7RJs3G68BRP3KZCzs/GqLpyz6USZ3ITdWk1eVUNufHoPRzgX1mZCLn4AA"
+ },
+ "assets/news/news-perintoviikot-2022.png": {
+  "size": [
+   614,
+   622
+  ],
+  "widths": [
+   158,
+   203,
+   305,
+   614
+  ],
+  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBQCdASoYABgAPrVQoEwnJKMiKAqo4BaJZACdMoR5aBY9QnRMegluRgbsMhxx9ofX8zqOuIYAAP74GWuNYMKHpbirOTJnjDry+k5F2BLGg255zvMkUDgZUCIJmzUHM+zBJkmf8BsLzRtPlRMaEJB8KDX0iD/vvDQR2wGXtYUemM1tlZmqp8cUJOYMR9tM/6eHbPObHYZHEeaIIvyi8mUybUUQpHKEMBubTlAFRTEoZkpbOsWeVWwIqAAAAA=="
+ },
+ "assets/news/news-perintoviikot-2023.png": {
+  "size": [
+   614,
+   622
+  ],
+  "widths": [
+   158,
+   203,
+   305,
+   614
+  ],
+  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBQCdASoYABgAPrVQoEwnJKMiKAqo4BaJZACdMoR5aBY9QnRMegluRgbsMhxx9ofX8zqOuIYAAP74GWuNYMKHpbirOTJnjDry+k5F2BLGg255zvMkUDgZUCIJmzUHM+zBJkmf8BsLzRtPlRMaEJB8KDX0iD/vvDQR2wGXtYUemM1tlZmqp8cUJOYMR9tM/6eHbPObHYZHEeaIIvyi8mUybUUQpHKEMBubTlAFRTEoZkpbOsWeVWwIqAAAAA=="
+ },
+ "assets/news/news-pirjo-makela-osakkaaksi.png": {
+  "size": [
+   1202,
+   2048
+  ],
+  "widths": [
+   162,
+   199,
+   304,
+   422,
+   638,
+   800,
+   959,
+   1077,
+   1202
+  ],
+  "blur": "data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAEQAAHgAAQUxQSJoAAAART6CgbRs2VBjdvxERiDC3ehJOq21blvf7Jvix7mSH/CcypC/jZGeA3xaA/1n3FWSDiP4rbNu2Ybp336CPEbWdFu/q+pZNPnPKBUFLcPR/ONVEM8Gz59gwBQ5SrUqgaBBFZ7C++gcAkYgZUTM1xeBlhuO36LFS1ImW4lkzxdGb4eA+Gipe3m+Gm6li/hjExSyhM4CFWH9QAnNHVlA4IJAAAABwBACdASoSAB8APt1kqU+opSOiKAqpEBuJZQDE+JVJ/gHgK4aOb/RVm/x/AAD+cSopCvU9KbovNUhb6G9+RQhfgxqrbsI03VdHUVTvTiDG3BwafZxH//xaWVoRXmkqDgQ3KzsEN9R2H9uc5u5XANfHuvmRXxGfNnGrGFgrrvBXanzEt5Xx1vmnVgRVfNdIAAA="
+ },
+ "assets/news/news-pirjo-makela-palasi.png": {
+  "size": [
+   1080,
+   1080
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   800,
+   960,
+   1080
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQBACdASoYABgAPrVInEonJCKhsBgMAOAWiWcAy+AQqTVrwNIMrwMDFZAgAP7uiDSmlfwR44FfsK1P/F1DBHCbxtNty2EVY2+nDyXpiXOLvi14AiwiFL7gAAA="
+ },
+ "assets/news/news-samuli-myller-asianajajaksi.jpg": {
+  "size": [
+   1080,
+   1080
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   800,
+   960,
+   1080
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACQBACdASoYABgAPqVAmkmmI6KhN/qoAMAUiWcAyJgh38O9Gjf7wKK6D3WfdgAA/vDLSoC3P39vj4CMUCXPobYzB6qD+RzQY2ek4GJxyEMuEqVSHehNrtu/ClLV3XhvcNFAAAAA"
+ },
+ "assets/news/news-siiri-klubb-juristiksi.jpg": {
+  "size": [
+   1299,
+   1772
+  ],
+  "widths": [
+   162,
+   203,
+   302,
+   423,
+   640,
+   802,
+   964,
+   1082,
+   1299
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBQCdASoVAB0APrVIoUunI6MhsBgIAOAWiWcAyRAQqfBQCbfLHBysXWmyhRJXp3QAAAD+9+mJKkerDnQOJXJf8J+v5KAL83Zf32NRCxVMwSGEzCzcp17F9lzVAvp4IQP7oEyKUzhj89BLq1eU2dZbFd0tHwHohRHqqW2vX1Kd0CqkpFQVFg9KP8kkExbiLQAAAA=="
+ },
+ "assets/news/news-sovittelun-supersyksy-2021.png": {
+  "size": [
+   1024,
+   512
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   800,
+   1024
+  ],
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAwCdASoYAAwAPrVInkmnJCKhMAgA4BaJZQCdACHgTjU1BtIAAP7uh98WnDWctIk92TvRTO7Fc7dtfaYqBAAA"
+ },
+ "assets/news/news-tyokuiskaajan-kuntakierros.jpg": {
+  "size": [
+   2362,
+   1575
+  ],
+  "widths": [
+   159,
+   201,
+   300,
+   420,
+   639,
+   801,
+   960,
+   1080,
+   1219
+  ],
+  "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBACdASoYABAAPrVKoEonJCMhsAgA4BaJZwAASoq5xBiq+Fld4KLdf5XgAP74Vlj80jXadV32F0U7n1qle+dR09l2+pylckEwsMHqwWpfJNoqH/v/3Javr5ZohBNeIz+Jz+vQQ/kYIP9APAWBvJdxfPdChY4XQHGGX6AA"
+ },
+ "assets/news/news-veikko-haimila-lakimieheksi.jpg": {
+  "size": [
+   1080,
+   1080
+  ],
+  "widths": [
+   160,
+   200,
+   300,
+   420,
+   640,
+   800,
+   960,
+   1080
+  ],
+  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACwBACdASoYABgAPrVQoEynJKMiKAqo4BaJZwDE2BDP7YCZu+2gdqvfmtM60EgAAP74suOU4JHO3m/qL5MnXEpJ/2KKIyTmFTYIDViAstoVWbUEP08JkwJWFpoNNolSiTszGnMCPlptll4f4/+lftToJ0zlV5BbMNdXIP/xSXpNFAAA"
+ },
+ "assets/news/news-yhteistyo-joen-jujun-kanssa.jpg": {
+  "size": [
+   1200,
+   1600
+  ],
+  "widths": [
+   159,
+   201,
+   300,
+   420,
+   639,
+   960,
+   1080,
+   1200
+  ],
+  "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACwBQCdASoVABwAPqVEm0mmJCKhN/qoAMAUiWQAnTKACGv4dDAMJoeSTXsxkOgzWylW9mtztsAA/vKKVUp6gi47baRh1c8Xpi73StW8E3WeEMr3Ot5tt7grVwbduqfcO69ziVGEPDPA/mzwauhYnSI9CoCEsvV1hKtPUSWukPWlkiDfUnLRlRtxUMbsMGfhA7YpMvBSutd0k0JVRjrVrAei2ESyoGk4VcLnIQBPfqgietklzc3TUliGFmCiAaAA"
+ },
+ "assets/news/news-yhteistyo-koillismaan-kanssa.png": {
+  "size": [
+   800,
+   237
+  ],
+  "widths": [
+   162,
+   199,
+   297,
+   422,
+   800
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoYAAcAPrVIn0mnJCKhMAgA4BaJYwCsACHgNhM5FQYfgAD+8/bGRfm05rBbrbKVeORLq94TrjXXtbA6TFBKAoJXaDGQzaQoxAAAAA=="
+ },
+ "assets/niina-kukkonen-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRlQBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJMAAAARb6CgbRs2NghT7xYRMQSeOABdw2mtbW/yJlmANkD3ARXLCKA4kbFZgOaaQoJDgsMSBbqzACfvNF+ZIaL/EwAAlUEngNnfThtW9r4lgVbZl0ytM5lbhacpQs/SepC7SIt9T8/4RR4bSvNQkvdJKLI3SV56YlWKXwKgcqKaBkDlquWi0BYh0DSW4uGJn57hy/X3jDwAVlA4IJoAAAAwBQCdASoYABgAPrVKoEsnJCMhsBgIAOAWiUAWoRJ4L2qTqk5Xn/IEiYFDllphahAkwAD+9CUW6ospV2AzakR0DRUtHoA4HUcfAhNwEsmnAZPGVyaZt0Fy4Ip985IcLqiQNGva+l2ZTjprPt+DfgTVD/ghPsd1CdHxQrdGpFsZKM775G23r0C/SoptaJvT5F8hQn7CNtRbzXgA"
+ },
+ "assets/niina-kukkonen.webp": {
+  "size": [
+   720,
+   1200
+  ],
+  "widths": [
+   240,
+   360,
+   480,
+   600,
+   720
+  ],
+  "blur": "data:image/webp;base64,UklGRlQBAABXRUJQVlA4WAoAAAAQAAAAEgAAHwAAQUxQSI0AAAART6CmbSM4WQrteP/dfBER4KTfWwiOa9tNIzkVYAGDBfCe99wAz54LCKiBiX+9kgMdRPR/AoiIfEO6P+warX05etosu0fapng4tvYXN+CfLPeV9gu89sQ2A+4xEfknC3BfPAHw1DigvFytpJYUAIuByJV/BS7TJ6JBCuAXu+5RhVkB4FHLTwxSEdfWShwAVlA4IKAAAABwBACdASoTACAAPt1ep0yopSOiMAgBEBuJZACxHwz/UEhSQF9K8lT/5PmAEAD+ubZy+V5LEbXio46W85vV1RyFHkKwzEdjCL61L9V8CWHQ5VvfEr/3Znd9ADn//FrQ3LoqIuO2En0VAQp3Uzt+eLONuLtHmShSJyiRuETSY1qfM1BrixyJGdf4+/L+soV/soP/+O0NgMlEHWFtp8VMAAAA"
+ },
+ "assets/nina-huikuri-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRiYBAABXRUJQVlA4WAoAAAAQAAAAFQAAFQAAQUxQSHoAAAARP6CmbSQ2dzDu9i9Tj4hA6o1WcFTbttqc/2MABRQF8Jw7ZwEhA22u/9UPiYOI/k8AQDozeNfPuSettDeuyU8fO05ah1S6Gtek1t6Vrntdc8e6kbqdBSa1JHUFsOr/VAIHOZfAfYA9UHkMqedmSWvXx5J+XV3CZIiPBVZQOCCGAAAAcAQAnQEqFgAWAD8BeLVUKyclIygIAWAgCWQAyiDYgGGlc3MY6yEuk2QQ7wAA1UcW0ySHOLpWqHgfqvULFFGSyEKXbFuxvOBYb1LT//6ROH+5m20+PQbrP0AP5Nvr7RQu8zDpXnbQ/qVSDJDxDfkReBsIe03rKZykMMGIclcdLNN00rSAAAA="
+ },
+ "assets/nina-huikuri.webp": {
+  "size": [
+   385,
+   600
+  ],
+  "widths": [
+   240,
+   385
+  ],
+  "blur": "data:image/webp;base64,UklGRjABAABXRUJQVlA4WAoAAAAQAAAAEQAAGwAAQUxQSHgAAAARP6CobSM2VRj33fsiIkDxrFVwVdt2Gp1EQdIaYAGD/2wABZQUTK//lbKCiP5PAIBnOD1EQ9e2GHCVzmaxl8oBXw25faNHZGDfSN3J4l6S9ItwddDFJBP+AwXpgEp2/cDZLJE2QVfgXsE3gmsv6WnhEvws7DZxmQdWUDggkgAAAPAEAJ0BKhIAHAA/AXKyUasmpKKoCqlgIAllAMzQBjKRFmXCTRjZABhVn8phE0kakAD+jG7Nk9fLKIUPYnyAU4Fl18laXAE0iD5/SKGj0SOIcYnLivU9iePBSaMP64vH72MiZNtD2xbpIBMbke5R1ybaGoAaoG/Nmbszk+FwsJaGXRHNse6cPAKdtzs/5D3oAAAA"
+ },
+ "assets/office-meeting-poster.webp": {
+  "size": [
+   1280,
+   720
+  ],
+  "widths": [
+   640,
+   960,
+   1280
+  ],
+  "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACQBACdASoYAA4APrVInkmnJCKhMAgA4BaJagCdMoR3JoAC1j77IFHqsDN9C4AA/sHHyaqqSBzCP1Zz+6qb1qzj9BIeh8HXdqKDpLcDU7P9Fbgp7+Jfx9nquTiO9/zOZ/Hv+oY5xhpFmFG1tCqkfrwdoiuK6sDzcfNuORKUnLpqQErjX/5UWZCTm4UAsgAA"
+ },
+ "assets/partners/autoliitto.png": {
+  "size": [
+   213,
+   99
+  ],
+  "widths": [
+   213
+  ],
+  "blur": "data:image/webp;base64,UklGRuwAAABXRUJQVlA4WAoAAAAQAAAAFwAACgAAQUxQSEgAAAARb6C0bSM4WVjU++/wRUSgNZGzX5NHKIokqak9daeFL090YOFU4CA4uHVDxkBE/wUERRa4EWsbK4rsHOsBNmMS41e+sv5a/gJWUDggfgAAADAEAJ0BKhgACwA+tUqgSickIyGwCADgFolkAJ0AI+3LiYxlIXbhs+ZayADifDFVVLQ9IFR4P0fMBWbkHkrtYPauEfEaX2iW1WJ/F6PA8UeForXDqeQldubedNvV2ElFcSv8S+sbIOqx80z2FEDxM4Tw30goMuGl+ykXSuSgAA=="
+ },
+ "assets/partners/eekoo.png": {
+  "size": [
+   591,
+   227
+  ],
+  "widths": [
+   591
+  ],
+  "blur": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4WAoAAAAQAAAAFwAACAAAQUxQSIQAAAARb6C2bRs2BnhK74mIAN+43YoH9cNRbdtOs3BQBXQBkDLP+g8DqfOecX0wTX35CvhxwHNAkYCCYAcREf1P53o0jZ5uTG6rGOYwEIlIprjaZHmKpEhtcHyWJdXMdbfB8C5Larlo/jcMT7Kglrnuvgd7neUpkfoouTIjABgIEPAba7rR0w1WUDggTgAAAJADAJ0BKhgACQA+tUqeSackIqEwCADgFoliALsANrWnu5YOIAAA/tFy6VL/SX+dVHN+OVYYS/6//lK/+N3/PntFR6nWvJj2/aZ3K9AAAA=="
+ },
+ "assets/partners/iba.png": {
+  "size": [
+   150,
+   150
+  ],
+  "widths": [
+   150
+  ],
+  "blur": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAACwBgCdASoYABgAPrVIoUmnJCMhKA1Q4BaJYgCdL6IoVGawv8WUcFzQifDkoJbkB/q3bSUb+ydQvKj9GzBuQAD+9/FlB+YfX+EdLNmma0fw3biYCyDR3gvLwHzkA6/ksOgBOfrJGKt+mKR86mxK+Q0P97fukPdbBsu9HzoJvu8JGLoR6BxcpqmrTJNMeblVsRxNN0oK6lPdPFUtxRRYf2BK3XV+GkmU6ACl+DcadDsqozW9lHhqR+IaqDN8wMMj0QK2+iOQu/0rsj/kSi/pUAN/RSkK2zn6aVr2mzU7EAqcAAAA"
+ },
+ "assets/partners/karelia.jpg": {
+  "size": [
+   1540,
+   414
+  ],
+  "widths": [
+   400,
+   600
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwAwCdASoYAAYAPrVInkmnJCKhMAgA4BaJZgCdAB6J0zVt3yAA/Ma7BX3imWxq00zjkQq5sn3uI0CdiBH9cdZt4qJfjenyQZekcafq0ZIaD2YysH45pldDJDS6iIwBh0sgCiAA"
+ },
+ "assets/partners/kauppakamari.png": {
+  "size": [
+   210,
+   46
+  ],
+  "widths": [
+   210
+  ],
+  "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4WAoAAAAQAAAAFwAABAAAQUxQSFgAAAARX6C2bRs2NbmlTYmI8I8PUCcCg9rampxDEtQCM8IvBVaC/4cGK4GrAJhgNcCiEf2PLVjvgIKepdfWWgPkSKBvQJFbQGktOr5uuZRt23Ji/f1fpX7vU08GVlA4IDgAAABwAwCdASoYAAUAPrVInkmnJCKhMAgA4BaJQBUkUAAQK4PKlgAA/vCwN+oiIKSWHw2qs2FE0wUsAA=="
+ },
+ "assets/partners/koillismaa.png": {
+  "size": [
+   800,
+   237
+  ],
+  "widths": [
+   200,
+   400,
+   600
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoYAAcAPrVIn0mnJCKhMAgA4BaJYwCsACHgNhM5FQYfgAD+8/bGRfm05rBbrbKVeORLq94TrjXXtbA6TFBKAoJXaDGQzaQoxAAAAA=="
+ },
+ "assets/partners/koneyrittajat.png": {
+  "size": [
+   404,
+   66
+  ],
+  "widths": [
+   404
+  ],
+  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAwCdASoYAAQAPrVKnkonJCKhsAgA4BaJZwDKACHfZSnggkKAAP7f8ybKwmUc15fQgXdVBGVFub8I6ccKLgAA"
+ },
+ "assets/partners/mll.png": {
+  "size": [
+   266,
+   100
+  ],
+  "widths": [
+   200,
+   266
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoYAAkAPrVInkmnJCKhMAgA4BaJZQC/OCFr6snJd6IwAP72dxvxeEZ5OO6IaQz4BKqaO+HHE7Xa/6TuvnkPCmQcfdhwZYGOoAA="
+ },
+ "assets/partners/mtk.jpg": {
+  "size": [
+   180,
+   180
+  ],
+  "widths": [
+   180
+  ],
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACwBQCdASoYABgAPrVQoEqnJSMhsBgIAOAWiWwAqRGAgwG2AAOVvrrKkKpcHxPfUUHthM9aFAAA/viwIw0+O9ClawFRMlAoYI2wvec2Dgl57PP4O6GMvHmIe84LmffyRDvplmSLkLjzSI8iCCUcBb8D09bwcIr+20oQfxasbMF/G5gkGhVtR0EGHkVgkg/k0ORNvZrH+eg1JzmRQAA="
+ },
+ "assets/partners/muisti.png": {
+  "size": [
+   131,
+   128
+  ],
+  "widths": [
+   131
+  ],
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADQBACdASoYABcAPrVKoEqnJCMhqA1Q4BaJbABLgADhdvcwkG2uGnx9MTt2q5zN2AD+9+nBhXQFeCd3sw6aLlM5VLKr9wkM79HP9gMSNX6X/2+bHrOx2danEQ31X/tfZilCU7v3AvlIUF2bHdpWTQeB26vP7vbAG2T1Ge5qdkkaDt07hDfyrQsveE6SemIa4mCK5GqWtdbNdvvqj6zN4AAA"
+ },
+ "assets/partners/omakotiliitto.jpg": {
+  "size": [
+   209,
+   97
+  ],
+  "widths": [
+   209
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYAAsAPrVIn0mnJCKhMAgA4BaJYwAAUrkAKUIsrWIx+qAA/vi6WtwcDUN19X+NIvxEG0s0ccvspw2lbuQvBTIvj3RBy6u1p11MyO1opGyTDvaGAAA="
+ },
+ "assets/partners/omasp.png": {
+  "size": [
+   150,
+   57
+  ],
+  "widths": [
+   150
+  ],
+  "blur": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4WAoAAAAQAAAAFwAACAAAQUxQSH4AAAARb6CwbRsUF8aLiODOzNf39c7CTQMAaFNQQAZIACrgCqAbhy/TW/7Hd8HA+EYBy/ysHiL6n0CDeWUw8g+60zFuKH7Lkk1hOI20ZF1Xm0mVjC+7cnk8rOL6fbd//W9eZGHr8rlPXr1HNLENOdpMonU6FgWSQDiZkgZdGmg6OghWUDggaAAAAJADAJ0BKhgACQA+tUieSackIqEwCADgFolmALDsIcPH7QcC2AAA/ie9niL2D1qNVisJuqQmjbLp2MC2EFPFkkp/+UzP/RSVf6ayUdYvNOjWHuE45Hy9/JfdzSxYyIk2JFpnmgZyAAAA"
+ },
+ "assets/partners/pko.jpg": {
+  "size": [
+   2486,
+   1417
+  ],
+  "widths": [
+   400,
+   600
+  ],
+  "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoYAA4APrVKnkmnJCKhMAgA4BaJagC7IExCucMpghmuvJznAAD++Lpmht3FLH4x3PtpHpHeci7Sy5Bvxa3mv7ZsDSZkHG0zTzWnX6CLZNVQgZSjx5rrp36okRnHeqIqVdlvB/UDBkFlBtmd2ZG8lAAA"
+ },
+ "assets/partners/sbl.jpeg": {
+  "size": [
+   72,
+   79
+  ],
+  "widths": [
+   72
+  ],
+  "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABwBQCdASoXABkAPrVSn0ynJKKiKAqo4BaJYgCdMoSCmBTin4wyoCQ44aEpVxSrm4dEvzFgAP7LSRbRDF6u/6NxCp6724EbUWUBtcdG/QfWnBK55tuYO1RAvYlH7xxke7FbHT5b+unE1NU+mLxmln5+X+H1uSwJT8EVUpJbnt7m8w4ZQSH6LRKY25dDpT4/spMBUfjJPbVq6YG36hzcb1dmprmvzZB/LjmyIItljnMGQ3lwMGwqAMuAV1iR2u5Kao5n/qAA"
+ },
+ "assets/partners/tieyhdistys.gif": {
+  "size": [
+   180,
+   18
+  ],
+  "widths": [
+   180
+  ],
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAwCdASoYAAIAPrVInkmnJCKhMAgA4BaJZQDE5iAAKJAM4n6j8xAA/sXZeSZQr2UZoRU+f3oRdi1FPIqrFMpBCO4jUbKScZAAAA=="
+ },
+ "assets/partners/uef.jpg": {
+  "size": [
+   1181,
+   750
+  ],
+  "widths": [
+   200,
+   400,
+   600
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoYAA8APrVKoUqnJCMhsAgA4BaJQBhmhDv8AAOAmcQySI1IAP74swO2YK2O6Wqv8F3CbBQi5l1k7+tKF18llghwHzMQluUrKgAAAA=="
+ },
+ "assets/partners/yrittajat.png": {
+  "size": [
+   250,
+   84
+  ],
+  "widths": [
+   250
+  ],
+  "blur": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4WAoAAAAQAAAAFwAABwAAQUxQSHAAAAARZ6C2kaQ2+Zl/vIeciAiw3UvTEvvDD0eRbTvRxcF/OOCjILPPBvhfAJl1VpAFJQ3jihoPEf3P63e6CgAiQve2Nv8zliSV4isl65J8nqZpnbeNZZ4vRVWt2zbB0DVuWlYoQguMNP5ZKgHMtCzdsiwVVlA4ICYAAACwAgCdASoYAAgAPrVInkmnJCKhMAgA4BaJaQAAeyAA/vXklAAAAA=="
+ },
+ "assets/pirjo-makela-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRloBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJ8AAAARb6CgbSQUvwJmiIgAabbAL7I2htNa297kTbJA93RNRkBxkFFoLLheHTgyQiRRHHQUPnUB4J2G76dNENH/CQAAs25D7S+HtsKc5ZeOKn5WA02qJeRElZI7XeqmZGj8W+RKfkre+rYQ5GR16mgAzOODZDXWAdQSvoYGgF4mRC6A4C5cX0YPyQMwfevwfMM8K1zAjClGLlBLpNAAaqm01wEAVlA4IJQAAAAQBQCdASoYABgAPrVKoEqnJCMhqA1Q4BaJZQDM0YukbtfTD20RDZT1WuqzSJllBoKAAP7jAumG8fFupJC/2MRqp/maVxZFDd/qTWqHhLuEjzHzvbfy8FD9yEtnyky9Le0Cj/wLlnjl3IYmPO7+CxUSSbdtA/C/Aj4zU/s8YpWKF27vrwXzpQxfU0VRl8Hc9FVaAAAA"
+ },
+ "assets/pirjo-makela.webp": {
+  "size": [
+   704,
+   1200
+  ],
+  "widths": [
+   240,
+   360,
+   480,
+   600,
+   704
+  ],
+  "blur": "data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAEQAAHgAAQUxQSJoAAAART6CgbRs2VBjdvxERiDC3ehJOq21blvf7Jvix7mSH/CcypC/jZGeA3xaA/1n3FWSDiP4rbNu2Ybp336CPEbWdFu/q+pZNPnPKBUFLcPR/ONVEM8Gz59gwBQ5SrUqgaBBFZ7C++gcAkYgZUTM1xeBlhuO36LFS1ImW4lkzxdGb4eA+Gipe3m+Gm6li/hjExSyhM4CFWH9QAnNHVlA4IJAAAABwBACdASoSAB8APt1kqU+opaOiKAqpEBuJZQC32IIJ/gHgK4aOb/RVm/x/AAD+cSopCvU9KbovNUhb6G9+RQhfgxqrbsI03VdHUVTvTiC03/aH+YRH//FpZWhFeRt4Dv08JJIxRj+8BulYvjohLrGlH35H3DVlAbvOXRhYTyCu1PiIIF8H38tcBRlXifQsAAA="
+ },
+ "assets/rasmus-ruokonen-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRmgBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJYAAAART6CobSM2VRbr1usiItDVnecV3Nba9iTfjwsQe3Odtc7aZq2hss4OkP4F5HvnhZfjCBH9nwDJVnzh5e3MYaPPI2Sx2iZLgOF/zoVixYCN1DZZO7URG6XPkLiJ2kaeN37DLvxMeXNT4NH3RWT9UQB4NIy4F+QfHSm/yKkkrR95hjJKiY1kpawhMUNTEvChuRRYmleBowFWUDggrAAAADAFAJ0BKhgAGAA+3WSoTiimI6IwGAgBEBuJQBYdgR7zNWjI3/74JLXmtEf87xi5VA4AAP0co0Op4+sxBRKHcvWRNJewH0ywATW+4s7kdOhPoWyZPWmcxPFMv9KIzfia/ZBCxup468C6D8KEgo20Va1eg0jaev8Sh0AzOHaTud+q6vHTtorm7AVn/VQyLBCKAI9pCu85rEf9urvXYjetX59SLmBGUxwvYy+KIAA="
+ },
+ "assets/rasmus-ruokonen.webp": {
+  "size": [
+   720,
+   1080
+  ],
+  "widths": [
+   240,
+   360,
+   480,
+   600,
+   720
+  ],
+  "blur": "data:image/webp;base64,UklGRl4BAABXRUJQVlA4WAoAAAAQAAAAEwAAHQAAQUxQSJkAAAART6CgbSQUvwlmiIiACvnCKofb2trb5JMniANk12RqVXZLps4wQBogSQtgvnllETaI6P8E4Es3ERY5Dywrldt0YVO5ZaxCi1R5kztWpd/QPvHaFwDc9Zs8BMaNpM4BRHeSHAJovYxSALI2KgGM3sZSAOOGg2M7fjFqWDqANPRAAO2a5CEAED1IVuIHujTczW636xuIkyTx8XcAVlA4IJ4AAADwBACdASoUAB4APt1mqU+opaOiKAqpEBuJYwAAJl7WduIVZDj923H/9kpPtJGaY4AA/FsG9iu6e54GrZ87bFkFLtTrvERBHB7uzSsPY73spkfRVkncfipM0s+kpJ5+0QEkzvt/vKkyEsO/paxkTvKuAh+uP3pu83xLJu03BChgRetvNgHcDZiMlX5EBv/Bq+kEV+5eC7BqVCQeDWMAAA=="
+ },
+ "assets/samuli-myller-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRmYBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSKEAAAARb6CgbRs2VAL7fxERMPHfTim6SDixbdtN7g8T6L6D7UXjYuMIDtUkC4fLYgZZqEgYQlD5njqDd0fzyxgi+j8BMMcdBefwvKu7ok+xcCXCWNnKqfDoepDHwJF73cUDiTBWjpP8l7A3U9F9Wzl6Uc+VZXUT/g9dY3T9kizWAYDth2ZWB8qpWHQfKOe0/pdA8+kIlQc3XpeST1b30Q2vgc8/BABWUDggngAAALAEAJ0BKhgAGAA+tUyfSackoqEwCADgFolAGPyDWN/Lw9CEhPPGa24uQOmajIAA7uwXGljzAT8G0Ld9NCz7oEYxOW0Rp+m7wXb9wes0ngDOi/hyUqzILeCuv/tlz1a4wrIsN77akBqg2vg5XLMMOBi9y7d9FmaowDfGQHxbLoTYH6VpToauRSohPZ8Oy1zkCRgdvo5fzbpZHzCV1IAA"
+ },
+ "assets/samuli-myller.webp": {
+  "size": [
+   375,
+   600
+  ],
+  "widths": [
+   240,
+   375
+  ],
+  "blur": "data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAEgAAHQAAQUxQSJ4AAAART6CgbRs2VhL7ixoRoQAbPHBbW3ubfBYLOA1AEnWGOtOros5QZ/qoBWR7XfT9niGi/wrbtm2Y7t03AIRRAI7OLGbh5q6FSzHibvVdasnCV0lxsS1x1sdq7m9zu4i5LooHVSYvCt64Kf6OCRCevadmvquAdS67hlgNjMkzBToZdwQ7CIC241pYKYjO0RsL4qBTBeJHR29NFJHbDOFtDFZQOCCMAAAA8AQAnQEqEwAeAD7dYqZOqKWjIigNURAbiWMAxNgG1NAwYiWT8+hpSpbzyfZiiyyAAP0hl86iPTBaIgfAnDgf+g4R6Pgi+iG4D8lBbiWHLiIPHD+e6SQcjpb7OlEQxz/8TixKOuM+Rit01HulhjI5zL1YI9RsGB+7OW65HwTduAbwXssyrp7AMAApOAA="
+ },
+ "assets/sanni-hiltunen-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRmQBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSKcAAAARb6CgbRs2VALdvxER8Km0b05HNZzY2jYlL7gB5uyscdbMEojaNJmNHprDBjQSNVJJkp03ALyr+Qe3ENH/CQAAa9QyoByeNq7C2n/uc0NWz8ilYvAkY1M2fJFJTRYWZOrJIsGXrUudfaVhXUjmM0OoZyR/u44QvkjyuzAAbEuBsQngXEkSF7CulKY+YN1keQDUM0UPqD9kv78GT0UfCF86UaHoAatSAwBWUDgglgAAAJAFAJ0BKhgAGAA+tUycSackoqEwGAwA4BaJZAC7IJlgowvJA4rXVGtMbzKrGY2mtMiMxP0AAP7Y7lHH4Jvx1fX1qFbuwFP4K5kmcyvC8CEJIi1Nf/2pE39FdHrVOHMkBO2413f7gwmarW6FNylrs/f9wzoyPzpGn6FD8nmgSnyAe2TleqN3xyPAdw83RB2WXkvpQAAAAA=="
+ },
+ "assets/sanni-hiltunen.webp": {
+  "size": [
+   480,
+   600
+  ],
+  "widths": [
+   240,
+   360,
+   480
+  ],
+  "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADQBACdASoVABoAPrVMoUsnJCMhsBgIAOAWiWcAwoAQqHokzHQ0zJyBvrHqXYOEAAD++Lhi/jlvFW6oCBiQVMucsWfRM0jvgcH5bKhrh4z8S/+dZR1/ZNeTz07jZtDQhiC9NVjoE+OfOJDj6upcbf+mRSfKIXr47pBRwTvKtTEEWoNc/qy8aKoR6CTVywAA"
+ },
+ "assets/siiri-klubb-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRkYBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJQAAAART6CgbRs2VBT7fxERiPBX6yW4sW1bTW7CBKI9XjvUTu1QO73TRycAueP9/wFDiOj/BACAVXAg1/djU5rFT0+wrkw7UkhODF0+JDffmUL0y1movcmXq6t/yNTTzTIyrRqKdc1Irh2lHpHks6JMM4UTA8BWd84B1oXalwdYV13qA1YgVIF8qKMSCV2gHieZ1EsefzEAVlA4IIwAAABwBACdASoYABgAPt1Yp0yopKOiMBgMARAbiWINu0UEAHJd+3Y8loWtIwnwAAD+uS4/vj+30k9bG1BEEG5comoo4jFFB6lsSJOs4xQu8qxnbHJ1Xobv8aghx8S2YE0YesdrvkbEnJ3wbtBW45UPStbWSefVPx9e2AXPYF4RENDhEtORIKVISpJ0o3oAAA=="
+ },
+ "assets/siiri-klubb.webp": {
+  "size": [
+   440,
+   600
+  ],
+  "widths": [
+   240,
+   360,
+   440
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBQCdASoVAB0APrVQpEwnJKOiKAqo4BaJZwDJEBDRwcCviivMJCmmMHfcr8//vbCAAP736YkqSF8DHYLNZUS0vQlghzJyLsaVI3U1KE49uJqlEUCIngE3aT2EY8kRINssh+7fch+iRHUDWkpZz27lu2ipBfDfSxXaZo/GoL76cGt+o4z5zrgZDMaYn40CGCAAAA=="
+ },
+ "assets/tatu-hirvonen-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRkABAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSI8AAAART6CgbRsWF8bdiYhA8mnuCbe1banKnangWwFo7hA7xE7s5E4B3ypgbr9jJUT0fwIAIKhFMLcvM2k6Ft+GIXiyHApDSh7spJcneRCGB7k04Ki4sBoagofiQheMM/LeEACCzkuR5a0hgM5LkWS5lwieitpfgkpGfdlE62/gAG2LoRgp00KsLJbiaHGQJ5rvDgBWUDggigAAADAFAJ0BKhgAGAA+3VykTKilIyIwGAwBEBuJYwDNwBDwA7wmd3RyOEGzHZEeIVCS7cYAAP7uiTqWwMbI/AeBUJ6gbPH3/c/7U4wmc6cei40yk71tGpftIx42+vYEs1stkUK6mMTb7UJ+kxtZ0PgI23uoZ8V3aVHlsm7SVv5QxkvVaAT4mVTK7/iAAA=="
+ },
+ "assets/tatu-hirvonen.webp": {
+  "size": [
+   720,
+   1079
+  ],
+  "widths": [
+   240,
+   360,
+   480,
+   600,
+   720
+  ],
+  "blur": "data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAEwAAHQAAQUxQSJQAAAART6CobSM2VRLjfvsiIqDqGOYTbmPbVpX9fgVGAU7uxD8id2KnAS1AK/jv1PsESojo/wTw9zSU9vNA/TI2vt57k/jK6hzoRW1+a+zsvW2AdP7Wd50D9aeV7jWgV0n6doDS03WsJE0MzDzTiI2BrS+BmeecQO8VSnc2wOwvW2cTY4CZlb5jp6ykRw2g/pIehecpnRMAVlA4IJYAAAAQBQCdASoUAB4APt1gp04opaOiKA1REBuJZwDMX3xATHNawxsu6ik42c0UlHr8P24AAP7r6sYuakqusNVxMfh7FU5ci6u08VTn2IsvwJdkqIx032A4/v3KY/kvcRkCQ11rZ+AVDHHnJO1WU1MwJX2DeZPhYJJfUTc9Dpuv8cCUn/7v09FWjG8uQtfnlYCa2AU/h4SjgAA="
+ },
+ "assets/tyotilanne-1100.webp": {
+  "size": [
+   1800,
+   949
+  ],
+  "widths": [
+   478,
+   643,
+   827,
+   1083,
+   1434,
+   1800
+  ],
+  "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoYAA0APrVMnkonJCKhsAgA4BaJZwCsAB6REHG+sjuw3uWAAP22w0rOVOwwY6bKdWrO036U0P1S6EgcXDiwj7mpbqFcNHFYelUkmBxx+at9qmeJ47LqmW/Twwr5MioVZO/iR1rpcOgCCWG7+aamLE9vAAA="
+ },
+ "assets/veikko-haimila-irti.webp": {
+  "size": [
+   1100,
+   1100
+  ],
+  "widths": [
+   480,
+   640,
+   880,
+   1100
+  ],
+  "blur": "data:image/webp;base64,UklGRlQBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJYAAAART6CgbSQUvwpmiIgAqbSxZ4Tb2trb5JMmkGwPYGKdoc70mTpDnenjvwDWP6/96zBCRP8nAABMPoBc3Ta1tPoeIsGcmErSmansw23lM5JOTC0BY0cliJ2EWirLThJehCplelfHNAxSnatj5vswALBynL6XFMyas0cK5iwsFcxT0jAv4aARS8cQ8Vt4RKj8fKqJT+c/FAFWUDggmAAAAFAFAJ0BKhgAGAA+3V6pTqiko6IwGAgBEBuJYwDLpA6Qjt4BjKaAq3UP4nnINvcSgPEKAADH8WNFNjDUXUCSbJw/cvHCUNTn0Meed4X2+OBkoFVvviAbCvVSmjMX5bx+MLoZ/45St8fP095l6K6AgUW19cuPbz8UQgUMBO4uatKq3w21Z6VhjBe0mGOhxnNer+7cWZVMAAAA"
+ },
+ "assets/veikko-haimila.webp": {
+  "size": [
+   600,
+   600
+  ],
+  "widths": [
+   240,
+   360,
+   480,
+   600
+  ],
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACwBACdASoYABgAPrVQoUwnJKMiKAqo4BaJZwDE2BDP7YCZu+uQwsrG5cT2tFFAAP74suOU4JHO3m/qL5MnXEpJ/2KKIyTmFTYIDViAstoVWbUEP08JkwJWFpoNm/oy6OyIGOrI2ts+0XisxjHV5pVntQ0dscDPb9LB5sx9TBMD2xPSaKAAAA=="
+ },
+ "assets/yhteistyo-muistiinpanot-900.webp": {
+  "size": [
+   1400,
+   1120
+  ],
+  "widths": [
+   480,
+   640,
+   820,
+   1080,
+   1400
+  ],
+  "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACQBQCdASoYABMAPqFGmUmmJCKhN/qoAMAUCWIAtRrogzSusuxZ5aC3S+CQQeiOdmk9DGZcwAD+9+6pSPJk6lfIcci7b2qTBFn/STnaiCiPUlI/O+Sza8KmfdU/ALlKHO8A7IG277VzPCniaTPijzZay3xaVjKenYAzlLj0asfs50SyzW/qR8btuXWkBG1AsmH+oXvJ0NxQAA=="
+ }
+}
