@@ -17,6 +17,8 @@
 h1,h2,.home-page h2,body[data-page="home"] h2,.closing h2{font-weight:400!important}
 .footer-bottom{padding-right:0!important}
 .footer-bottom>:last-child{margin-right:0!important;padding-right:0!important}
+/* Room under the last row for the back-to-top button, which would otherwise cover its end. */
+@media(min-width:761px) and (max-width:1500px){.site-footer,body[data-page="home"] .site-footer.site-footer--simple{padding-bottom:88px}}
 @media(min-width:901px){body:not([data-page="home"]) main>.section{padding-block:96px!important}}
 @media(min-width:901px){.people-section h2{max-width:5.5em}}
 /* Linkin nuoli pysyy tekstin vieressä. */
