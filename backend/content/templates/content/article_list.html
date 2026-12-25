@@ -1,8 +1,8 @@
-{% load content_images %}<div class="news-list">{% for article in articles %}{% article_cover article "width-600" as cover %}<article class="news-item{% if cover %} has-image{% endif %}">
+{% load content_images %}<div class="news-list">{% for article in articles %}{% article_cover article "list" as cover %}<article class="news-item{% if cover %} has-image{% endif %}">
 <a class="news-item-link" href="{{ article.url }}">
 {% if article.publication_date %}<time class="news-date" datetime="{{ article.publication_date|date:'Y-m-d' }}">{{ article.publication_date|date:'d.m.Y' }}</time>{% else %}<span class="news-date"></span>{% endif %}
 <div class="news-item-copy"><h3>{{ article.title }}</h3><p>{{ article.intro }}</p></div>
-{% if cover %}<img alt="" class="news-thumbnail" decoding="async" loading="lazy" src="{{ cover.thumbnail }}" width="{{ cover.width }}" height="{{ cover.height }}">{% endif %}
+{% if cover %}<img alt="" class="news-thumbnail" decoding="async"{% if forloop.first and cover.srcset %} fetchpriority="high"{% endif %} loading="{% if forloop.counter <= 2 %}eager{% else %}lazy{% endif %}" src="{{ cover.src }}" width="{{ cover.width }}" height="{{ cover.height }}"{% include "content/picture_attributes.html" with picture=cover sizes=cover.sizes only %}>{% endif %}
 <svg aria-hidden="true" class="link-arrow" focusable="false" height="24" viewBox="0 0 24 24" width="24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg>
 </a>
 </article>{% empty %}<p>Uusia uutisia julkaistaan pian.</p>{% endfor %}</div>

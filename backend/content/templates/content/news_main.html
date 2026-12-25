@@ -1,9 +1,9 @@
-{% load content_images %}{% article_cover page "width-1200" as cover %}<main id="main">
+{% load content_images %}{% article_cover page "article" as cover %}<main id="main">
 <article aria-labelledby="news-title" class="news-story{% if cover.wide or not cover %} news-story--wide{% endif %}{% if not cover %} news-story--plain{% endif %} wrap">
 <div class="news-article-meta"><a href="/ajankohtaista.html">Ajankohtaista</a>{% if page.publication_date %}<time class="news-date" datetime="{{ page.publication_date|date:'Y-m-d' }}">{{ page.publication_date|date:'d.m.Y' }}</time>{% endif %}{% if page.category and page.category != "Ajankohtaista" %}<span>{{ page.category }}</span>{% endif %}</div>
 <div class="news-story-layout">
 <header class="news-story-heading"><h1 id="news-title">{{ page.title }}</h1><p class="page-lead">{{ page.intro }}</p></header>
-{% if cover %}<figure class="news-article-figure"><img alt="{{ page.cover_alt }}" decoding="async" loading="eager" src="{{ cover.url }}" width="{{ cover.width }}" height="{{ cover.height }}"></figure>{% endif %}
+{% if cover %}<figure class="news-article-figure"><img alt="{{ page.cover_alt }}" decoding="async"{% if cover.srcset %} fetchpriority="high"{% endif %} loading="eager" src="{{ cover.src }}" width="{{ cover.width }}" height="{{ cover.height }}"{% include "content/picture_attributes.html" with picture=cover sizes=cover.sizes only %}></figure>{% endif %}
 <div class="news-story-copy">{{ safe_body }}{% if page.author %}<p>Kirjoittaja: <a href="/{{ page.author.profile_slug }}.html">{{ page.author.name }}</a>, {{ page.author.role }}</p>{% endif %}
 <div class="news-article-source">{% if show_source %}<p>Lähde: <a href="{{ page.source_url }}">{% if "asianajotoimisto.com" in page.source_url %}Kontturi &amp; Co:n alkuperäinen uutinen{% else %}Alkuperäinen uutinen{% endif %}</a></p>{% endif %}<a class="text-link" href="/ajankohtaista.html">Takaisin uutisiin <svg aria-hidden="true" class="link-arrow" focusable="false" height="24" viewBox="0 0 24 24" width="24"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div></div>
 </div>

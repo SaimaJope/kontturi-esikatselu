@@ -13,6 +13,7 @@ import nh3
 from bs4 import BeautifulSoup, Comment, NavigableString
 from django.conf import settings
 from django.core.cache import caches
+from django.core.cache.backends.base import DEFAULT_TIMEOUT
 from django.core.paginator import Paginator
 from django.db.models import F
 from django.http import Http404
@@ -24,6 +25,7 @@ from .contact import prepare_contact_form
 from .blocks import blocks_for
 from .seo import add_search_data
 from .demo import append_refresh_script, published_version, render_version
+from .pictures import page_pictures, prepare, uploaded_picture
 
 GUIDE_FILE = "ensimmainen-yhteydenotto.html"
 ARTICLE_LAYOUT = "uutinen-katri-virtanen-lakimieheksi.html"
@@ -120,12 +122,54 @@ def _replace_values(root, values, attributes=False):
                 tag[attr] = value
 
 
+def widened(sizes, factor):
+    """The sizes attribute for a picture that is wider in shape than the one it replaces.
+
+    A wide picture in a tall frame is cropped at the sides, so the browser
+    needs more pixels than the frame is wide.
+    """
+    parts, depth = [""], 0
+    for character in sizes:
+        depth += {"(": 1, ")": -1}.get(character, 0)
+        if character == "," and not depth:
+            parts.append("")
+        else:
+            parts[-1] += character
+    for index, part in enumerate(parts):
+        # An optional media condition, then the length: "(max-width: 700px) 90vw".
+        condition, length = re.fullmatch(r"((?:.*\)\s+)?)(.*)", part.strip(), re.S).groups()
+        number = re.fullmatch(r"([\d.]+)([a-z]+)", length)
+        if number:
+            length = f"{round(float(number[1]) * factor, 1):g}{number[2]}"
+        elif length != "auto":
+            length = f"calc({length} * {factor:.3g})"
+        parts[index] = condition + length
+    return ", ".join(parts)
+
+
 def _set_image(node, image):
-    node["src"] = image.file.url
-    node["width"] = str(image.width)
-    node["height"] = str(image.height)
-    for attribute in ("srcset", "sizes"):
+    picture = uploaded_picture(image)
+    try:
+        factor = picture["width"] / picture["height"] * int(node["height"]) / int(node["width"])
+    except (KeyError, ValueError, ZeroDivisionError):
+        factor = 1
+    slot = node.get("width", "600")
+    sizes = node.attrs.pop("sizes", f"(max-width: {slot}px) 100vw, {slot}px")
+    # Nothing of the replaced picture may stay, least of all its blurred placeholder.
+    for attribute in ("srcset", "data-sumu"):
         node.attrs.pop(attribute, None)
+    style = re.sub(r"--sumu\s*:\s*url\([^)]*\)\s*;?", "", node.attrs.pop("style", "")).strip().rstrip(";")
+    node["src"] = picture["src"]
+    node["width"] = str(picture["width"])
+    node["height"] = str(picture["height"])
+    if picture["srcset"]:
+        node["srcset"] = picture["srcset"]
+        node["sizes"] = widened(sizes, factor) if factor > 1.1 else sizes
+    if picture["blur"]:
+        node["data-sumu"] = ""
+        style += (";" if style else "") + f"--sumu:url({picture['blur']})"
+    if style:
+        node["style"] = style
 
 
 def international_phone(value):
@@ -134,7 +178,7 @@ def international_phone(value):
 
 def apply_shared_content(soup, source_file=""):
     from .models import Office, Person, SiteProfile
-    people = list(Person.objects.select_related("image"))
+    people = list(Person.objects.select_related("image").prefetch_related("image__renditions"))
     for person in people:
         original = person.original
         regions = []
@@ -154,11 +198,15 @@ def apply_shared_content(soup, source_file=""):
         if person.image:
             for image in soup.find_all("img"):
                 if re.fullmatch(r"/?assets/" + re.escape(original.get("image", "__none__")) + r"(?:-irti)?(?:-\d+)?\.webp", image.get("src", "")):
-                    _set_image(image, person.image)
                     # The layout without a frame needs a cut-out portrait. An
-                    # ordinary uploaded photo gets the framed layout instead.
+                    # ordinary uploaded photo gets the framed layout instead,
+                    # which on a phone is as wide as the text.
                     frame = image.parent
-                    frame["class"] = [name for name in frame.get("class", []) if not name.endswith("--irti")]
+                    framed = [name for name in frame.get("class", []) if not name.endswith("--irti")]
+                    if framed != frame.get("class", []) and image.get("sizes"):
+                        image["sizes"] = "(max-width: 700px) calc(100vw - 40px), " + image["sizes"]
+                    frame["class"] = framed
+                    _set_image(image, person.image)
                     if not image.get("class"):
                         image["class"] = ["portrait-image"]
         for option in soup.select("#person option"):
@@ -216,18 +264,19 @@ def _fingerprint(path, _modified):
 
 
 def root_relative_assets(soup):
-    # The stylesheets have a one-hour browser cache. A content fingerprint
+    # Stylesheets and scripts have a one-hour browser cache. A content fingerprint
     # makes published layout fixes available without editing every source page.
     for tag in soup.find_all(True):
         for attribute in ("src", "href", "poster"):
             value = tag.get(attribute)
             if isinstance(value, str) and value and not value.startswith(("/", "#")) and not re.match(r"[a-zA-Z][a-zA-Z0-9+.-]*:", value):
                 tag[attribute] = "/" + value
-        stylesheet = re.fullmatch(r"/([a-z0-9-]+\.css)(?:[?#].*)?", tag.get("href", "")) if tag.name == "link" and "stylesheet" in tag.get("rel", []) else None
-        if stylesheet:
-            path = Path(settings.PROJECT_ROOT) / stylesheet[1]
+        attribute = "src" if tag.name == "script" else "href" if tag.name == "link" and "stylesheet" in tag.get("rel", []) else None
+        name = re.fullmatch(r"/([a-z0-9-]+\.(?:css|js))(?:[?#].*)?", tag.get(attribute, "")) if attribute else None
+        if name:
+            path = Path(settings.PROJECT_ROOT) / name[1]
             if path.is_file():
-                tag["href"] = f"/{stylesheet[1]}?v={_fingerprint(str(path), path.stat().st_mtime_ns)}"
+                tag[attribute] = f"/{name[1]}?v={_fingerprint(str(path), path.stat().st_mtime_ns)}"
         if tag.get("srcset"):
             parts = []
             for candidate in tag["srcset"].split(","):
@@ -236,6 +285,13 @@ def root_relative_assets(soup):
                     candidate = "/" + candidate
                 parts.append(candidate)
             tag["srcset"] = ", ".join(parts)
+
+
+def add_picture_files(soup):
+    """A layout without pictures of its own lacks the files that sharpen an uploaded one."""
+    if soup.select_one("img[data-sumu]") and not soup.select_one('link[href*="kuvat.css"]') and (Path(settings.PROJECT_ROOT) / "kuvat.css").is_file():
+        soup.head.append(soup.new_tag("link", rel="stylesheet", href="kuvat.css"))
+        soup.head.append(soup.new_tag("script", src="kuvat.js", type="module"))
 
 
 def set_metadata(soup, page):
@@ -268,7 +324,7 @@ def hide_blocks(soup, page):
 def render_news_list(soup, page, request):
     from .models import ArticlePage
     articles = (ArticlePage.objects.live().public().child_of(page).exclude(legacy_file=GUIDE_FILE)
-                .select_related("cover_image").order_by(F("publication_date").desc(nulls_last=True), "-first_published_at", "-pk"))
+                .select_related("cover_image").prefetch_related("cover_image__renditions").order_by(F("publication_date").desc(nulls_last=True), "-first_published_at", "-pk"))
     pagination = Paginator(articles, ARTICLES_PER_PAGE).get_page(request.GET.get("page", 1) if request else 1)
     fragment = BeautifulSoup(render_to_string("content/article_list.html", {"articles": pagination, "pagination": pagination}), "html.parser")
     for selector in (".news-list", ".news-pagination"):
@@ -299,19 +355,29 @@ def cached_page(render, page, request):
         html = render(page, request)
         # The contact form carries a security token of one visitor.
         if "data-csrf=" not in html:
-            caches["pages"].set(key, html)
+            # A new upload is shown as it is for the moment its sizes take.
+            waiting = settings.MEDIA_URL + "original_images/" in html
+            caches["pages"].set(key, html, 30 if waiting else DEFAULT_TIMEOUT)
     return html
+
+
+def prepare_preview(page, request):
+    """An editor waits a moment for the sizes of a new picture, a visitor never."""
+    if getattr(request, "is_preview", False):
+        for image in page_pictures(page):
+            prepare(image)
 
 
 def render_legacy(page, request=None):
     demo_version = render_version(request)
+    prepare_preview(page, request)
     soup = source_document(page.source_file)
     nodes = editable_nodes(soup)
     for text in page.texts.all():
         if text.key < len(nodes) and belongs_to(text, nodes[text.key]):
             replace_text(nodes[text.key], text.value)
     images = editable_images(soup)
-    for replacement in page.images.select_related("image"):
+    for replacement in page.images.select_related("image").prefetch_related("image__renditions"):
         if replacement.key < len(images):
             node = images[replacement.key]
             if Path(node["src"]).name != replacement.label:
@@ -326,6 +392,7 @@ def render_legacy(page, request=None):
     prepare_contact_form(soup, request)
     set_metadata(soup, page)
     add_search_data(soup, page)
+    add_picture_files(soup)
     root_relative_assets(soup)
     append_refresh_script(soup, demo_version)
     return str(soup)
@@ -340,6 +407,7 @@ def shows_source(url):
 
 def render_article(page, request=None):
     demo_version = render_version(request)
+    prepare_preview(page, request)
     guide = page.legacy_file == GUIDE_FILE
     soup = source_document(GUIDE_FILE if guide else ARTICLE_LAYOUT)
     markup = render_to_string("content/article_main.html" if guide else "content/news_main.html", {"page": page, "show_source": shows_source(page.source_url), "safe_body": mark_safe(sanitize_rich_text(page.body))})
@@ -347,6 +415,7 @@ def render_article(page, request=None):
     apply_shared_content(soup)
     set_metadata(soup, page)
     add_search_data(soup, page)
+    add_picture_files(soup)
     root_relative_assets(soup)
     append_refresh_script(soup, demo_version)
     return str(soup)

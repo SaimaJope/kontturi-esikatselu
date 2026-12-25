@@ -4,6 +4,7 @@ from django.http import Http404, HttpResponse, HttpResponsePermanentRedirect
 from django.shortcuts import get_object_or_404
 from django.views.decorators.http import require_safe
 from .models import ArticlePage, LegacyPage, Office, Person, SiteProfile
+from .pictures import uploaded_picture
 from .rendering import cached_page, render_failure, render_legacy
 
 
@@ -29,7 +30,7 @@ def legacy_page(request, filename):
 
 @require_safe
 def site_data(request):
-    people = [{"id": p.identifier, "name": p.name, "role": p.role, "phone": p.phone, "tel": p.tel, "email": p.email, "slug": p.profile_slug, "topic": p.topic, "image": p.original.get("image", ""), "imageUrl": p.image.file.url if p.image else None} for p in Person.objects.select_related("image")]
+    people = [{"id": p.identifier, "name": p.name, "role": p.role, "phone": p.phone, "tel": p.tel, "email": p.email, "slug": p.profile_slug, "topic": p.topic, "image": p.original.get("image", ""), "imageUrl": uploaded_picture(p.image)["src"] if p.image else None} for p in Person.objects.select_related("image").prefetch_related("image__renditions")]
     offices = [{"id": o.identifier, "name": o.name, "street": o.street, "postal": o.postal, "phone": o.phone, "tel": o.tel, "hours": o.hours} for o in Office.objects.all()]
     profile = SiteProfile.objects.first()
     site = {"name": profile.name, "email": profile.email, "onCallPhone": profile.on_call_phone, "onCallTel": profile.on_call_tel} if profile else {}

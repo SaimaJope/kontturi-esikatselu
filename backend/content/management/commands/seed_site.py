@@ -14,6 +14,7 @@ from wagtail.models import Collection, Page, Site
 from content.blocks import blocks_for
 from content.layouts import layout_description, layout_images, layout_texts, layout_title, sync_page
 from content.models import ArticlePage, ImportedAsset, LegacyBlock, LegacyImage, LegacyPage, LegacyText, Office, Person, SiteProfile
+from content.pictures import prepare_used
 from content.rendering import GUIDE_FILE, editable_images, source_document
 
 
@@ -93,6 +94,13 @@ class Command(BaseCommand):
             site.site_name = "Kontturi & Co"
             site.save()
         self.stdout.write(self.style.SUCCESS(f"Kontturi ready: {LegacyPage.objects.count()} pages, {ArticlePage.objects.count()} articles, {Person.objects.count()} experts, {Office.objects.count()} offices. Existing edits preserved. ({created} new child pages, {lost} edits without a place.)"))
+        transaction.on_commit(self.prepare_pictures)
+
+    def prepare_pictures(self):
+        """Light sizes for pictures uploaded before this version. The site opens after this, so not too many at once."""
+        left = prepare_used(seconds=120)
+        if left:
+            self.stdout.write(self.style.WARNING(f"{left} uploaded pictures are still shown as the original file. Run seed_site again to make their sizes."))
 
     def sort_people(self, source):
         """Follow the order of the source only if no editor has changed it."""
