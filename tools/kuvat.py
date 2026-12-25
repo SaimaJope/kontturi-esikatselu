@@ -168,7 +168,13 @@ def sumu(kuva):
         h = max(1, round(kuva.height * w / kuva.width))
         # Sumennetaan ennen viimeistä pienennystä: jyrkät reunat näkyisivät selaimessa ruutuina.
         pieni = kuva.convert('RGBa') if lapikuultava else kuva
-        pieni = pieni.resize((4 * w, 4 * h), Image.Resampling.LANCZOS).filter(ImageFilter.GaussianBlur(3.2))
+        pieni = pieni.resize((4 * w, 4 * h), Image.Resampling.LANCZOS)
+        if lapikuultava:
+            # Tyhjää yläpuolelle, jotta kuvan yläreunaan ulottuva pää ei katkea suoraan viivaan.
+            pieni = pieni.transform((4 * w, 4 * h + 12), Image.Transform.AFFINE, (1, 0, 0, 0, 1, -12))
+        pieni = pieni.filter(ImageFilter.GaussianBlur(3.2))
+        if lapikuultava:
+            pieni = pieni.crop((0, 12, 4 * w, 4 * h + 12))
         pieni = pieni.resize((w, h), Image.Resampling.BOX)
         data = webp(pieni.convert('RGBA') if lapikuultava else pieni, quality=laatu, alpha_quality=alfa)
         uri = 'data:image/webp;base64,' + base64.b64encode(data).decode()
