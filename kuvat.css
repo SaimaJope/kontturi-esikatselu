@@ -23,6 +23,7 @@
   .trainee-hero img[data-sumu] { background-position: center 43%; }
   /* The cover of a news item has no size of its own before it is loaded. */
   .news-article-page .news-article-figure img[data-sumu] { width: 100%; object-fit: contain; background-size: contain; }
+  .news-article-page .news-article-figure img[data-sumu][width="300"] { width: 300px; }
   .services-intro-photo img[data-sumu] { background-position: 58% 48%; }
 }
 
