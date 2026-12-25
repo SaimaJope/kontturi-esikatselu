@@ -78,10 +78,19 @@ def soft_placeholder(data, width, height, clear):
     """
     height = round(320 * height / width)
     # The blur would fade at the edges. An opaque picture gets its full cover back.
-    edges = "" if clear else "<feColorMatrix values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 99 0'/>"
+    edges = "<feColorMatrix values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 99 0'/>"
+    picture = f"<image width='320' height='{height}' preserveAspectRatio='none' filter='url(#s)' href='{data}'/>"
+    if clear:
+        # A cut-out melts away at the top and the sides, where its blur would end in a straight line.
+        # At the bottom, where the body runs to the edge, it goes on as a mirror image.
+        edges = ""
+        picture = (f"<filter id='r'><feGaussianBlur stdDeviation='3'/></filter>"
+                   f"<mask id='m' maskUnits='userSpaceOnUse' x='0' y='0' width='320' height='{height}'>"
+                   f"<path d='M7 7H313V{height + 60}H7z' fill='#fff' filter='url(#r)'/></mask>"
+                   f"<g mask='url(#m)'><g filter='url(#s)'><image id='i' width='320' height='{height}' preserveAspectRatio='none' href='{data}'/>"
+                   f"<use href='#i' transform='matrix(1 0 0 -1 0 {2 * height})'/></g></g>")
     svg = (f"<svg xmlns='http://www.w3.org/2000/svg' width='320' height='{height}' viewBox='0 0 320 {height}'>"
-           f"<filter id='s' x='0' y='0' width='1' height='1' color-interpolation-filters='sRGB'><feGaussianBlur stdDeviation='13'/>{edges}</filter>"
-           f"<image width='320' height='{height}' preserveAspectRatio='none' filter='url(#s)' href='{data}'/></svg>")
+           f"<filter id='s' x='0' y='0' width='1' height='1' color-interpolation-filters='sRGB'><feGaussianBlur stdDeviation='9'/>{edges}</filter>{picture}</svg>")
     return "data:image/svg+xml," + quote(svg, safe=":/=;,+")
 
 
@@ -147,7 +156,7 @@ def _small_placeholder(picture, profile):
     # Blurred before the last step: a browser would show sharp edges as squares.
     clear = picture.mode == "RGBA"
     tiny = (picture.convert("RGBa") if clear else picture).resize((4 * size[0], 4 * size[1]), PillowImage.Resampling.LANCZOS)
-    tiny = tiny.filter(ImageFilter.GaussianBlur(3.2)).resize(size, PillowImage.Resampling.BOX)
+    tiny = tiny.filter(ImageFilter.GaussianBlur(1.6)).resize(size, PillowImage.Resampling.BOX)
     tiny = tiny.convert("RGBA") if clear else tiny
     if profile:
         try:
