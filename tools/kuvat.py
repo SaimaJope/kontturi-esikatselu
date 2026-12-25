@@ -159,8 +159,8 @@ def pakkaa(kuva, src, r):
     return data
 
 
-def sumu(kuva):
-    """Pieni sumea esikuva data-osoitteena (alle 1200 merkkiä), läpinäkyvyys säilyy."""
+def sumu(kuva, logo=False):
+    """Pieni sumea esikuva data-osoitteena (noin 1000–1500 merkkiä), läpinäkyvyys säilyy."""
     lapikuultava = kuva.mode == 'RGBA'
     for w, laatu, alfa in ((24, 60, 60), (24, 45, 40), (22, 35, 30), (20, 25, 20), (18, 10, 10)):
         if kuva.width < kuva.height:
@@ -173,7 +173,7 @@ def sumu(kuva):
         if lapikuultava:
             # Tyhjää yläpuolelle, jotta kuvan yläreunaan ulottuva pää ei katkea suoraan viivaan.
             pieni = pieni.transform((4 * w, 4 * h + 12), Image.Transform.AFFINE, (1, 0, 0, 0, 1, -12))
-        pieni = pieni.filter(ImageFilter.GaussianBlur(3.2))
+        pieni = pieni.filter(ImageFilter.GaussianBlur(1.6))
         if lapikuultava:
             pieni = pieni.crop((0, 12, 4 * w, 4 * h + 12))
         pieni = pieni.resize((w, h), Image.Resampling.BOX)
@@ -181,17 +181,27 @@ def sumu(kuva):
         uri = 'data:image/webp;base64,' + base64.b64encode(data).decode()
         if len(uri) < 520:
             break
-    return pehmea(uri, w, h, lapikuultava)
+    return pehmea(uri, w, h, lapikuultava or logo, logo)
 
 
-def pehmea(uri, w, h, lapikuultava):
+def pehmea(uri, w, h, haipyy, logo):
     """Kääre, joka sumentaa esikuvan vasta näytön koossa: pelkkä venytetty pikkukuva näkyisi ruutuina."""
     korkeus = round(320 * h / w)
     # Reunalla sumennus haalistuisi. Peittävässä kuvassa läpinäkyvyys palautetaan täyteen.
-    reunat = '' if lapikuultava else "<feColorMatrix values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 99 0'/>"
+    reunat = "<feColorMatrix values='1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 0 0 0 99 0'/>"
+    sisalto = f"<image width='320' height='{korkeus}' preserveAspectRatio='none' filter='url(#s)' href='{uri}'/>"
+    if haipyy:
+        # Irrotettu kuva häipyy tyhjään ylhäältä ja sivuilta, ettei sumennus katkea suoraan viivaan.
+        # Alareuna jatkuu peilikuvana, koska vartalo jatkuu siellä kuvan reunaan asti. Logo häipyy joka puolelta.
+        alas = korkeus - 7 if logo else korkeus + 60
+        reunat = ""
+        sisalto = (f"<filter id='r'><feGaussianBlur stdDeviation='3'/></filter>"
+                   f"<mask id='m' maskUnits='userSpaceOnUse' x='0' y='0' width='320' height='{korkeus}'>"
+                   f"<path d='M7 7H313V{alas}H7z' fill='#fff' filter='url(#r)'/></mask>"
+                   f"<g mask='url(#m)'><g filter='url(#s)'><image id='i' width='320' height='{korkeus}' preserveAspectRatio='none' href='{uri}'/>"
+                   f"<use href='#i' transform='matrix(1 0 0 -1 0 {2 * korkeus})'/></g></g>")
     svg = (f"<svg xmlns='http://www.w3.org/2000/svg' width='320' height='{korkeus}' viewBox='0 0 320 {korkeus}'>"
-           f"<filter id='s' x='0' y='0' width='1' height='1' color-interpolation-filters='sRGB'><feGaussianBlur stdDeviation='13'/>{reunat}</filter>"
-           f"<image width='320' height='{korkeus}' preserveAspectRatio='none' filter='url(#s)' href='{uri}'/></svg>")
+           f"<filter id='s' x='0' y='0' width='1' height='1' color-interpolation-filters='sRGB'><feGaussianBlur stdDeviation='9'/>{reunat}</filter>{sisalto}</svg>")
     return 'data:image/svg+xml,' + quote(svg, safe=":/=;,+")
 
 
@@ -220,7 +230,7 @@ def kasittele(src):
             reuna = (kuva.width - leveys) // 2
             rajattu = kuva.crop((reuna, 0, reuna + leveys, kuva.height))
             tiedostot[f'{runko}-puhelin-{leveys}.webp'] = webp(rajattu, quality=64)
-    return src, {'size': list(kuva.size), 'widths': sorted(versiot), 'blur': sumu(kuva)}, tiedostot
+    return src, {'size': list(kuva.size), 'widths': sorted(versiot), 'blur': sumu(kuva, r == 'logo')}, tiedostot
 
 
 def taustat():
