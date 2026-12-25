@@ -10,7 +10,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRkYBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSI4AAAART6CgjSQ1dS6Y7yEiAjAOMf1EuI1tW1XO/xUouZM7sUPqEDvETu4VvH/qfVpCRP8nAHIu8qDNbQeRbvJ9lDTBOWXL07zIkSb7Jle+5kMeNRVh0hbkKTZ5JqqKs7Yg/81IMREkHyUPQHBJSXLpA8h+KB+lilA8YwBtTQJgnCr+0kSTAbDWlIDgTFXZ6mUAVlA4IJIAAADQBACdASoYABgAPt1cqU0opSQiKA1REBuJZA28xUbwdGzsrdtFBJCchzl+E0/1LgD+6NCWf+G1ykMSkcQ/8F9eK3h+0QN2K09S+VAWyKzKlcOfrSBIxkFQOFkDG4tPdPhRz3kuVoZhsdH7/k6UDe/ykRsP1jicgCiQ0bhnFLoxMf+IHzcemXAgC7zvBzyeIV5AAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRkYBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSI4AAAART6CgjSQ1dS6Y7yEiAjAOMf1EuI1tW1XO/xUouZM7sUPqEDvETu4VvH/qfVpCRP8nAHIu8qDNbQeRbvJ9lDTBOWXL07zIkSb7Jle+5kMeNRVh0hbkKTZ5JqqKs7Yg/81IMREkHyUPQHBJSXLpA8h+KB+lilA8YwBtTQJgnCr+0kSTAbDWlIDgTFXZ6mUAVlA4IJIAAADQBACdASoYABgAPt1cqU0opSQiKA1REBuJZA28xUbwdGzsrdtFBJCchzl+E0/1LgD+6NCWf+G1ykMSkcQ/8F9eK3h+0QN2K09S+VAWyKzKlcOfrSBIxkFQOFkDG4tPdPhRz3kuVoZhsdH7/k6UDe/ykRsP1jicgCiQ0bhnFLoxMf+IHzcemXAgC7zvBzyeIV5AAA==%27/%3E%3C/svg%3E"
  },
  "assets/anniina-korjus.webp": {
   "size": [
@@ -21,7 +21,7 @@
    240,
    353
   ],
-  "blur": "data:image/webp;base64,UklGRmoBAABXRUJQVlA4WAoAAAAQAAAAEQAAHgAAQUxQSKAAAAART6AmAAg2psPefCIiAHf8c07gtrb2tPmkCWQYINxzak7vyn24Ng+AE9jfvIIZIvo/AQCgYFYb37R+74Uh6mKpqYS/wJCyMkxqp9DQuPRL7TSwv/uAeo5kGQKTmmS/BNaNtgJOgyUatSXU05aSZBViUmu/wBJLTLKW5ENAnbORPArAe47kQwBKiyWgElpSkj8JTGq3fwBMGpJVAKwHLXQBVlA4IKQAAABwBQCdASoSAB8APt1apUyopSOiMAgBEBuJQBfpP1Ra9bfbDbimvP4Tei9CW2hnD3Yt0qQ4AP7Y59A1z5ZAPQI7qqNlGrjmiaePThMuZLq6gL1S2EOQgWfwQ5GxAYw5Scz6CPhdWYXX2twHj/QHAePTMScuUjlgLmGMoWwP6hWppN8bG4mjXSpBYHDTLJDX5Zpf7tLomRZvosiTS+2hlC8hIAAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27551%27%20viewBox=%270%200%20320%20551%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27551%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRmoBAABXRUJQVlA4WAoAAAAQAAAAEQAAHgAAQUxQSKAAAAART6AmAAg2psPefCIiAHf8c07gtrb2tPmkCWQYINxzak7vyn24Ng+AE9jfvIIZIvo/AQCgYFYb37R+74Uh6mKpqYS/wJCyMkxqp9DQuPRL7TSwv/uAeo5kGQKTmmS/BNaNtgJOgyUatSXU05aSZBViUmu/wBJLTLKW5ENAnbORPArAe47kQwBKiyWgElpSkj8JTGq3fwBMGpJVAKwHLXQBVlA4IKQAAABwBQCdASoSAB8APt1apUyopSOiMAgBEBuJQBfpP1Ra9bfbDbimvP4Tei9CW2hnD3Yt0qQ4AP7Y59A1z5ZAPQI7qqNlGrjmiaePThMuZLq6gL1S2EOQgWfwQ5GxAYw5Scz6CPhdWYXX2twHj/QHAePTMScuUjlgLmGMoWwP6hWppN8bG4mjXSpBYHDTLJDX5Zpf7tLomRZvosiTS+2hlC8hIAAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/harri-kontturi-irti.webp": {
   "size": [
@@ -34,7 +34,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRl4BAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSKMAAAARb6CgbRs2VARnfxERyOrcrqnvIZzYtu0mNwkD6B4FtjcZicRhQYLDInuTyFg6yF58nwDkjob//mIIEf2fAADwJpJ+iHa3HxG8reerYAhTsmaqwnuyoTWyhB3pCN4t6XiECekEhbHLaymg8V6V/D/2wSXfq6wBeFtPknxXTSC8o9IJArGbahMC7LvqGgGKHyEKlL+qdw6oaNWlvFYBqLs6zT8BAFZQOCCUAAAAMAUAnQEqGAAYAD6lQptJpiOioTf6qADAFIljAMq0IU3OrgmPsb8f0K5QhQqGrdYqnYAA/ujm25e7kUBWjpz2rxJPrXN0RbvhbT6Es/wJAr+q2q8Dz/J2VkGx8VgtBXYDn1Z1XhuYi93qu8BoksXpYEhE3ZD9rgnOMYCRmP8w5hQmUUUgdx2jrkzcwq4Fjt+iRuIAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRl4BAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSKMAAAARb6CgbRs2VARnfxERyOrcrqnvIZzYtu0mNwkD6B4FtjcZicRhQYLDInuTyFg6yF58nwDkjob//mIIEf2fAADwJpJ+iHa3HxG8reerYAhTsmaqwnuyoTWyhB3pCN4t6XiECekEhbHLaymg8V6V/D/2wSXfq6wBeFtPknxXTSC8o9IJArGbahMC7LvqGgGKHyEKlL+qdw6oaNWlvFYBqLs6zT8BAFZQOCCUAAAAMAUAnQEqGAAYAD6lQptJpiOioTf6qADAFIljAMq0IU3OrgmPsb8f0K5QhQqGrdYqnYAA/ujm25e7kUBWjpz2rxJPrXN0RbvhbT6Es/wJAr+q2q8Dz/J2VkGx8VgtBXYDn1Z1XhuYi93qu8BoksXpYEhE3ZD9rgnOMYCRmP8w5hQmUUUgdx2jrkzcwq4Fjt+iRuIAAA==%27/%3E%3C/svg%3E"
  },
  "assets/harri-kontturi.webp": {
   "size": [
@@ -46,7 +46,7 @@
    360,
    480
   ],
-  "blur": "data:image/webp;base64,UklGRlwBAABXRUJQVlA4WAoAAAAQAAAAFAAAGQAAQUxQSKYAAAARb6CgbRsWF8HbjYgA99677/ouOK217U3ePyyQwgAddAeLDK4pJKo5cMXF4opD9rICvmYB8n/TfN9/YISI/k8AADgOjIluRRlap5lnmEa3uGQH+p6TEOh73jDRYV1J/SgcpZWBbgOPJTaa6JZjhQcRhb4C0PgSEY1ZK2JzC0BfWLCJsIz9ZytotmSBMLZMoa8Aey3UAdg7+slXJmqylWY9BSAQxhYAVlA4IJAAAABwBACdASoVABoAPrVEn0onI6KhsBgMAOAWiWcAwZAPCcpGJPeBzY85VdZ6PAD+FjKr4ymeS1Sz6w2amqmc16WYHMT2W0lOdBn+ZnEdM9zD+FjkMhX9PLF2Jt4z716t7c8vjIOcEhhTpekFmw4In7WhCOK5WzAzDIt/1cKS24l2Ydj8gVh/i+Yf8tzBs5QAAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27396%27%20viewBox=%270%200%20320%20396%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27396%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlwBAABXRUJQVlA4WAoAAAAQAAAAFAAAGQAAQUxQSKYAAAARb6CgbRsWF8HbjYgA99677/ouOK217U3ePyyQwgAddAeLDK4pJKo5cMXF4opD9rICvmYB8n/TfN9/YISI/k8AADgOjIluRRlap5lnmEa3uGQH+p6TEOh73jDRYV1J/SgcpZWBbgOPJTaa6JZjhQcRhb4C0PgSEY1ZK2JzC0BfWLCJsIz9ZytotmSBMLZMoa8Aey3UAdg7+slXJmqylWY9BSAQxhYAVlA4IJAAAABwBACdASoVABoAPrVEn0onI6KhsBgMAOAWiWcAwZAPCcpGJPeBzY85VdZ6PAD+FjKr4ymeS1Sz6w2amqmc16WYHMT2W0lOdBn+ZnEdM9zD+FjkMhX9PLF2Jt4z716t7c8vjIOcEhhTpekFmw4In7WhCOK5WzAzDIt/1cKS24l2Ydj8gVh/i+Yf8tzBs5QAAAA=%27/%3E%3C/svg%3E"
  },
  "assets/heidi-hamalainen-irti.webp": {
   "size": [
@@ -59,7 +59,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4WAoAAAAQAAAAFQAAFQAAQUxQSHsAAAARP0AmDJmShV0iIoLe4KiRJEeqXgQWwNm/v78HsBbAmUYwU/zVPaODENH/CQCAqhb45f1RJ/ZfbRNd5NYr3+RFvA/58hbhP7tAzoWzjxnXSGojAMqeJJ81gH0wehagozsVQO9pi/LtcZvzkoy5QZ/QLboEz7jGxAX7kAIAVlA4IJgAAACQBACdASoWABYAPwFurVCrJiQiqA1RYCAJZABWdQOlzjZQcneeVQqj+udXOoAA/lP4mwj8ew1PjVla35ssaksVMq1671YgfYwQeuV/WVwhWdi5wW425u3j7j0hbJffV7+3HSraR5R1EUpEKEtp3lFUMpGG1YKvQYMq2QyX+9CUlXupDId43G77UVu2QcWz0tjEzRwlWAAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRjoBAABXRUJQVlA4WAoAAAAQAAAAFQAAFQAAQUxQSHsAAAARP0AmDJmShV0iIoLe4KiRJEeqXgQWwNm/v78HsBbAmUYwU/zVPaODENH/CQCAqhb45f1RJ/ZfbRNd5NYr3+RFvA/58hbhP7tAzoWzjxnXSGojAMqeJJ81gH0wehagozsVQO9pi/LtcZvzkoy5QZ/QLboEz7jGxAX7kAIAVlA4IJgAAACQBACdASoWABYAPwFurVCrJiQiqA1RYCAJZABWdQOlzjZQcneeVQqj+udXOoAA/lP4mwj8ew1PjVla35ssaksVMq1671YgfYwQeuV/WVwhWdi5wW425u3j7j0hbJffV7+3HSraR5R1EUpEKEtp3lFUMpGG1YKvQYMq2QyX+9CUlXupDId43G77UVu2QcWz0tjEzRwlWAAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/heidi-hamalainen.webp": {
   "size": [
@@ -71,7 +71,7 @@
    360,
    429
   ],
-  "blur": "data:image/webp;base64,UklGRkIBAABXRUJQVlA4WAoAAAAQAAAAEgAAGgAAQUxQSHwAAAARP6CgbRs2VSbt/omIgP6YlXAQSZIi9a6CIwHw/wJYAK2AQwFPCvbafwxoiOj/BMBf9ME4zrVWjDwE7cObI2lt5hqVY+ZaaRv/+wCgGEimCKD9kPzXIpPkAcBxE7dgJccafV22ireFQaQA4C5uYhDJsUageCu19fc0Fg8uVlA4IKAAAABwBACdASoTABsAPwF0sFKrJqQiqAqpYCAJQAJ45BSz3/vof3Sw6FM1ViKB6AD+r2aTN4zukjWUAhx6eayv7st/lXo/HJJ0c9uqwlRDPqE6Us7lnn98gXmgEC/4He4Xn/UfiFjD5lrPu0PIArgc42V1I02/jjRRdHLiobYZYRHePu+uXaVdR67man0KM9QvNr3vJpIlBd901+56BOLjUgAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27455%27%20viewBox=%270%200%20320%20455%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27455%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRkIBAABXRUJQVlA4WAoAAAAQAAAAEgAAGgAAQUxQSHwAAAARP6CgbRs2VSbt/omIgP6YlXAQSZIi9a6CIwHw/wJYAK2AQwFPCvbafwxoiOj/BMBf9ME4zrVWjDwE7cObI2lt5hqVY+ZaaRv/+wCgGEimCKD9kPzXIpPkAcBxE7dgJccafV22ireFQaQA4C5uYhDJsUageCu19fc0Fg8uVlA4IKAAAABwBACdASoTABsAPwF0sFKrJqQiqAqpYCAJQAJ45BSz3/vof3Sw6FM1ViKB6AD+r2aTN4zukjWUAhx6eayv7st/lXo/HJJ0c9uqwlRDPqE6Us7lnn98gXmgEC/4He4Xn/UfiFjD5lrPu0PIArgc42V1I02/jjRRdHLiobYZYRHePu+uXaVdR67man0KM9QvNr3vJpIlBd901+56BOLjUgAA%27/%3E%3C/svg%3E"
  },
  "assets/helmi-helotie-irti.webp": {
   "size": [
@@ -84,7 +84,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRloBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJ8AAAART6CgbSM3diD2vvuPiADN+DkvEW4jSXaVff8noH20rcHW2BpsrOejA/gqAbHxvnc/hoj+TwAAeO0A8ug8U9Ix06HgvVj0hVZC7pWQknfHNkxJ7Qol+Y+ElCz6tpYxVw24t3iriqQOjdG7JvmPjGNFksXAeNQG5wC8J60LBXgv214BrcR2d4BWatMOMCwFFxhVtn8ILKXIKBoc6rw2ihgAVlA4IJQAAADQBACdASoYABgAPt1krE8opaSiKAqpEBuJYgAAJbzMdtJF5hifK+2r/QFW9jOnWAD+402Uq+7nw76FxHgzOMueDj+8+Cuebdw0q5YuGu/9U6cdKjAVvLzmmIJ6MBW0UzuLwVlGDPJVzli0vuRU9rr9JVLfn8ZNjm+Vm3b4+bvkqsVVeN/PSxCmnfyMnJ32pZpdaAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRloBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJ8AAAART6CgbSM3diD2vvuPiADN+DkvEW4jSXaVff8noH20rcHW2BpsrOejA/gqAbHxvnc/hoj+TwAAeO0A8ug8U9Ix06HgvVj0hVZC7pWQknfHNkxJ7Qol+Y+ElCz6tpYxVw24t3iriqQOjdG7JvmPjGNFksXAeNQG5wC8J60LBXgv214BrcR2d4BWatMOMCwFFxhVtn8ILKXIKBoc6rw2ihgAVlA4IJQAAADQBACdASoYABgAPt1krE8opaSiKAqpEBuJYgAAJbzMdtJF5hifK+2r/QFW9jOnWAD+402Uq+7nw76FxHgzOMueDj+8+Cuebdw0q5YuGu/9U6cdKjAVvLzmmIJ6MBW0UzuLwVlGDPJVzli0vuRU9rr9JVLfn8ZNjm+Vm3b4+bvkqsVVeN/PSxCmnfyMnJ32pZpdaAAA%27/%3E%3C/svg%3E"
  },
  "assets/helmi-helotie.webp": {
   "size": [
@@ -96,7 +96,7 @@
    360,
    429
   ],
-  "blur": "data:image/webp;base64,UklGRlgBAABXRUJQVlA4WAoAAAAQAAAAEwAAGwAAQUxQSJYAAAART6CgbRsWF8bdiYhA/hj9C05s23aT+8MEUj1dg4qOAktUNN13fBojSO5433t/DBH9nwD4h3NnFNelcexzp4QPVoH25N3jl1r/lTJryNyJciArET5I3gNRk/xNAEwbkYiW5D8FsBlEBmCrrEU3+jEHMG0pHBCeRpJ7B6AQlTiIewCg9CgGa9ZaYU1y58SD/K8EjiN/CQBWUDggnAAAABAFAJ0BKhQAHAA+3WKmTqiloyIoDVEQG4ljAMoADIHZOqAZaoZOApc7XZIoxmZaNKAA/vaRf5GidQ00urL0HWV1cEZSLFa/yrQtlYLKowZjoPEXv0i0mmn0VbsPGyQ11rJiTwSuJr5JdcnfUfHYG144JhbT29zNGdjInuUVJxebtL5MPYLXDMvZQvDTMFTUUua+w97MplsXW6UAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27448%27%20viewBox=%270%200%20320%20448%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27448%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlgBAABXRUJQVlA4WAoAAAAQAAAAEwAAGwAAQUxQSJYAAAART6CgbRsWF8bdiYhA/hj9C05s23aT+8MEUj1dg4qOAktUNN13fBojSO5433t/DBH9nwD4h3NnFNelcexzp4QPVoH25N3jl1r/lTJryNyJciArET5I3gNRk/xNAEwbkYiW5D8FsBlEBmCrrEU3+jEHMG0pHBCeRpJ7B6AQlTiIewCg9CgGa9ZaYU1y58SD/K8EjiN/CQBWUDggnAAAABAFAJ0BKhQAHAA+3WKmTqiloyIoDVEQG4ljAMoADIHZOqAZaoZOApc7XZIoxmZaNKAA/vaRf5GidQ00urL0HWV1cEZSLFa/yrQtlYLKowZjoPEXv0i0mmn0VbsPGyQ11rJiTwSuJr5JdcnfUfHYG144JhbT29zNGdjInuUVJxebtL5MPYLXDMvZQvDTMFTUUua+w97MplsXW6UAAA==%27/%3E%3C/svg%3E"
  },
  "assets/hillevi-kontturi-irti.webp": {
   "size": [
@@ -109,7 +109,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRloBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJMAAAART6CobSM2VRTj9vsiIsC4b10V3Ma2rSr3/d+AFuAF4LFD7MQOsZN/reC9U++ToYSI/k8AEZETe4y0rfXU1y2rb4+pnCewsFRhAdx8VYsDv0A15ECjE0CT/YUbRCshMSKK1m8AmCeMaFQJ6TvzyTkKKOuMnBzaAQtL3YK1uG5vjYTubh8Mfv4DBsHToAkKk6wyEkYAVlA4IKAAAABQBQCdASoYABgAPt1epUyopSOiMAgBEBuJZAC+d46BGGc5v907Uvhu6JEvy/lw6mge4sAA6O1YGcWWmL9Hsyw8PfSDQ4Uj/1h4MbNOeL4afaA0aT3AjHO6k2fUxJcbV+5NVKkSiQLhb6MOvOFkZ66vMlZoif8/p727qu0U12S+RYok1Y8YFzun3bpDhUsf4Lf9ZPeeW33YtVvfFx54gAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRloBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJMAAAART6CobSM2VRTj9vsiIsC4b10V3Ma2rSr3/d+AFuAF4LFD7MQOsZN/reC9U++ToYSI/k8AEZETe4y0rfXU1y2rb4+pnCewsFRhAdx8VYsDv0A15ECjE0CT/YUbRCshMSKK1m8AmCeMaFQJ6TvzyTkKKOuMnBzaAQtL3YK1uG5vjYTubh8Mfv4DBsHToAkKk6wyEkYAVlA4IKAAAABQBQCdASoYABgAPt1epUyopSOiMAgBEBuJZAC+d46BGGc5v907Uvhu6JEvy/lw6mge4sAA6O1YGcWWmL9Hsyw8PfSDQ4Uj/1h4MbNOeL4afaA0aT3AjHO6k2fUxJcbV+5NVKkSiQLhb6MOvOFkZ66vMlZoif8/p727qu0U12S+RYok1Y8YFzun3bpDhUsf4Lf9ZPeeW33YtVvfFx54gAAA%27/%3E%3C/svg%3E"
  },
  "assets/hillevi-kontturi.webp": {
   "size": [
@@ -121,7 +121,7 @@
    360,
    443
   ],
-  "blur": "data:image/webp;base64,UklGRmQBAABXRUJQVlA4WAoAAAAQAAAAFAAAGwAAQUxQSKEAAAART6AmABI2SAe4hpdEREC7fDzCUW3tafQlNZCkFcACBvc8e549C2ABJQXtrzdkIaL/EwBfkSrb/J5bxKXZMFNc0plbKnqGpkFHf5OYOwxvPf1zBkBcG6J2rQDEJRHRrwAw67R2yoBtr9GGQbzIeOaIS9OTY1CZ/iEGtSVC/O4NbQQxrw2/CEgqrT0qIDY8M+bA4VMaAq3S/qFLBGDQebURAABWUDggnAAAAHAEAJ0BKhUAHAA+3WSnUCilIyKoCqkQG4lAGJ8f4BzSA9yPnKCbmqrMnqegAP0U/u3kNBnboDjyi5MtpM9WcOo8TjGUQRppgOfc8rCrTXUc/0HKYN8JL2GKKPGn2jpYDlAGFpTAok/aeD//hCOWeg0z4R1iE+9+UOwdWpJ5RanFhC2GEH/5ixzX3nPLq6uo7EMhI31Fj10YQKAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27427%27%20viewBox=%270%200%20320%20427%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27427%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRmQBAABXRUJQVlA4WAoAAAAQAAAAFAAAGwAAQUxQSKEAAAART6AmABI2SAe4hpdEREC7fDzCUW3tafQlNZCkFcACBvc8e549C2ABJQXtrzdkIaL/EwBfkSrb/J5bxKXZMFNc0plbKnqGpkFHf5OYOwxvPf1zBkBcG6J2rQDEJRHRrwAw67R2yoBtr9GGQbzIeOaIS9OTY1CZ/iEGtSVC/O4NbQQxrw2/CEgqrT0qIDY8M+bA4VMaAq3S/qFLBGDQebURAABWUDggnAAAAHAEAJ0BKhUAHAA+3WSnUCilIyKoCqkQG4lAGJ8f4BzSA9yPnKCbmqrMnqegAP0U/u3kNBnboDjyi5MtpM9WcOo8TjGUQRppgOfc8rCrTXUc/0HKYN8JL2GKKPGn2jpYDlAGFpTAok/aeD//hCOWeg0z4R1iE+9+UOwdWpJ5RanFhC2GEH/5ixzX3nPLq6uo7EMhI31Fj10YQKAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/janika-pelkonen-irti.webp": {
   "size": [
@@ -134,7 +134,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRmQBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJwAAAARb6CgjSQ1dQqY7yEiAspw3AI/Ggec2No2JS8/G5jJmjRCkm2QHJpWmkOzUYnEv9LMkMjOG0De1fzDcQkR/Z8AqPMA5uyyFqbDS8YGr5m+uakjd45udidLq6v4S0/WBq8ja9dGRrqsJ4dNoHjnF8nbygGQ9iT5LQWAYlQoIwDVpBkSwGup/S6A9GFTjDb7n2EJHCebypTDa6xaWgBWUDggogAAALAFAJ0BKhgAGAA+tUieSackIqEwGAwA4BaJZQDE2dwLfhLuDyt3jGBdz+sCsa0zKTGS2gxuAAC/Gin/MJBm82pBNlbaDz+AyxFk7A1t+tEw0emHZkRfza06KtJYA8YMPZy9WhZKLucuagpvLaZj/3zJguf4K2GfYaUFjAr/Jk9B8Rh7XoPuHMKJqnkGQ7scLUW9YDyVO0nSzeIZDZL1ZAAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRmQBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJwAAAARb6CgjSQ1dQqY7yEiAspw3AI/Ggec2No2JS8/G5jJmjRCkm2QHJpWmkOzUYnEv9LMkMjOG0De1fzDcQkR/Z8AqPMA5uyyFqbDS8YGr5m+uakjd45udidLq6v4S0/WBq8ja9dGRrqsJ4dNoHjnF8nbygGQ9iT5LQWAYlQoIwDVpBkSwGup/S6A9GFTjDb7n2EJHCebypTDa6xaWgBWUDggogAAALAFAJ0BKhgAGAA+tUieSackIqEwGAwA4BaJZQDE2dwLfhLuDyt3jGBdz+sCsa0zKTGS2gxuAAC/Gin/MJBm82pBNlbaDz+AyxFk7A1t+tEw0emHZkRfza06KtJYA8YMPZy9WhZKLucuagpvLaZj/3zJguf4K2GfYaUFjAr/Jk9B8Rh7XoPuHMKJqnkGQ7scLUW9YDyVO0nSzeIZDZL1ZAAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/janika-pelkonen.webp": {
   "size": [
@@ -147,7 +147,7 @@
    480,
    600
   ],
-  "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwBACdASoYABgAPrVMoEqnJCMhqA1Q4BaJZwDIXBDR1zkd8VXgKfSYeLXq+2JaYAAA/vizEUIylS35ZvDFkXpyLErtQcLRV7wsrZKZuzVBohEe6ZK8N8mFLg357dGRCPFr6YEkr9LEssABaZYeDf6ehYHSqkmbylkAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwBACdASoYABgAPrVMoEqnJCMhqA1Q4BaJZwDIXBDR1zkd8VXgKfSYeLXq+2JaYAAA/vizEUIylS35ZvDFkXpyLErtQcLRV7wsrZKZuzVBohEe6ZK8N8mFLg357dGRCPFr6YEkr9LEssABaZYeDf6ehYHSqkmbylkAAA==%27/%3E%3C/svg%3E"
  },
  "assets/janika-raty-irti.webp": {
   "size": [
@@ -160,7 +160,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRlgBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJwAAAART6CojRQ4ti5O4EdEBNwv965wW1t7m3zSBI49uUaVazItrlyTqTMDJC2A/M3r/2eGiP5PAABEnQS6280SJdp8Hz2l9aIvjDT8kZXiAnm00iiQz1SpSZ9Jq0YulY1MWjf6QrQh6QsDIBq/SfKYAmhd64YfAHCB4sIAZS1VFlgrJ4voTPmZInopPkPrrfXhgjbASGNhRrW2NOUflQVWUDgglgAAADAFAJ0BKhgAGAA+3WCnTiilo6IoDVEQG4lAGRqCIS3Q37dlgN7wvdWfErNbpg/JWNLiAP7uhaei/4ZWUpLs4Yk8pe9tMyImQCwdFyNHvBuqvgEX4jrJr3Whjd6ilLBqoB8iqdGxBjd/lsYIwrMFd4ediGfb19tXR8Em9EAgT7alPV5HjoLucjJBeghRSX4KyhxhEwAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlgBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJwAAAART6CojRQ4ti5O4EdEBNwv965wW1t7m3zSBI49uUaVazItrlyTqTMDJC2A/M3r/2eGiP5PAABEnQS6280SJdp8Hz2l9aIvjDT8kZXiAnm00iiQz1SpSZ9Jq0YulY1MWjf6QrQh6QsDIBq/SfKYAmhd64YfAHCB4sIAZS1VFlgrJ4voTPmZInopPkPrrfXhgjbASGNhRrW2NOUflQVWUDgglgAAADAFAJ0BKhgAGAA+3WCnTiilo6IoDVEQG4lAGRqCIS3Q37dlgN7wvdWfErNbpg/JWNLiAP7uhaei/4ZWUpLs4Yk8pe9tMyImQCwdFyNHvBuqvgEX4jrJr3Whjd6ilLBqoB8iqdGxBjd/lsYIwrMFd4ediGfb19tXR8Em9EAgT7alPV5HjoLucjJBeghRSX4KyhxhEwAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/janika-raty.webp": {
   "size": [
@@ -172,7 +172,7 @@
    360,
    429
   ],
-  "blur": "data:image/webp;base64,UklGRmQBAABXRUJQVlA4WAoAAAAQAAAAEwAAGwAAQUxQSLQAAAARb6CgbRs2VALdvxER8GnLWp+vIpxm++cmv7sJklA0CjQOZC+ytxVweXA4sDhQRfamewag3ALk/tPcHx5GiOj/BACAbYO3qnnJxdfTEFd+ejHO9VWSG2pVEoY10dThVvQlfibqBwBYvSfRoSWByEkTqVkQSD2IiLwoUP4YKgG4PlMSGGiDOsIac11pLbi+tJbcSFoTRnUlXN/wigKphzEPAZEVEwSspXEMf/Ni/1CMNhI/lARWUDggigAAALAEAJ0BKhQAHAA+tVCiTCckoyIoCqjgFollAMkQENEIdSXRIdSKH5BO7Qy86AAA/vDOPbm72jIcJoC5mhQpjjenzPfKmnr72jVjZjsNFVt3iSP7c3+0pHozMDx19OLgJnYuMYccRSwrmq++xpy69Zzi+ZNtxXRT0+T2BnOZpk6rOZ1DFjK7/SqoAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27448%27%20viewBox=%270%200%20320%20448%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27448%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRmQBAABXRUJQVlA4WAoAAAAQAAAAEwAAGwAAQUxQSLQAAAARb6CgbRs2VALdvxER8GnLWp+vIpxm++cmv7sJklA0CjQOZC+ytxVweXA4sDhQRfamewag3ALk/tPcHx5GiOj/BACAbYO3qnnJxdfTEFd+ejHO9VWSG2pVEoY10dThVvQlfibqBwBYvSfRoSWByEkTqVkQSD2IiLwoUP4YKgG4PlMSGGiDOsIac11pLbi+tJbcSFoTRnUlXN/wigKphzEPAZEVEwSspXEMf/Ni/1CMNhI/lARWUDggigAAALAEAJ0BKhQAHAA+tVCiTCckoyIoCqjgFollAMkQENEIdSXRIdSKH5BO7Qy86AAA/vDOPbm72jIcJoC5mhQpjjenzPfKmnr72jVjZjsNFVt3iSP7c3+0pHozMDx19OLgJnYuMYccRSwrmq++xpy69Zzi+ZNtxXRT0+T2BnOZpk6rOZ1DFjK7/SqoAA==%27/%3E%3C/svg%3E"
  },
  "assets/jyrki-piiparinen-irti.webp": {
   "size": [
@@ -185,7 +185,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRmoBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSKgAAAARb6C2bRs25D29JyICeSNnv9O7BKjZtr2p3j8T0HUHy4VCEolFZoU4VHO9yd4sDmyHAeCcfwL+dxry/TNE9H8CACBUyiiI7rARE0K9v2dZCQejPelMWhwMfWlm6DtB6Bi2pfqXvrLQnhCaG+05AaHalZzmAtzVl3xWFYBQ748kp1EAyYv5OSYAFN/81WUAruApC7Ydm30MqAinOOAKr4KNrioLth2bYxxWUDggnAAAABAFAJ0BKhgAGAA+rUScSaYjoqEwDADAFYlAFvcxeZbB3MD7vkX/+25oP7dQ2GmJtgAA/lRL0OTej5yFN8aMv3kVnPpdon6XyfAew59/nzXWSCe1p6SMm8pq4lI9c++BAtpRIE7iRWw/XeVEGzqIrWWn0JjPgG7iIld8mr9JLXZRPDP1m5jXQSC+Uj8kdWl/Ia2CPzoxV7AC9uAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRmoBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSKgAAAARb6C2bRs25D29JyICeSNnv9O7BKjZtr2p3j8T0HUHy4VCEolFZoU4VHO9yd4sDmyHAeCcfwL+dxry/TNE9H8CACBUyiiI7rARE0K9v2dZCQejPelMWhwMfWlm6DtB6Bi2pfqXvrLQnhCaG+05AaHalZzmAtzVl3xWFYBQ748kp1EAyYv5OSYAFN/81WUAruApC7Ydm30MqAinOOAKr4KNrioLth2bYxxWUDggnAAAABAFAJ0BKhgAGAA+rUScSaYjoqEwDADAFYlAFvcxeZbB3MD7vkX/+25oP7dQ2GmJtgAA/lRL0OTej5yFN8aMv3kVnPpdon6XyfAew59/nzXWSCe1p6SMm8pq4lI9c++BAtpRIE7iRWw/XeVEGzqIrWWn0JjPgG7iIld8mr9JLXZRPDP1m5jXQSC+Uj8kdWl/Ia2CPzoxV7AC9uAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/jyrki-piiparinen.webp": {
   "size": [
@@ -197,7 +197,7 @@
    360,
    480
   ],
-  "blur": "data:image/webp;base64,UklGRjoBAABXRUJQVlA4WAoAAAAQAAAAFAAAGQAAQUxQSIQAAAART6AmABI2RwY+cBsRAb3m/EW4rbVtTb4/E+gAQWuH2umd2umdAWIL8Oeb18IIEf2fACjreZI76Rmh/dr5wsh+w3+0Na2fop1I7th+61z7WeQLQ9yjRbwFJIoRMW8wCSLi0Cj2mpuj+IaKvKHAhVHsnTIxszAA7oPkA3JnmgAAh0KxlABWUDggkAAAANAEAJ0BKhUAGgA+3WasUSilJCKoCAEQG4ljAMhoEdIisIJetAkwbTLxgJAGU6MAANWk2IB6dOAij/fPfNFMkLEImEuKW3iLoloGS93LL7Cpw3pGnGergnHU2PVqOQT7dj/EpbS32JPvzaffwDYsbf0VdM8auhZV9C68rPY+ckpbhfGzMk+ORnMIbu1BaugAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27396%27%20viewBox=%270%200%20320%20396%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27396%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRjoBAABXRUJQVlA4WAoAAAAQAAAAFAAAGQAAQUxQSIQAAAART6AmABI2RwY+cBsRAb3m/EW4rbVtTb4/E+gAQWuH2umd2umdAWIL8Oeb18IIEf2fACjreZI76Rmh/dr5wsh+w3+0Na2fop1I7th+61z7WeQLQ9yjRbwFJIoRMW8wCSLi0Cj2mpuj+IaKvKHAhVHsnTIxszAA7oPkA3JnmgAAh0KxlABWUDggkAAAANAEAJ0BKhUAGgA+3WasUSilJCKoCAEQG4ljAMhoEdIisIJetAkwbTLxgJAGU6MAANWk2IB6dOAij/fPfNFMkLEImEuKW3iLoloGS93LL7Cpw3pGnGergnHU2PVqOQT7dj/EpbS32JPvzaffwDYsbf0VdM8auhZV9C68rPY+ckpbhfGzMk+ORnMIbu1BaugAAA==%27/%3E%3C/svg%3E"
  },
  "assets/katri-virtanen-irti.webp": {
   "size": [
@@ -210,7 +210,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRlYBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJcAAAART6CgbSM3dhz2vvuPiAB+86fiI9zGtt0oT0sD6wrA557YQ+yJvXJ8blXB6tWLvmghov8TAABhIVYQC/NhLE0/94oQnqzpKFf+RU681oHwJnXO55F4pT5GqP1UHGEvI007AhD2LpakLisgf7YkacYBUHvTqROgm7keKTC1LlMBNlIV4ZZiR4UnaazCs7QOwqekk/xLevwBAFZQOCCYAAAAMAUAnQEqGAAYAD7dYqdOKKWjojAYCAEQG4lAGUAA8YpXs2iVUeK4X3RCpD5RuBDKHIAA+eO6zDFhqJDoBMty4Ba/3qnIVWwizs8G1VqoV5NY3vLNvnexskdhziXiI5aoPba7TyvHzcqJWht18YB03BGW2YbLxnih5iknhiXdnuJ3REWqWkKlZc/LCBfVZ0l9XWaEhzEAAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlYBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJcAAAART6CgbSM3dhz2vvuPiAB+86fiI9zGtt0oT0sD6wrA557YQ+yJvXJ8blXB6tWLvmghov8TAABhIVYQC/NhLE0/94oQnqzpKFf+RU681oHwJnXO55F4pT5GqP1UHGEvI007AhD2LpakLisgf7YkacYBUHvTqROgm7keKTC1LlMBNlIV4ZZiR4UnaazCs7QOwqekk/xLevwBAFZQOCCYAAAAMAUAnQEqGAAYAD7dYqdOKKWjojAYCAEQG4lAGUAA8YpXs2iVUeK4X3RCpD5RuBDKHIAA+eO6zDFhqJDoBMty4Ba/3qnIVWwizs8G1VqoV5NY3vLNvnexskdhziXiI5aoPba7TyvHzcqJWht18YB03BGW2YbLxnih5iknhiXdnuJ3REWqWkKlZc/LCBfVZ0l9XWaEhzEAAAA=%27/%3E%3C/svg%3E"
  },
  "assets/katri-virtanen.webp": {
   "size": [
@@ -223,7 +223,7 @@
    480,
    660
   ],
-  "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBQCdASoVAB0APrVMoEsnJCMhsBgIAOAWiWMAw3AQ8M/OBKMj9oLQzbntCsTbRTvZ5sjAAP701+vVMV6SDJYGYQi3U6W9TOGBenTwkdamrV/dAFQIrI5VqaAoqsslbaBiqDDSkZUtOVbq9y8LGAEwsLMMTc1Oln8nPAUywR75XBFmM7VvKF/TiJi+PvDCnfEPMAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27442%27%20viewBox=%270%200%20320%20442%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27442%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABwBQCdASoVAB0APrVMoEsnJCMhsBgIAOAWiWMAw3AQ8M/OBKMj9oLQzbntCsTbRTvZ5sjAAP701+vVMV6SDJYGYQi3U6W9TOGBenTwkdamrV/dAFQIrI5VqaAoqsslbaBiqDDSkZUtOVbq9y8LGAEwsLMMTc1Oln8nPAUywR75XBFmM7VvKF/TiJi+PvDCnfEPMAAA%27/%3E%3C/svg%3E"
  },
  "assets/matti-tolvanen-irti.webp": {
   "size": [
@@ -236,7 +236,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRkYBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJEAAAART6CobSM2VxDjxut6ERHY283kCbexbavKudCA599zPHZih9jJnQK+vAp4t16elRDR/wnAv1+D3ltPa7ph/ol1Byn6uqPkOakqd3aEg+SBiUig9h8sYlL465zFLiIA/iln5uJaBzDM+V8kAI5SwXNC5cHqPaGSam4leLpvGV6ma1i0fhrRxNAgxkLqEhx0PDAjAFZQOCCOAAAA8AQAnQEqGAAYAD7dZKhOKKWjojAYCAEQG4lAF2ABXS2F1DePuQmAOtDa8Bhof9wAAPncbh0JZxq60n/zc/JpGBPe0uqXnCeQ6HG89Koz1yfL4Ns6UMbq0BL4vKWEfV5YyfTspQoEXzQsG6oM8OFjzkIdhBs4ThQWF/RXpYmhhfYo4/CSl+OdOsStgiAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRkYBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJEAAAART6CobSM2VxDjxut6ERHY283kCbexbavKudCA599zPHZih9jJnQK+vAp4t16elRDR/wnAv1+D3ltPa7ph/ol1Byn6uqPkOakqd3aEg+SBiUig9h8sYlL465zFLiIA/iln5uJaBzDM+V8kAI5SwXNC5cHqPaGSam4leLpvGV6ma1i0fhrRxNAgxkLqEhx0PDAjAFZQOCCOAAAA8AQAnQEqGAAYAD7dZKhOKKWjojAYCAEQG4lAF2ABXS2F1DePuQmAOtDa8Bhof9wAAPncbh0JZxq60n/zc/JpGBPe0uqXnCeQ6HG89Koz1yfL4Ns6UMbq0BL4vKWEfV5YyfTspQoEXzQsG6oM8OFjzkIdhBs4ThQWF/RXpYmhhfYo4/CSl+OdOsStgiAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/matti-tolvanen.webp": {
   "size": [
@@ -249,7 +249,7 @@
    480,
    600
   ],
-  "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABQBQCdASoYABgAPrVOo0unJCMhqAqo4BaJZQDBzBDetIj37P1ur+nNhRcQZ33JvdG65AAA/vizHe17IVNdwYxo55bx63gPoJAcx3QD/L8oASiP6ZRsB2Dig22BXJtmfShgywcoBBlsyi85Hr05N5w5Q+QgkJXB2r3K41gVZUN4he9L9LNhdmJyo9CGa/EssK1JO+NJAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAABQBQCdASoYABgAPrVOo0unJCMhqAqo4BaJZQDBzBDetIj37P1ur+nNhRcQZ33JvdG65AAA/vizHe17IVNdwYxo55bx63gPoJAcx3QD/L8oASiP6ZRsB2Dig22BXJtmfShgywcoBBlsyi85Hr05N5w5Q+QgkJXB2r3K41gVZUN4he9L9LNhdmJyo9CGa/EssK1JO+NJAAA=%27/%3E%3C/svg%3E"
  },
  "assets/news/news-anniina-korjus-asianajajaksi.jpg": {
   "size": [
@@ -263,7 +263,7 @@
    420,
    540
   ],
-  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYABgAPp1AmEmlpCKhN+gAsBOJQAARHNpqBgIuxGK38CqsAAD+8pfeb0bRbpx+/mSI4nIoOjJc5pdhruwl+RuvcIjDE6qS863CxjG9kSV5x/LVMGST4OiytsAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQBACdASoYABgAPp1AmEmlpCKhN+gAsBOJQAARHNpqBgIuxGK38CqsAAD+8pfeb0bRbpx+/mSI4nIoOjJc5pdhruwl+RuvcIjDE6qS863CxjG9kSV5x/LVMGST4OiytsAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/news/news-cloudian-yritysjarjestely.png": {
   "size": [
@@ -276,7 +276,7 @@
    300,
    360
   ],
-  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBQCdASoYABgAPrVQo0unJKMhqAqo4BaJZwDH5A6/54fnff4udbxiNiZsxmSs6EXvrth1sAD+8rS4p+rvTsmnD2HTQk8DUUQLqJL1y87+mMaIcRXp0/XiLpv3wJlPX/F4MZTljSD7j77vApeOCTVPMEWtgqogZyBGLkYpF/+1Mw5A20xtLV5YAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACQBQCdASoYABgAPrVQo0unJKMhqAqo4BaJZwDH5A6/54fnff4udbxiNiZsxmSs6EXvrth1sAD+8rS4p+rvTsmnD2HTQk8DUUQLqJL1y87+mMaIcRXp0/XiLpv3wJlPX/F4MZTljSD7j77vApeOCTVPMEWtgqogZyBGLkYpF/+1Mw5A20xtLV5YAAA=%27/%3E%3C/svg%3E"
  },
  "assets/news/news-heidi-hamalainen-toimistopaallikoksi.jpg": {
   "size": [
@@ -293,7 +293,7 @@
    960,
    1080
   ],
-  "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwBACdASoYABgAPrVEnkqnI6KhsBgMAOAWiWUAxnwQtfszkG0JLobUnE+yYzUCvfAA/u6IbYKogZsKz5QbV0nSF9fh7Rzcf548c7VfiHB/RlvBciRoVgUn79Eu7kZkdhoSs4uhqYHOy9dV7g9npBQmG3F0AZgA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwBACdASoYABgAPrVEnkqnI6KhsBgMAOAWiWUAxnwQtfszkG0JLobUnE+yYzUCvfAA/u6IbYKogZsKz5QbV0nSF9fh7Rzcf548c7VfiHB/RlvBciRoVgUn79Eu7kZkdhoSs4uhqYHOy9dV7g9npBQmG3F0AZgA%27/%3E%3C/svg%3E"
  },
  "assets/news/news-hillevi-kontturi-karvinen-asianajajaksi.jpg": {
   "size": [
@@ -305,7 +305,7 @@
    200,
    300
   ],
-  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBQCdASoYABgAPrVQo0wnJKMiKAqo4BaJZQC90BDetE8otcRa8VLDAicY4i60r5fdgAD++LMYyfjFkVCkq5xqtjwuwgSS+F1nq2SMM53Q7NvK6Ede/b32KaYPzQUYUa04ozH3nIco5TUYIkC79tcqI+hBPS+9ZNtkKr1CJrFI3Aj0sLycWfUAAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBQCdASoYABgAPrVQo0wnJKMiKAqo4BaJZQC90BDetE8otcRa8VLDAicY4i60r5fdgAD++LMYyfjFkVCkq5xqtjwuwgSS+F1nq2SMM53Q7NvK6Ede/b32KaYPzQUYUa04ozH3nIco5TUYIkC79tcqI+hBPS+9ZNtkKr1CJrFI3Aj0sLycWfUAAAA=%27/%3E%3C/svg%3E"
  },
  "assets/news/news-hillevi-palasi-tyosuhdeasioihin.jpg": {
   "size": [
@@ -322,7 +322,7 @@
    960,
    1080
   ],
-  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQBACdASoYABgAPp1AmUmlpCKhN+gAsBOJZQDOODJQcYSqq+mIl3iBr7z5hCAA/vKj4Jg2PsnpTS0SC1pUS55dZzYKQVoLmmp/ir7gOwmC3NJ+Uq/vd2q6CDhf8eDjkn+bldY0vwoOOqcBoAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQBACdASoYABgAPp1AmUmlpCKhN+gAsBOJZQDOODJQcYSqq+mIl3iBr7z5hCAA/vKj4Jg2PsnpTS0SC1pUS55dZzYKQVoLmmp/ir7gOwmC3NJ+Uq/vd2q6CDhf8eDjkn+bldY0vwoOOqcBoAA=%27/%3E%3C/svg%3E"
  },
  "assets/news/news-janika-pelkonen-lakimieheksi.jpg": {
   "size": [
@@ -338,7 +338,7 @@
    960,
    1080
   ],
-  "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACwBACdASoYABgAPrVKoEonJCMhqA1Q4BaJZwDKtBDQthGiUtBvVTCJyqp40g4AAP74sxFCMpUt+WbwsIXQSocDEsVytdLPhp/r1tyz3B0ss3IBXrnyukmdu+Xr73LhXdnQOcCBnNVD0ZJxVT3FyTfk8H/bKs8irwAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACwBACdASoYABgAPrVKoEonJCMhqA1Q4BaJZwDKtBDQthGiUtBvVTCJyqp40g4AAP74sxFCMpUt+WbwsIXQSocDEsVytdLPhp/r1tyz3B0ss3IBXrnyukmdu+Xr73LhXdnQOcCBnNVD0ZJxVT3FyTfk8H/bKs8irwAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/news/news-janika-raty-asianajajaksi.jpg": {
   "size": [
@@ -355,7 +355,7 @@
    960,
    1080
   ],
-  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQBACdASoYABgAPqlGnUmmJCMhMAwAwBUJYwAAW+qtvmy+HiXR6dhwdVIAAP7wxZime3ZefR+/PggsWPV/QMoJSIe250t4VUCqjQTffqVdrv0veCEzenj899RhBDHwAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQBACdASoYABgAPqlGnUmmJCMhMAwAwBUJYwAAW+qtvmy+HiXR6dhwdVIAAP7wxZime3ZefR+/PggsWPV/QMoJSIe250t4VUCqjQTffqVdrv0veCEzenj899RhBDHwAAA=%27/%3E%3C/svg%3E"
  },
  "assets/news/news-janika-raty-lakimieheksi.jpg": {
   "size": [
@@ -373,7 +373,7 @@
    1080,
    1200
   ],
-  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwBACdASoYABgAPrVKnkmnJCKhMAgA4BaJZwDAKCHfjYdhQtlk6BDEXQAA/vaJoS94+263lorWy9qKtI/1yZ+5/857zdyuVSlq3UkWFNBi+QAbplmbaH6Mw3PFyBHSHUyVAw3Y9AAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwBACdASoYABgAPrVKnkmnJCKhMAgA4BaJZwDAKCHfjYdhQtlk6BDEXQAA/vaJoS94+263lorWy9qKtI/1yZ+5/857zdyuVSlq3UkWFNBi+QAbplmbaH6Mw3PFyBHSHUyVAw3Y9AAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/news/news-janika-raty-osakkaaksi.jpg": {
   "size": [
@@ -390,7 +390,7 @@
    1081,
    1201
   ],
-  "blur": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwBACdASoUABwAPrVQoEqnJKMhsBgIAOAWiWcAyrQQ3dhc8Q9hpKcHfkNSnxmkuAAA/vi5qmgZSWqRCT8/ibxqLXiAEhonFb97toU90mqolbCYfJyqXSX4RxxWkm1sLbW3ufAJqmP68tRgGtdO58D+LeejgVHGHRg9LRpDHBQqFbRilvWCITnKQp/bOrjRf9bKRakAAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27448%27%20viewBox=%270%200%20320%20448%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27448%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwBACdASoUABwAPrVQoEqnJKMhsBgIAOAWiWcAyrQQ3dhc8Q9hpKcHfkNSnxmkuAAA/vi5qmgZSWqRCT8/ibxqLXiAEhonFb97toU90mqolbCYfJyqXSX4RxxWkm1sLbW3ufAJqmP68tRgGtdO58D+LeejgVHGHRg9LRpDHBQqFbRilvWCITnKQp/bOrjRf9bKRakAAAA=%27/%3E%3C/svg%3E"
  },
  "assets/news/news-jyrki-piiparinen-yrittajien-varapuheenjohtajaksi.jpg": {
   "size": [
@@ -407,7 +407,7 @@
    960,
    1080
   ],
-  "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBQCdASoYABgAPrVKoEsnJCMhsBgIAOAWiUAYyAIVS/tjd9/JW9H0D99ZBg6FVbinAAD++Lhi/qES6eVyKz6t9BsvVqDeGnnghzQnrK2DVIYbwDwW8oxOwlfoQ9h1FslGM6+QGYCrnl7DzeJlJXscCUnvbM8uZ+h/B+7qEFocTrvLlXMk2+F7XuhOaROcASEAkAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBQCdASoYABgAPrVKoEsnJCMhsBgIAOAWiUAYyAIVS/tjd9/JW9H0D99ZBg6FVbinAAD++Lhi/qES6eVyKz6t9BsvVqDeGnnghzQnrK2DVIYbwDwW8oxOwlfoQ9h1FslGM6+QGYCrnl7DzeJlJXscCUnvbM8uZ+h/B+7qEFocTrvLlXMk2+F7XuhOaROcASEAkAAA%27/%3E%3C/svg%3E"
  },
  "assets/news/news-katri-virtanen-lakimieheksi.jpg": {
   "size": [
@@ -425,7 +425,7 @@
    1079,
    1199
   ],
-  "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBQCdASoUAB4APrVKnUonJCKhsAgA4BaJZwAAW/FdS2H4tfjx27UeR+VYDThN4IsggAD+8dz+RmbCPfQMFjLKoUlyMpHcP3IL9tpYwfbmOibfY0LgU6oBTNth0/ByN7Udw77i0B9DRuXmVZlTVL8xWolRnuYcVoKci1AAAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27480%27%20viewBox=%270%200%20320%20480%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27480%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBQCdASoUAB4APrVKnUonJCKhsAgA4BaJZwAAW/FdS2H4tfjx27UeR+VYDThN4IsggAD+8dz+RmbCPfQMFjLKoUlyMpHcP3IL9tpYwfbmOibfY0LgU6oBTNth0/ByN7Udw77i0B9DRuXmVZlTVL8xWolRnuYcVoKci1AAAAA=%27/%3E%3C/svg%3E"
  },
  "assets/news/news-kristiina-vola-asianajajaksi.jpg": {
   "size": [
@@ -438,7 +438,7 @@
    305,
    526
   ],
-  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACwBQCdASoXABoAPrVOoUmnJKOhMAgA4BaJZQCsBrbw8EQ1yuikUHHW1J01IGhyhUwniOkLfYgA/sRTXc3a7f2IP6/63WRyr8Rz6eKCw4Oq6NJhF3/J+QogZZ8K53q8dUPACM4w9Z3hk4UXPulxKTH+T4c08XmV+ZGNx9MhAIoLvu49SoXoRsvJPWm+2hukeYVmcM77TilrpfKwJ1EpAjJ13ikL2FyZ8Hjas2pmI5CRtkO1ob0j7FjM/1yAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27362%27%20viewBox=%270%200%20320%20362%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27362%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAACwBQCdASoXABoAPrVOoUmnJKOhMAgA4BaJZQCsBrbw8EQ1yuikUHHW1J01IGhyhUwniOkLfYgA/sRTXc3a7f2IP6/63WRyr8Rz6eKCw4Oq6NJhF3/J+QogZZ8K53q8dUPACM4w9Z3hk4UXPulxKTH+T4c08XmV+ZGNx9MhAIoLvu49SoXoRsvJPWm+2hukeYVmcM77TilrpfKwJ1EpAjJ13ikL2FyZ8Hjas2pmI5CRtkO1ob0j7FjM/1yAAA==%27/%3E%3C/svg%3E"
  },
  "assets/news/news-laajentuminen-lappeenrantaan.jpg": {
   "size": [
@@ -458,7 +458,7 @@
    1809,
    2000
   ],
-  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoYAAgAPrVKoUqnJCMhsAgA4BaJZwAAW+zlPvy15NMSRUAA/us24FYUwQcHo6LKtoHCOE+3PvaoX9I4MyS+cDd1g1vtwCb6xwqAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27107%27%20viewBox=%270%200%20320%20107%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27107%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoYAAgAPrVKoUqnJCMhsAgA4BaJZwAAW+zlPvy15NMSRUAA/us24FYUwQcHo6LKtoHCOE+3PvaoX9I4MyS+cDd1g1vtwCb6xwqAAA==%27/%3E%3C/svg%3E"
  },
  "assets/news/news-lappeenrannan-toimisto-avattiin.jpg": {
   "size": [
@@ -478,7 +478,7 @@
    1809,
    2000
   ],
-  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoYAAgAPrVKoUqnJCMhsAgA4BaJZwAAW+zlPvy15NMSRUAA/us24FYUwQcHo6LKtoHCOE+3PvaoX9I4MyS+cDd1g1vtwCb6xwqAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27107%27%20viewBox=%270%200%20320%20107%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27107%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoYAAgAPrVKoUqnJCMhsAgA4BaJZwAAW+zlPvy15NMSRUAA/us24FYUwQcHo6LKtoHCOE+3PvaoX9I4MyS+cDd1g1vtwCb6xwqAAA==%27/%3E%3C/svg%3E"
  },
  "assets/news/news-matti-tolvanen-advokaatissa.jpg": {
   "size": [
@@ -495,7 +495,7 @@
    960,
    1080
   ],
-  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwBACdASoYABgAPrVOo0unJCMhqAqo4BaJZQDH5BEczghfvhGbDNw1ojGVcMAXpjAA/vizFj5zn7ckJIUsaXw+esNCgyhLjwDHUGnYtTqT7fgJ2D2meqhk4TweGI28ag2fw1AeSufoqFL4cW82J33zjR7LE+SvQ6yNGuqMITgVTXv7P7oXgUsHJBDF+uqqF14AAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwBACdASoYABgAPrVOo0unJCMhqAqo4BaJZQDH5BEczghfvhGbDNw1ojGVcMAXpjAA/vizFj5zn7ckJIUsaXw+esNCgyhLjwDHUGnYtTqT7fgJ2D2meqhk4TweGI28ag2fw1AeSufoqFL4cW82J33zjR7LE+SvQ6yNGuqMITgVTXv7P7oXgUsHJBDF+uqqF14AAA==%27/%3E%3C/svg%3E"
  },
  "assets/news/news-matti-tolvanen-neuvottelevaksi-lakimieheksi.jpg": {
   "size": [
@@ -512,7 +512,7 @@
    960,
    1080
   ],
-  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwBACdASoYABgAPrVOo0unJCMhqAqo4BaJZQDH5BEczghfvhGbDNw1ojGVcMAXpjAA/vizFj5zn7ckJIUsaXw+esNCgyhLjwDHUGnYtTqT7fgJ2D2meqhk4TweGI28ag2fw1AeSufoqFL4cW82J33zjR7LE+SvQ6yNGuqMITgVTXv7P7oXgUsHJBDF+uqqF14AAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwBACdASoYABgAPrVOo0unJCMhqAqo4BaJZQDH5BEczghfvhGbDNw1ojGVcMAXpjAA/vizFj5zn7ckJIUsaXw+esNCgyhLjwDHUGnYtTqT7fgJ2D2meqhk4TweGI28ag2fw1AeSufoqFL4cW82J33zjR7LE+SvQ6yNGuqMITgVTXv7P7oXgUsHJBDF+uqqF14AAA==%27/%3E%3C/svg%3E"
  },
  "assets/news/news-niina-kukkonen-osakkaaksi.jpg": {
   "size": [
@@ -526,7 +526,7 @@
    420,
    700
   ],
-  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoYABgAPrVIoUunI6MhsBgIAOAWiWcAyrQQ7/HjHTJOZPZWoAD+8MlxwME4i4pPtY+dLFQRI/6kAhdxY3tyHxkXwvZDqCh+zbFJ/Hb9ERRDGgAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQBACdASoYABgAPrVIoUunI6MhsBgIAOAWiWcAyrQQ7/HjHTJOZPZWoAD+8MlxwME4i4pPtY+dLFQRI/6kAhdxY3tyHxkXwvZDqCh+zbFJ/Hb9ERRDGgAA%27/%3E%3C/svg%3E"
  },
  "assets/news/news-nina-huikuri-sihteeriksi.png": {
   "size": [
@@ -544,7 +544,7 @@
    1083,
    1266
   ],
-  "blur": "data:image/webp;base64,UklGRiYBAABXRUJQVlA4WAoAAAAQAAAAEAAAGwAAQUxQSIQAAAARP6CgjSQ1dTqYniEiAobO8wvhqLZttbk/Cj4JCM65czaAAgJPQfL899NaVRDRf4Vt2zZMuucdiIZUwtfdtP/Kc7O+hZukmepgmqynWKgWAOT1oLv5Oa/MVAPyycw8uceck4BcnEdEhnx3vhEGrYdMUH0M5Ovwt6Df/f8jX/z/Q/5FngRWUDggfAAAALAEAJ0BKhEAHAA/AWqwUSslpKKwGAgBYCAJYwDE2BA/nKXOht5hZ5gKw8edGgAA9yVbl6AVPs3ZRKun8iX+BunacDfh4V3PQTJcyEbIj+wMMuEs5uFC8ZUPsjfoA7RqTUvZ9D8zVrPzLXBzfprnwP/8dx4/wBbWlLQAAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27527%27%20viewBox=%270%200%20320%20527%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27527%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRiYBAABXRUJQVlA4WAoAAAAQAAAAEAAAGwAAQUxQSIQAAAARP6CgjSQ1dTqYniEiAobO8wvhqLZttbk/Cj4JCM65czaAAgJPQfL899NaVRDRf4Vt2zZMuucdiIZUwtfdtP/Kc7O+hZukmepgmqynWKgWAOT1oLv5Oa/MVAPyycw8uceck4BcnEdEhnx3vhEGrYdMUH0M5Ovwt6Df/f8jX/z/Q/5FngRWUDggfAAAALAEAJ0BKhEAHAA/AWqwUSslpKKwGAgBYCAJYwDE2BA/nKXOht5hZ5gKw8edGgAA9yVbl6AVPs3ZRKun8iX+BunacDfh4V3PQTJcyEbIj+wMMuEs5uFC8ZUPsjfoA7RqTUvZ9D8zVrPzLXBzfprnwP/8dx4/wBbWlLQAAAA=%27/%3E%3C/svg%3E"
  },
  "assets/news/news-oikeusjaksaa-kampanja.png": {
   "size": [
@@ -562,7 +562,7 @@
    1080,
    1280
   ],
-  "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADQBACdASoYABgAPrVKoEqnJCMhqA1Q4BaJaAC06A9lOIOK0t19uxC9YZ0erkDCoAD+8aXTuAncPH3P5Gu2tnuzkFO0elso/k6/OkpLZR/IOHgD5FL3HF8EWDwCF/jAtMusU6+7RJs3G68BRP3KZCzs/GqLpyz6USZ3ITdWk1eVUNufHoPRzgX1mZCLn4AA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADQBACdASoYABgAPrVKoEqnJCMhqA1Q4BaJaAC06A9lOIOK0t19uxC9YZ0erkDCoAD+8aXTuAncPH3P5Gu2tnuzkFO0elso/k6/OkpLZR/IOHgD5FL3HF8EWDwCF/jAtMusU6+7RJs3G68BRP3KZCzs/GqLpyz6USZ3ITdWk1eVUNufHoPRzgX1mZCLn4AA%27/%3E%3C/svg%3E"
  },
  "assets/news/news-perintoviikot-2022.png": {
   "size": [
@@ -575,7 +575,7 @@
    305,
    614
   ],
-  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBQCdASoYABgAPrVQoEwnJKMiKAqo4BaJZACdMoR5aBY9QnRMegluRgbsMhxx9ofX8zqOuIYAAP74GWuNYMKHpbirOTJnjDry+k5F2BLGg255zvMkUDgZUCIJmzUHM+zBJkmf8BsLzRtPlRMaEJB8KDX0iD/vvDQR2wGXtYUemM1tlZmqp8cUJOYMR9tM/6eHbPObHYZHEeaIIvyi8mUybUUQpHKEMBubTlAFRTEoZkpbOsWeVWwIqAAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBQCdASoYABgAPrVQoEwnJKMiKAqo4BaJZACdMoR5aBY9QnRMegluRgbsMhxx9ofX8zqOuIYAAP74GWuNYMKHpbirOTJnjDry+k5F2BLGg255zvMkUDgZUCIJmzUHM+zBJkmf8BsLzRtPlRMaEJB8KDX0iD/vvDQR2wGXtYUemM1tlZmqp8cUJOYMR9tM/6eHbPObHYZHEeaIIvyi8mUybUUQpHKEMBubTlAFRTEoZkpbOsWeVWwIqAAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/news/news-perintoviikot-2023.png": {
   "size": [
@@ -588,7 +588,7 @@
    305,
    614
   ],
-  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBQCdASoYABgAPrVQoEwnJKMiKAqo4BaJZACdMoR5aBY9QnRMegluRgbsMhxx9ofX8zqOuIYAAP74GWuNYMKHpbirOTJnjDry+k5F2BLGg255zvMkUDgZUCIJmzUHM+zBJkmf8BsLzRtPlRMaEJB8KDX0iD/vvDQR2wGXtYUemM1tlZmqp8cUJOYMR9tM/6eHbPObHYZHEeaIIvyi8mUybUUQpHKEMBubTlAFRTEoZkpbOsWeVWwIqAAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADQBQCdASoYABgAPrVQoEwnJKMiKAqo4BaJZACdMoR5aBY9QnRMegluRgbsMhxx9ofX8zqOuIYAAP74GWuNYMKHpbirOTJnjDry+k5F2BLGg255zvMkUDgZUCIJmzUHM+zBJkmf8BsLzRtPlRMaEJB8KDX0iD/vvDQR2wGXtYUemM1tlZmqp8cUJOYMR9tM/6eHbPObHYZHEeaIIvyi8mUybUUQpHKEMBubTlAFRTEoZkpbOsWeVWwIqAAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/news/news-pirjo-makela-osakkaaksi.png": {
   "size": [
@@ -606,7 +606,7 @@
    1077,
    1202
   ],
-  "blur": "data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAEQAAHgAAQUxQSJoAAAART6CgbRs2VBjdvxERiDC3ehJOq21blvf7Jvix7mSH/CcypC/jZGeA3xaA/1n3FWSDiP4rbNu2Ybp336CPEbWdFu/q+pZNPnPKBUFLcPR/ONVEM8Gz59gwBQ5SrUqgaBBFZ7C++gcAkYgZUTM1xeBlhuO36LFS1ImW4lkzxdGb4eA+Gipe3m+Gm6li/hjExSyhM4CFWH9QAnNHVlA4IJAAAABwBACdASoSAB8APt1kqU+opSOiKAqpEBuJZQDE+JVJ/gHgK4aOb/RVm/x/AAD+cSopCvU9KbovNUhb6G9+RQhfgxqrbsI03VdHUVTvTiDG3BwafZxH//xaWVoRXmkqDgQ3KzsEN9R2H9uc5u5XANfHuvmRXxGfNnGrGFgrrvBXanzEt5Xx1vmnVgRVfNdIAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27551%27%20viewBox=%270%200%20320%20551%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27551%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAEQAAHgAAQUxQSJoAAAART6CgbRs2VBjdvxERiDC3ehJOq21blvf7Jvix7mSH/CcypC/jZGeA3xaA/1n3FWSDiP4rbNu2Ybp336CPEbWdFu/q+pZNPnPKBUFLcPR/ONVEM8Gz59gwBQ5SrUqgaBBFZ7C++gcAkYgZUTM1xeBlhuO36LFS1ImW4lkzxdGb4eA+Gipe3m+Gm6li/hjExSyhM4CFWH9QAnNHVlA4IJAAAABwBACdASoSAB8APt1kqU+opSOiKAqpEBuJZQDE+JVJ/gHgK4aOb/RVm/x/AAD+cSopCvU9KbovNUhb6G9+RQhfgxqrbsI03VdHUVTvTiDG3BwafZxH//xaWVoRXmkqDgQ3KzsEN9R2H9uc5u5XANfHuvmRXxGfNnGrGFgrrvBXanzEt5Xx1vmnVgRVfNdIAAA=%27/%3E%3C/svg%3E"
  },
  "assets/news/news-pirjo-makela-palasi.png": {
   "size": [
@@ -623,7 +623,7 @@
    960,
    1080
   ],
-  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQBACdASoYABgAPrVInEonJCKhsBgMAOAWiWcAy+AQqTVrwNIMrwMDFZAgAP7uiDSmlfwR44FfsK1P/F1DBHCbxtNty2EVY2+nDyXpiXOLvi14AiwiFL7gAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQBACdASoYABgAPrVInEonJCKhsBgMAOAWiWcAy+AQqTVrwNIMrwMDFZAgAP7uiDSmlfwR44FfsK1P/F1DBHCbxtNty2EVY2+nDyXpiXOLvi14AiwiFL7gAAA=%27/%3E%3C/svg%3E"
  },
  "assets/news/news-samuli-myller-asianajajaksi.jpg": {
   "size": [
@@ -640,7 +640,7 @@
    960,
    1080
   ],
-  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACQBACdASoYABgAPqVAmkmmI6KhN/qoAMAUiWcAyJgh38O9Gjf7wKK6D3WfdgAA/vDLSoC3P39vj4CMUCXPobYzB6qD+RzQY2ek4GJxyEMuEqVSHehNrtu/ClLV3XhvcNFAAAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACQBACdASoYABgAPqVAmkmmI6KhN/qoAMAUiWcAyJgh38O9Gjf7wKK6D3WfdgAA/vDLSoC3P39vj4CMUCXPobYzB6qD+RzQY2ek4GJxyEMuEqVSHehNrtu/ClLV3XhvcNFAAAAA%27/%3E%3C/svg%3E"
  },
  "assets/news/news-siiri-klubb-juristiksi.jpg": {
   "size": [
@@ -658,7 +658,7 @@
    1082,
    1299
   ],
-  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBQCdASoVAB0APrVIoUunI6MhsBgIAOAWiWcAyRAQqfBQCbfLHBysXWmyhRJXp3QAAAD+9+mJKkerDnQOJXJf8J+v5KAL83Zf32NRCxVMwSGEzCzcp17F9lzVAvp4IQP7oEyKUzhj89BLq1eU2dZbFd0tHwHohRHqqW2vX1Kd0CqkpFQVFg9KP8kkExbiLQAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27442%27%20viewBox=%270%200%20320%20442%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27442%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBQCdASoVAB0APrVIoUunI6MhsBgIAOAWiWcAyRAQqfBQCbfLHBysXWmyhRJXp3QAAAD+9+mJKkerDnQOJXJf8J+v5KAL83Zf32NRCxVMwSGEzCzcp17F9lzVAvp4IQP7oEyKUzhj89BLq1eU2dZbFd0tHwHohRHqqW2vX1Kd0CqkpFQVFg9KP8kkExbiLQAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/news/news-sovittelun-supersyksy-2021.png": {
   "size": [
@@ -674,7 +674,7 @@
    800,
    1024
   ],
-  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAwCdASoYAAwAPrVInkmnJCKhMAgA4BaJZQCdACHgTjU1BtIAAP7uh98WnDWctIk92TvRTO7Fc7dtfaYqBAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27160%27%20viewBox=%270%200%20320%20160%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27160%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAwCdASoYAAwAPrVInkmnJCKhMAgA4BaJZQCdACHgTjU1BtIAAP7uh98WnDWctIk92TvRTO7Fc7dtfaYqBAAA%27/%3E%3C/svg%3E"
  },
  "assets/news/news-tyokuiskaajan-kuntakierros.jpg": {
   "size": [
@@ -692,7 +692,7 @@
    1080,
    1219
   ],
-  "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBACdASoYABAAPrVKoEonJCMhsAgA4BaJZwAASoq5xBiq+Fld4KLdf5XgAP74Vlj80jXadV32F0U7n1qle+dR09l2+pylckEwsMHqwWpfJNoqH/v/3Javr5ZohBNeIz+Jz+vQQ/kYIP9APAWBvJdxfPdChY4XQHGGX6AA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27213%27%20viewBox=%270%200%20320%20213%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27213%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBACdASoYABAAPrVKoEonJCMhsAgA4BaJZwAASoq5xBiq+Fld4KLdf5XgAP74Vlj80jXadV32F0U7n1qle+dR09l2+pylckEwsMHqwWpfJNoqH/v/3Javr5ZohBNeIz+Jz+vQQ/kYIP9APAWBvJdxfPdChY4XQHGGX6AA%27/%3E%3C/svg%3E"
  },
  "assets/news/news-veikko-haimila-lakimieheksi.jpg": {
   "size": [
@@ -709,7 +709,7 @@
    960,
    1080
   ],
-  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACwBACdASoYABgAPrVQoEynJKMiKAqo4BaJZwDE2BDP7YCZu+2gdqvfmtM60EgAAP74suOU4JHO3m/qL5MnXEpJ/2KKIyTmFTYIDViAstoVWbUEP08JkwJWFpoNNolSiTszGnMCPlptll4f4/+lftToJ0zlV5BbMNdXIP/xSXpNFAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACwBACdASoYABgAPrVQoEynJKMiKAqo4BaJZwDE2BDP7YCZu+2gdqvfmtM60EgAAP74suOU4JHO3m/qL5MnXEpJ/2KKIyTmFTYIDViAstoVWbUEP08JkwJWFpoNNolSiTszGnMCPlptll4f4/+lftToJ0zlV5BbMNdXIP/xSXpNFAAA%27/%3E%3C/svg%3E"
  },
  "assets/news/news-yhteistyo-joen-jujun-kanssa.jpg": {
   "size": [
@@ -726,7 +726,7 @@
    1080,
    1200
   ],
-  "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACwBQCdASoVABwAPqVEm0mmJCKhN/qoAMAUiWQAnTKACGv4dDAMJoeSTXsxkOgzWylW9mtztsAA/vKKVUp6gi47baRh1c8Xpi73StW8E3WeEMr3Ot5tt7grVwbduqfcO69ziVGEPDPA/mzwauhYnSI9CoCEsvV1hKtPUSWukPWlkiDfUnLRlRtxUMbsMGfhA7YpMvBSutd0k0JVRjrVrAei2ESyoGk4VcLnIQBPfqgietklzc3TUliGFmCiAaAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27427%27%20viewBox=%270%200%20320%20427%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27427%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAACwBQCdASoVABwAPqVEm0mmJCKhN/qoAMAUiWQAnTKACGv4dDAMJoeSTXsxkOgzWylW9mtztsAA/vKKVUp6gi47baRh1c8Xpi73StW8E3WeEMr3Ot5tt7grVwbduqfcO69ziVGEPDPA/mzwauhYnSI9CoCEsvV1hKtPUSWukPWlkiDfUnLRlRtxUMbsMGfhA7YpMvBSutd0k0JVRjrVrAei2ESyoGk4VcLnIQBPfqgietklzc3TUliGFmCiAaAA%27/%3E%3C/svg%3E"
  },
  "assets/news/news-yhteistyo-koillismaan-kanssa.png": {
   "size": [
@@ -740,7 +740,7 @@
    422,
    800
   ],
-  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoYAAcAPrVIn0mnJCKhMAgA4BaJYwCsACHgNhM5FQYfgAD+8/bGRfm05rBbrbKVeORLq94TrjXXtbA6TFBKAoJXaDGQzaQoxAAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%2793%27%20viewBox=%270%200%20320%2093%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%2793%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoYAAcAPrVIn0mnJCKhMAgA4BaJYwCsACHgNhM5FQYfgAD+8/bGRfm05rBbrbKVeORLq94TrjXXtbA6TFBKAoJXaDGQzaQoxAAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/niina-kukkonen-irti.webp": {
   "size": [
@@ -753,7 +753,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRlQBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJMAAAARb6CgbRs2NghT7xYRMQSeOABdw2mtbW/yJlmANkD3ARXLCKA4kbFZgOaaQoJDgsMSBbqzACfvNF+ZIaL/EwAAlUEngNnfThtW9r4lgVbZl0ytM5lbhacpQs/SepC7SIt9T8/4RR4bSvNQkvdJKLI3SV56YlWKXwKgcqKaBkDlquWi0BYh0DSW4uGJn57hy/X3jDwAVlA4IJoAAAAwBQCdASoYABgAPrVKoEsnJCMhsBgIAOAWiUAWoRJ4L2qTqk5Xn/IEiYFDllphahAkwAD+9CUW6ospV2AzakR0DRUtHoA4HUcfAhNwEsmnAZPGVyaZt0Fy4Ip985IcLqiQNGva+l2ZTjprPt+DfgTVD/ghPsd1CdHxQrdGpFsZKM775G23r0C/SoptaJvT5F8hQn7CNtRbzXgA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlQBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJMAAAARb6CgbRs2NghT7xYRMQSeOABdw2mtbW/yJlmANkD3ARXLCKA4kbFZgOaaQoJDgsMSBbqzACfvNF+ZIaL/EwAAlUEngNnfThtW9r4lgVbZl0ytM5lbhacpQs/SepC7SIt9T8/4RR4bSvNQkvdJKLI3SV56YlWKXwKgcqKaBkDlquWi0BYh0DSW4uGJn57hy/X3jDwAVlA4IJoAAAAwBQCdASoYABgAPrVKoEsnJCMhsBgIAOAWiUAWoRJ4L2qTqk5Xn/IEiYFDllphahAkwAD+9CUW6ospV2AzakR0DRUtHoA4HUcfAhNwEsmnAZPGVyaZt0Fy4Ip985IcLqiQNGva+l2ZTjprPt+DfgTVD/ghPsd1CdHxQrdGpFsZKM775G23r0C/SoptaJvT5F8hQn7CNtRbzXgA%27/%3E%3C/svg%3E"
  },
  "assets/niina-kukkonen.webp": {
   "size": [
@@ -767,7 +767,7 @@
    600,
    720
   ],
-  "blur": "data:image/webp;base64,UklGRlQBAABXRUJQVlA4WAoAAAAQAAAAEgAAHwAAQUxQSI0AAAART6CmbSM4WQrteP/dfBER4KTfWwiOa9tNIzkVYAGDBfCe99wAz54LCKiBiX+9kgMdRPR/AoiIfEO6P+warX05etosu0fapng4tvYXN+CfLPeV9gu89sQ2A+4xEfknC3BfPAHw1DigvFytpJYUAIuByJV/BS7TJ6JBCuAXu+5RhVkB4FHLTwxSEdfWShwAVlA4IKAAAABwBACdASoTACAAPt1ep0yopSOiMAgBEBuJZACxHwz/UEhSQF9K8lT/5PmAEAD+ubZy+V5LEbXio46W85vV1RyFHkKwzEdjCL61L9V8CWHQ5VvfEr/3Znd9ADn//FrQ3LoqIuO2En0VAQp3Uzt+eLONuLtHmShSJyiRuETSY1qfM1BrixyJGdf4+/L+soV/soP/+O0NgMlEHWFtp8VMAAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27539%27%20viewBox=%270%200%20320%20539%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27539%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlQBAABXRUJQVlA4WAoAAAAQAAAAEgAAHwAAQUxQSI0AAAART6CmbSM4WQrteP/dfBER4KTfWwiOa9tNIzkVYAGDBfCe99wAz54LCKiBiX+9kgMdRPR/AoiIfEO6P+warX05etosu0fapng4tvYXN+CfLPeV9gu89sQ2A+4xEfknC3BfPAHw1DigvFytpJYUAIuByJV/BS7TJ6JBCuAXu+5RhVkB4FHLTwxSEdfWShwAVlA4IKAAAABwBACdASoTACAAPt1ep0yopSOiMAgBEBuJZACxHwz/UEhSQF9K8lT/5PmAEAD+ubZy+V5LEbXio46W85vV1RyFHkKwzEdjCL61L9V8CWHQ5VvfEr/3Znd9ADn//FrQ3LoqIuO2En0VAQp3Uzt+eLONuLtHmShSJyiRuETSY1qfM1BrixyJGdf4+/L+soV/soP/+O0NgMlEHWFtp8VMAAAA%27/%3E%3C/svg%3E"
  },
  "assets/nina-huikuri-irti.webp": {
   "size": [
@@ -780,7 +780,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRiYBAABXRUJQVlA4WAoAAAAQAAAAFQAAFQAAQUxQSHoAAAARP6CmbSQ2dzDu9i9Tj4hA6o1WcFTbttqc/2MABRQF8Jw7ZwEhA22u/9UPiYOI/k8AQDozeNfPuSettDeuyU8fO05ah1S6Gtek1t6Vrntdc8e6kbqdBSa1JHUFsOr/VAIHOZfAfYA9UHkMqedmSWvXx5J+XV3CZIiPBVZQOCCGAAAA8AQAnQEqFgAWAD8BeLRTqyclIqgIAWAgCWQAyiDmQGGkRuuv9B3l6x4qCtLraYMAANVHFtMkhzi6Vqh4H6r1CxRRkshCl2xbscrgWU/fV7A1LkFJZ4YM1KuFoOgWNIXOLvh7R8Lua+g9ELyjOkE/Ivj71b92tDEiwNyiWMT4ZDAQQk0QAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRiYBAABXRUJQVlA4WAoAAAAQAAAAFQAAFQAAQUxQSHoAAAARP6CmbSQ2dzDu9i9Tj4hA6o1WcFTbttqc/2MABRQF8Jw7ZwEhA22u/9UPiYOI/k8AQDozeNfPuSettDeuyU8fO05ah1S6Gtek1t6Vrntdc8e6kbqdBSa1JHUFsOr/VAIHOZfAfYA9UHkMqedmSWvXx5J+XV3CZIiPBVZQOCCGAAAA8AQAnQEqFgAWAD8BeLRTqyclIqgIAWAgCWQAyiDmQGGkRuuv9B3l6x4qCtLraYMAANVHFtMkhzi6Vqh4H6r1CxRRkshCl2xbscrgWU/fV7A1LkFJZ4YM1KuFoOgWNIXOLvh7R8Lua+g9ELyjOkE/Ivj71b92tDEiwNyiWMT4ZDAQQk0QAAA=%27/%3E%3C/svg%3E"
  },
  "assets/nina-huikuri.webp": {
   "size": [
@@ -791,7 +791,7 @@
    240,
    385
   ],
-  "blur": "data:image/webp;base64,UklGRjABAABXRUJQVlA4WAoAAAAQAAAAEQAAGwAAQUxQSHgAAAARP6CobSM2VRj33fsiIkDxrFVwVdt2Gp1EQdIaYAGD/2wABZQUTK//lbKCiP5PAIBnOD1EQ9e2GHCVzmaxl8oBXw25faNHZGDfSN3J4l6S9ItwddDFJBP+AwXpgEp2/cDZLJE2QVfgXsE3gmsv6WnhEvws7DZxmQdWUDggkgAAAPAEAJ0BKhIAHAA/AXKyUasmpKKoCqlgIAllAMzQBjKRFmXCTRjZABhVn8phE0kakAD+jG7Nk9fLKIUPYnyAU4Fl18laXAE0iD5/SKGj0SOIcYnLivU9iePBSaMP64vH72MiZNtD2xbpIBMbke5R1ybaGoAaoG/Nmbszk+FwsJaGXRHNse6cPAKdtzs/5D3oAAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27498%27%20viewBox=%270%200%20320%20498%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27498%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRjABAABXRUJQVlA4WAoAAAAQAAAAEQAAGwAAQUxQSHgAAAARP6CobSM2VRj33fsiIkDxrFVwVdt2Gp1EQdIaYAGD/2wABZQUTK//lbKCiP5PAIBnOD1EQ9e2GHCVzmaxl8oBXw25faNHZGDfSN3J4l6S9ItwddDFJBP+AwXpgEp2/cDZLJE2QVfgXsE3gmsv6WnhEvws7DZxmQdWUDggkgAAAPAEAJ0BKhIAHAA/AXKyUasmpKKoCqlgIAllAMzQBjKRFmXCTRjZABhVn8phE0kakAD+jG7Nk9fLKIUPYnyAU4Fl18laXAE0iD5/SKGj0SOIcYnLivU9iePBSaMP64vH72MiZNtD2xbpIBMbke5R1ybaGoAaoG/Nmbszk+FwsJaGXRHNse6cPAKdtzs/5D3oAAAA%27/%3E%3C/svg%3E"
  },
  "assets/office-meeting-poster.webp": {
   "size": [
@@ -803,7 +803,7 @@
    960,
    1280
   ],
-  "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACQBACdASoYAA4APrVInkmnJCKhMAgA4BaJagCdMoR3JoAC1j77IFHqsDN9C4AA/sHHyaqqSBzCP1Zz+6qb1qzj9BIeh8HXdqKDpLcDU7P9Fbgp7+Jfx9nquTiO9/zOZ/Hv+oY5xhpFmFG1tCqkfrwdoiuK6sDzcfNuORKUnLpqQErjX/5UWZCTm4UAsgAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27187%27%20viewBox=%270%200%20320%20187%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27187%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAACQBACdASoYAA4APrVInkmnJCKhMAgA4BaJagCdMoR3JoAC1j77IFHqsDN9C4AA/sHHyaqqSBzCP1Zz+6qb1qzj9BIeh8HXdqKDpLcDU7P9Fbgp7+Jfx9nquTiO9/zOZ/Hv+oY5xhpFmFG1tCqkfrwdoiuK6sDzcfNuORKUnLpqQErjX/5UWZCTm4UAsgAA%27/%3E%3C/svg%3E"
  },
  "assets/partners/autoliitto.png": {
   "size": [
@@ -813,7 +813,7 @@
   "widths": [
    213
   ],
-  "blur": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4WAoAAAAQAAAAFwAACgAAQUxQSEwAAAARb6C2jSQ1dinzU/wREdBxPNf6+mYhFNXWDp1fKRXksPy3lhIIMBb4U2gwNKDNTIGI/k+ADHFsONhcpgjU+lQz6l+1FTurCCqXcRIAVlA4IIAAAAAQBACdASoYAAsAPrVKnkmnJCKhMAgA4BaJZACw7BdP+74+8vh3noIlmADifBcSzlMfYdIjYbCXX5wFn6m1q0Jp6U8ayPJpScfrJiepAhHCkqQC95vG77vN2KjB0bH7Se0WbAxgQtE5RQX73zZIAKJDbix6y79I/r2zuKYEFmkAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27147%27%20viewBox=%270%200%20320%20147%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27147%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRvIAAABXRUJQVlA4WAoAAAAQAAAAFwAACgAAQUxQSEwAAAARb6C2jSQ1dinzU/wREdBxPNf6+mYhFNXWDp1fKRXksPy3lhIIMBb4U2gwNKDNTIGI/k+ADHFsONhcpgjU+lQz6l+1FTurCCqXcRIAVlA4IIAAAAAQBACdASoYAAsAPrVKnkmnJCKhMAgA4BaJZACw7BdP+74+8vh3noIlmADifBcSzlMfYdIjYbCXX5wFn6m1q0Jp6U8ayPJpScfrJiepAhHCkqQC95vG77vN2KjB0bH7Se0WbAxgQtE5RQX73zZIAKJDbix6y79I/r2zuKYEFmkAAA==%27/%3E%3C/svg%3E"
  },
  "assets/partners/eekoo.png": {
   "size": [
@@ -823,7 +823,7 @@
   "widths": [
    591
   ],
-  "blur": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4WAoAAAAQAAAAFwAACAAAQUxQSIIAAAARb6C2bRs2BnhK74mIAN+474gn9cNRbdtOs3BQBXQBfZ71HwZS531OZ5rR4yv4Pw54DigSUBDsICKi/2mdU22vaof6FsIZIpax7NjcHr1oW5RCPpq04CPORPP2aPwvH3GlYfnXjZ/zAVeiees/5r0TLaJEyW96AAARAwa/VFG1naoBVlA4IE4AAACQAwCdASoYAAkAPrVInkmnJCKhMAgA4BaJYgCsADa1p7uWDiAAAP7RculS/0l/nVRzfjlRcMhiP/lK/+N3/PntFR6nWvJqQVsBgpcAAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27120%27%20viewBox=%270%200%20320%20120%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27120%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRvYAAABXRUJQVlA4WAoAAAAQAAAAFwAACAAAQUxQSIIAAAARb6C2bRs2BnhK74mIAN+474gn9cNRbdtOs3BQBXQBfZ71HwZS531OZ5rR4yv4Pw54DigSUBDsICKi/2mdU22vaof6FsIZIpax7NjcHr1oW5RCPpq04CPORPP2aPwvH3GlYfnXjZ/zAVeiees/5r0TLaJEyW96AAARAwa/VFG1naoBVlA4IE4AAACQAwCdASoYAAkAPrVInkmnJCKhMAgA4BaJYgCsADa1p7uWDiAAAP7RculS/0l/nVRzfjlRcMhiP/lK/+N3/PntFR6nWvJqQVsBgpcAAAA=%27/%3E%3C/svg%3E"
  },
  "assets/partners/iba.png": {
   "size": [
@@ -833,7 +833,7 @@
   "widths": [
    150
   ],
-  "blur": "data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAACwBgCdASoYABgAPrVIoUmnJCMhKA1Q4BaJYgCdL6IoVGawv8WUcFzQifDkoJbkB/q3bSUb+ydQvKj9GzBuQAD+9/FlB+YfX+EdLNmma0fw3biYCyDR3gvLwHzkA6/ksOgBOfrJGKt+mKR86mxK+Q0P97fukPdbBsu9HzoJvu8JGLoR6BxcpqmrTJNMeblVsRxNN0oK6lPdPFUtxRRYf2BK3XV+GkmU6ACl+DcadDsqozW9lHhqR+IaqDN8wMMj0QK2+iOQu/0rsj/kSi/pUAN/RSkK2zn6aVr2mzU7EAqcAAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRu4AAABXRUJQVlA4IOIAAACwBgCdASoYABgAPrVIoUmnJCMhKA1Q4BaJYgCdL6IoVGawv8WUcFzQifDkoJbkB/q3bSUb+ydQvKj9GzBuQAD+9/FlB+YfX+EdLNmma0fw3biYCyDR3gvLwHzkA6/ksOgBOfrJGKt+mKR86mxK+Q0P97fukPdbBsu9HzoJvu8JGLoR6BxcpqmrTJNMeblVsRxNN0oK6lPdPFUtxRRYf2BK3XV+GkmU6ACl+DcadDsqozW9lHhqR+IaqDN8wMMj0QK2+iOQu/0rsj/kSi/pUAN/RSkK2zn6aVr2mzU7EAqcAAAA%27/%3E%3C/svg%3E"
  },
  "assets/partners/karelia.jpg": {
   "size": [
@@ -844,7 +844,7 @@
    400,
    600
   ],
-  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwAwCdASoYAAYAPrVInkmnJCKhMAgA4BaJZgCdAB6J0zVt3yAA/Ma7BX3imWxq00zjkQq5sn3uI0CdiBH9cdZt4qJfjenyQZekcafq0ZIaD2YysH45pldDJDS6iIwBh0sgCiAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%2780%27%20viewBox=%270%200%20320%2080%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%2780%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwAwCdASoYAAYAPrVInkmnJCKhMAgA4BaJZgCdAB6J0zVt3yAA/Ma7BX3imWxq00zjkQq5sn3uI0CdiBH9cdZt4qJfjenyQZekcafq0ZIaD2YysH45pldDJDS6iIwBh0sgCiAA%27/%3E%3C/svg%3E"
  },
  "assets/partners/kauppakamari.png": {
   "size": [
@@ -854,7 +854,7 @@
   "widths": [
    210
   ],
-  "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4WAoAAAAQAAAAFwAABAAAQUxQSFYAAAARX6C2bRs2tDm9JyKCP4QBFAuBQW1tTc4hCWiB1YCVwI8Eq4EjwSzAb4LVAItG9D8ArXWvoGsJxBidDilYP4oB4wQAwdV83TLRtm15Yc39X1S+9yknA1ZQOCA4AAAAcAMAnQEqGAAFAD61SJ5JpyQioTAIAOAWiUAVJFAAECuDypYAAP7wsDfqIiCklh8NqrNhRNMFLAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%2767%27%20viewBox=%270%200%20320%2067%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%2767%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRrQAAABXRUJQVlA4WAoAAAAQAAAAFwAABAAAQUxQSFYAAAARX6C2bRs2tDm9JyKCP4QBFAuBQW1tTc4hCWiB1YCVwI8Eq4EjwSzAb4LVAItG9D8ArXWvoGsJxBidDilYP4oB4wQAwdV83TLRtm15Yc39X1S+9yknA1ZQOCA4AAAAcAMAnQEqGAAFAD61SJ5JpyQioTAIAOAWiUAVJFAAECuDypYAAP7wsDfqIiCklh8NqrNhRNMFLAA=%27/%3E%3C/svg%3E"
  },
  "assets/partners/koillismaa.png": {
   "size": [
@@ -866,7 +866,7 @@
    400,
    600
   ],
-  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoYAAcAPrVIn0mnJCKhMAgA4BaJYwCsACHgNhM5FQYfgAD+8/bGRfm05rBbrbKVeORLq94TrjXXtbA6TFBKAoJXaDGQzaQoxAAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%2793%27%20viewBox=%270%200%20320%2093%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%2793%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoYAAcAPrVIn0mnJCKhMAgA4BaJYwCsACHgNhM5FQYfgAD+8/bGRfm05rBbrbKVeORLq94TrjXXtbA6TFBKAoJXaDGQzaQoxAAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/partners/koneyrittajat.png": {
   "size": [
@@ -876,7 +876,7 @@
   "widths": [
    404
   ],
-  "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAwCdASoYAAQAPrVKnkonJCKhsAgA4BaJZwDKACHfZSnggkKAAP7f8ybKwmUc15fQgXdVBGVFub8I6ccKLgAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%2753%27%20viewBox=%270%200%20320%2053%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%2753%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAwCdASoYAAQAPrVKnkonJCKhsAgA4BaJZwDKACHfZSnggkKAAP7f8ybKwmUc15fQgXdVBGVFub8I6ccKLgAA%27/%3E%3C/svg%3E"
  },
  "assets/partners/mll.png": {
   "size": [
@@ -887,7 +887,7 @@
    200,
    266
   ],
-  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoYAAkAPrVInkmnJCKhMAgA4BaJZQC/OCFr6snJd6IwAP72dxvxeEZ5OO6IaQz4BKqaO+HHE7Xa/6TuvnkPCmQcfdhwZYGOoAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27120%27%20viewBox=%270%200%20320%20120%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27120%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAwCdASoYAAkAPrVInkmnJCKhMAgA4BaJZQC/OCFr6snJd6IwAP72dxvxeEZ5OO6IaQz4BKqaO+HHE7Xa/6TuvnkPCmQcfdhwZYGOoAA=%27/%3E%3C/svg%3E"
  },
  "assets/partners/mtk.jpg": {
   "size": [
@@ -897,7 +897,7 @@
   "widths": [
    180
   ],
-  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACwBQCdASoYABgAPrVQoEqnJSMhsBgIAOAWiWwAqRGAgwG2AAOVvrrKkKpcHxPfUUHthM9aFAAA/viwIw0+O9ClawFRMlAoYI2wvec2Dgl57PP4O6GMvHmIe84LmffyRDvplmSLkLjzSI8iCCUcBb8D09bwcIr+20oQfxasbMF/G5gkGhVtR0EGHkVgkg/k0ORNvZrH+eg1JzmRQAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACwBQCdASoYABgAPrVQoEqnJSMhsBgIAOAWiWwAqRGAgwG2AAOVvrrKkKpcHxPfUUHthM9aFAAA/viwIw0+O9ClawFRMlAoYI2wvec2Dgl57PP4O6GMvHmIe84LmffyRDvplmSLkLjzSI8iCCUcBb8D09bwcIr+20oQfxasbMF/G5gkGhVtR0EGHkVgkg/k0ORNvZrH+eg1JzmRQAA=%27/%3E%3C/svg%3E"
  },
  "assets/partners/muisti.png": {
   "size": [
@@ -907,7 +907,7 @@
   "widths": [
    131
   ],
-  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADQBACdASoYABcAPrVKoEqnJCMhqA1Q4BaJbABLgADhdvcwkG2uGnx9MTt2q5zN2AD+9+nBhXQFeCd3sw6aLlM5VLKr9wkM79HP9gMSNX6X/2+bHrOx2danEQ31X/tfZilCU7v3AvlIUF2bHdpWTQeB26vP7vbAG2T1Ge5qdkkaDt07hDfyrQsveE6SemIa4mCK5GqWtdbNdvvqj6zN4AAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27307%27%20viewBox=%270%200%20320%20307%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27307%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADQBACdASoYABcAPrVKoEqnJCMhqA1Q4BaJbABLgADhdvcwkG2uGnx9MTt2q5zN2AD+9+nBhXQFeCd3sw6aLlM5VLKr9wkM79HP9gMSNX6X/2+bHrOx2danEQ31X/tfZilCU7v3AvlIUF2bHdpWTQeB26vP7vbAG2T1Ge5qdkkaDt07hDfyrQsveE6SemIa4mCK5GqWtdbNdvvqj6zN4AAA%27/%3E%3C/svg%3E"
  },
  "assets/partners/omakotiliitto.jpg": {
   "size": [
@@ -917,7 +917,7 @@
   "widths": [
    209
   ],
-  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYAAsAPrVIn0mnJCKhMAgA4BaJYwAAUrkAKUIsrWIx+qAA/vi6WtwcDUN19X+NIvxEG0s0ccvspw2lbuQvBTIvj3RBy6u1p11MyO1opGyTDvaGAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27147%27%20viewBox=%270%200%20320%20147%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27147%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAwCdASoYAAsAPrVIn0mnJCKhMAgA4BaJYwAAUrkAKUIsrWIx+qAA/vi6WtwcDUN19X+NIvxEG0s0ccvspw2lbuQvBTIvj3RBy6u1p11MyO1opGyTDvaGAAA=%27/%3E%3C/svg%3E"
  },
  "assets/partners/omasp.png": {
   "size": [
@@ -927,7 +927,7 @@
   "widths": [
    150
   ],
-  "blur": "data:image/webp;base64,UklGRgwBAABXRUJQVlA4WAoAAAAQAAAAFwAACAAAQUxQSH4AAAARb6CmbQM2pF7piohQgk8oieG2AQCkAT6wB+wAvcBZtZ1dV7cRZ6/PyAH1znpA03/KDxH9T6BAuy0I/gf1yRCzZKtpSzY/mHhqsMqz9TgLRpdtujjsl37+vpd/vW+cRE7z8rm3X92HNy5bkrcee6twJPAEDrMSKfY7FFCsaCBWUDggaAAAAJADAJ0BKhgACQA+tUqeSackIqEwCADgFolmALDsIcPH7QcC2AAA/ie9niL2D1qNVisJuqQmjbLp2MC2EFPFkkp/+UzP/RSVf6ayUdYvNOcRx7J6VfpIfNT78mvFfziDcbT1+xk7LgAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27120%27%20viewBox=%270%200%20320%20120%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27120%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRgwBAABXRUJQVlA4WAoAAAAQAAAAFwAACAAAQUxQSH4AAAARb6CmbQM2pF7piohQgk8oieG2AQCkAT6wB+wAvcBZtZ1dV7cRZ6/PyAH1znpA03/KDxH9T6BAuy0I/gf1yRCzZKtpSzY/mHhqsMqz9TgLRpdtujjsl37+vpd/vW+cRE7z8rm3X92HNy5bkrcee6twJPAEDrMSKfY7FFCsaCBWUDggaAAAAJADAJ0BKhgACQA+tUqeSackIqEwCADgFolmALDsIcPH7QcC2AAA/ie9niL2D1qNVisJuqQmjbLp2MC2EFPFkkp/+UzP/RSVf6ayUdYvNOcRx7J6VfpIfNT78mvFfziDcbT1+xk7LgAA%27/%3E%3C/svg%3E"
  },
  "assets/partners/pko.jpg": {
   "size": [
@@ -938,7 +938,7 @@
    400,
    600
   ],
-  "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoYAA4APrVKnkmnJCKhMAgA4BaJagC7IExCucMpghmuvJznAAD++Lpmht3FLH4x3PtpHpHeci7Sy5Bvxa3mv7ZsDSZkHG0zTzWnX6CLZNVQgZSjx5rrp36okRnHeqIqVdlvB/UDBkFlBtmd2ZG8lAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27187%27%20viewBox=%270%200%20320%20187%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27187%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoYAA4APrVKnkmnJCKhMAgA4BaJagC7IExCucMpghmuvJznAAD++Lpmht3FLH4x3PtpHpHeci7Sy5Bvxa3mv7ZsDSZkHG0zTzWnX6CLZNVQgZSjx5rrp36okRnHeqIqVdlvB/UDBkFlBtmd2ZG8lAAA%27/%3E%3C/svg%3E"
  },
  "assets/partners/sbl.jpeg": {
   "size": [
@@ -948,7 +948,7 @@
   "widths": [
    72
   ],
-  "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABwBQCdASoXABkAPrVSn0ynJKKiKAqo4BaJYgCdMoSCmBTin4wyoCQ44aEpVxSrm4dEvzFgAP7LSRbRDF6u/6NxCp6724EbUWUBtcdG/QfWnBK55tuYO1RAvYlH7xxke7FbHT5b+unE1NU+mLxmln5+X+H1uSwJT8EVUpJbnt7m8w4ZQSH6LRKY25dDpT4/spMBUfjJPbVq6YG36hzcb1dmprmvzZB/LjmyIItljnMGQ3lwMGwqAMuAV1iR2u5Kao5n/qAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27348%27%20viewBox=%270%200%20320%20348%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27348%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABwBQCdASoXABkAPrVSn0ynJKKiKAqo4BaJYgCdMoSCmBTin4wyoCQ44aEpVxSrm4dEvzFgAP7LSRbRDF6u/6NxCp6724EbUWUBtcdG/QfWnBK55tuYO1RAvYlH7xxke7FbHT5b+unE1NU+mLxmln5+X+H1uSwJT8EVUpJbnt7m8w4ZQSH6LRKY25dDpT4/spMBUfjJPbVq6YG36hzcb1dmprmvzZB/LjmyIItljnMGQ3lwMGwqAMuAV1iR2u5Kao5n/qAA%27/%3E%3C/svg%3E"
  },
  "assets/partners/tieyhdistys.gif": {
   "size": [
@@ -958,7 +958,7 @@
   "widths": [
    180
   ],
-  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAwCdASoYAAIAPrVInkmnJCKhMAgA4BaJZQDE5iAAKJAM4n6j8xAA/sXZeSZQr2UZoRU+f3oRdi1FPIqrFMpBCO4jUbKScZAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%2727%27%20viewBox=%270%200%20320%2027%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%2727%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAwCdASoYAAIAPrVInkmnJCKhMAgA4BaJZQDE5iAAKJAM4n6j8xAA/sXZeSZQr2UZoRU+f3oRdi1FPIqrFMpBCO4jUbKScZAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/partners/uef.jpg": {
   "size": [
@@ -970,7 +970,7 @@
    400,
    600
   ],
-  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoYAA8APrVKoUqnJCMhsAgA4BaJQBhmhDv8AAOAmcQySI1IAP74swO2YK2O6Wqv8F3CbBQi5l1k7+tKF18llghwHzMQluUrKgAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27200%27%20viewBox=%270%200%20320%20200%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27200%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAwCdASoYAA8APrVKoUqnJCMhsAgA4BaJQBhmhDv8AAOAmcQySI1IAP74swO2YK2O6Wqv8F3CbBQi5l1k7+tKF18llghwHzMQluUrKgAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/partners/yrittajat.png": {
   "size": [
@@ -980,7 +980,7 @@
   "widths": [
    250
   ],
-  "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4WAoAAAAQAAAAFwAABwAAQUxQSHoAAAARb6C2bRs25DW9JyIC8qaelu7nBLe19TyN2EBiA/6wAJoATqwzDJBcJx3X2e7zBMYreBUPFtH/uP221kEAIoLd/xprpZTPrILPYi2DjJtRBPfd6nV+veb3/MZllovI6fl9XSA0HnMU9VJHgOQppZQfuQSAYRRxFEUuAFZQOCAmAAAAsAIAnQEqGAAIAD61SJ5JpyQioTAIAOAWiWkAAHsgAP715JQAAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27107%27%20viewBox=%270%200%20320%20107%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27107%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRsYAAABXRUJQVlA4WAoAAAAQAAAAFwAABwAAQUxQSHoAAAARb6C2bRs25DW9JyIC8qaelu7nBLe19TyN2EBiA/6wAJoATqwzDJBcJx3X2e7zBMYreBUPFtH/uP221kEAIoLd/xprpZTPrILPYi2DjJtRBPfd6nV+veb3/MZllovI6fl9XSA0HnMU9VJHgOQppZQfuQSAYRRxFEUuAFZQOCAmAAAAsAIAnQEqGAAIAD61SJ5JpyQioTAIAOAWiWkAAHsgAP715JQAAAA=%27/%3E%3C/svg%3E"
  },
  "assets/pirjo-makela-irti.webp": {
   "size": [
@@ -993,7 +993,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRloBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJ8AAAARb6CgbSQUvwJmiIgAabbAL7I2htNa297kTbJA93RNRkBxkFFoLLheHTgyQiRRHHQUPnUB4J2G76dNENH/CQAAs25D7S+HtsKc5ZeOKn5WA02qJeRElZI7XeqmZGj8W+RKfkre+rYQ5GR16mgAzOODZDXWAdQSvoYGgF4mRC6A4C5cX0YPyQMwfevwfMM8K1zAjClGLlBLpNAAaqm01wEAVlA4IJQAAAAQBQCdASoYABgAPrVKoEqnJCMhqA1Q4BaJZQDM0YukbtfTD20RDZT1WuqzSJllBoKAAP7jAumG8fFupJC/2MRqp/maVxZFDd/qTWqHhLuEjzHzvbfy8FD9yEtnyky9Le0Cj/wLlnjl3IYmPO7+CxUSSbdtA/C/Aj4zU/s8YpWKF27vrwXzpQxfU0VRl8Hc9FVaAAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRloBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJ8AAAARb6CgbSQUvwJmiIgAabbAL7I2htNa297kTbJA93RNRkBxkFFoLLheHTgyQiRRHHQUPnUB4J2G76dNENH/CQAAs25D7S+HtsKc5ZeOKn5WA02qJeRElZI7XeqmZGj8W+RKfkre+rYQ5GR16mgAzOODZDXWAdQSvoYGgF4mRC6A4C5cX0YPyQMwfevwfMM8K1zAjClGLlBLpNAAaqm01wEAVlA4IJQAAAAQBQCdASoYABgAPrVKoEqnJCMhqA1Q4BaJZQDM0YukbtfTD20RDZT1WuqzSJllBoKAAP7jAumG8fFupJC/2MRqp/maVxZFDd/qTWqHhLuEjzHzvbfy8FD9yEtnyky9Le0Cj/wLlnjl3IYmPO7+CxUSSbdtA/C/Aj4zU/s8YpWKF27vrwXzpQxfU0VRl8Hc9FVaAAAA%27/%3E%3C/svg%3E"
  },
  "assets/pirjo-makela.webp": {
   "size": [
@@ -1007,7 +1007,7 @@
    600,
    704
   ],
-  "blur": "data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAEQAAHgAAQUxQSJoAAAART6CgbRs2VBjdvxERiDC3ehJOq21blvf7Jvix7mSH/CcypC/jZGeA3xaA/1n3FWSDiP4rbNu2Ybp336CPEbWdFu/q+pZNPnPKBUFLcPR/ONVEM8Gz59gwBQ5SrUqgaBBFZ7C++gcAkYgZUTM1xeBlhuO36LFS1ImW4lkzxdGb4eA+Gipe3m+Gm6li/hjExSyhM4CFWH9QAnNHVlA4IJAAAABwBACdASoSAB8APt1kqU+opaOiKAqpEBuJZQC32IIJ/gHgK4aOb/RVm/x/AAD+cSopCvU9KbovNUhb6G9+RQhfgxqrbsI03VdHUVTvTiC03/aH+YRH//FpZWhFeRt4Dv08JJIxRj+8BulYvjohLrGlH35H3DVlAbvOXRhYTyCu1PiIIF8H38tcBRlXifQsAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27551%27%20viewBox=%270%200%20320%20551%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27551%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAEQAAHgAAQUxQSJoAAAART6CgbRs2VBjdvxERiDC3ehJOq21blvf7Jvix7mSH/CcypC/jZGeA3xaA/1n3FWSDiP4rbNu2Ybp336CPEbWdFu/q+pZNPnPKBUFLcPR/ONVEM8Gz59gwBQ5SrUqgaBBFZ7C++gcAkYgZUTM1xeBlhuO36LFS1ImW4lkzxdGb4eA+Gipe3m+Gm6li/hjExSyhM4CFWH9QAnNHVlA4IJAAAABwBACdASoSAB8APt1kqU+opaOiKAqpEBuJZQC32IIJ/gHgK4aOb/RVm/x/AAD+cSopCvU9KbovNUhb6G9+RQhfgxqrbsI03VdHUVTvTiC03/aH+YRH//FpZWhFeRt4Dv08JJIxRj+8BulYvjohLrGlH35H3DVlAbvOXRhYTyCu1PiIIF8H38tcBRlXifQsAAA=%27/%3E%3C/svg%3E"
  },
  "assets/rasmus-ruokonen-irti.webp": {
   "size": [
@@ -1020,7 +1020,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRmgBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJYAAAART6CobSM2VRbr1usiItCuy/MKbmtte5LvxwWIvbnOWmdts9ZQWWcHSP8C8r3zwstxhIj+T4BkK77w8nbmsNHnEbJY7YAlwPA/50KxYsBGapusndqIjdJnSNxEbSPPG79hF36mvLkp8Oj7IrL+KAA8+kbcC/KPjpRf5FSS1o88QxmlxEayUtaQmGEgCfjQXAoszavA0QBWUDggrAAAADAFAJ0BKhgAGAA+3WSoTiimI6IwGAgBEBuJQBYdgR7zNWjI3/74JLXmtEf87xi5VA4AAP0co0Op4+sxBRKHcvWRNJewH0ywATW+4s7kdOhPoWyZPWmcxPFMv9KIzfia/ZBCxup468C6D8KEgo20Va1eg0jaev8Sh0AzOHaTud+q6vHTtorm7AVn/VQyLBCKAI9pCu85rEf9urvXYjetX59SLmBGUxwvYy+KIAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRmgBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJYAAAART6CobSM2VRbr1usiItCuy/MKbmtte5LvxwWIvbnOWmdts9ZQWWcHSP8C8r3zwstxhIj+T4BkK77w8nbmsNHnEbJY7YAlwPA/50KxYsBGapusndqIjdJnSNxEbSPPG79hF36mvLkp8Oj7IrL+KAA8+kbcC/KPjpRf5FSS1o88QxmlxEayUtaQmGEgCfjQXAoszavA0QBWUDggrAAAADAFAJ0BKhgAGAA+3WSoTiimI6IwGAgBEBuJQBYdgR7zNWjI3/74JLXmtEf87xi5VA4AAP0co0Op4+sxBRKHcvWRNJewH0ywATW+4s7kdOhPoWyZPWmcxPFMv9KIzfia/ZBCxup468C6D8KEgo20Va1eg0jaev8Sh0AzOHaTud+q6vHTtorm7AVn/VQyLBCKAI9pCu85rEf9urvXYjetX59SLmBGUxwvYy+KIAA=%27/%3E%3C/svg%3E"
  },
  "assets/rasmus-ruokonen.webp": {
   "size": [
@@ -1034,7 +1034,7 @@
    600,
    720
   ],
-  "blur": "data:image/webp;base64,UklGRl4BAABXRUJQVlA4WAoAAAAQAAAAEwAAHQAAQUxQSJkAAAART6CgbSQUvwlmiIiACvnCKofb2trb5JMniANk12RqVXZLps4wQBogSQtgvnllETaI6P8E4Es3ERY5Dywrldt0YVO5ZaxCi1R5kztWpd/QPvHaFwDc9Zs8BMaNpM4BRHeSHAJovYxSALI2KgGM3sZSAOOGg2M7fjFqWDqANPRAAO2a5CEAED1IVuIHujTczW636xuIkyTx8XcAVlA4IJ4AAADwBACdASoUAB4APt1mqU+opaOiKAqpEBuJYwAAJl7WduIVZDj923H/9kpPtJGaY4AA/FsG9iu6e54GrZ87bFkFLtTrvERBHB7uzSsPY73spkfRVkncfipM0s+kpJ5+0QEkzvt/vKkyEsO/paxkTvKuAh+uP3pu83xLJu03BChgRetvNgHcDZiMlX5EBv/Bq+kEV+5eC7BqVCQeDWMAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27480%27%20viewBox=%270%200%20320%20480%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27480%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRl4BAABXRUJQVlA4WAoAAAAQAAAAEwAAHQAAQUxQSJkAAAART6CgbSQUvwlmiIiACvnCKofb2trb5JMniANk12RqVXZLps4wQBogSQtgvnllETaI6P8E4Es3ERY5Dywrldt0YVO5ZaxCi1R5kztWpd/QPvHaFwDc9Zs8BMaNpM4BRHeSHAJovYxSALI2KgGM3sZSAOOGg2M7fjFqWDqANPRAAO2a5CEAED1IVuIHujTczW636xuIkyTx8XcAVlA4IJ4AAADwBACdASoUAB4APt1mqU+opaOiKAqpEBuJYwAAJl7WduIVZDj923H/9kpPtJGaY4AA/FsG9iu6e54GrZ87bFkFLtTrvERBHB7uzSsPY73spkfRVkncfipM0s+kpJ5+0QEkzvt/vKkyEsO/paxkTvKuAh+uP3pu83xLJu03BChgRetvNgHcDZiMlX5EBv/Bq+kEV+5eC7BqVCQeDWMAAA==%27/%3E%3C/svg%3E"
  },
  "assets/samuli-myller-irti.webp": {
   "size": [
@@ -1047,7 +1047,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRmgBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSKIAAAARb6CgbRs2VALdvxERaI+dLm1+FpzW2vYm758JuqejUYQRwIErDtVcc7gcNshBRcIIQfF76gbfO81fZojo/wTAbLYVnI3TOnVNP8+hqxAulC0shTvXndwFjtrrJtwpGwrhxLWXfw57WIru2cLZi7qnLIOr8L/tGM3Ll+RzHgBYfWhWKRCWYtE9IKxp/edA4+EYKw8uvc4BQleV+ujMq+/zHwFWUDggoAAAALAEAJ0BKhgAGAA+tVCfSqclIqGwGAgA4BaJQBibAaxv5eIhm/eNCxhm2y00+gAA7uwXGljzAT8G0Ld9NCz7oEYxOW0Rp+m7wXb9wes0ngDOi/hyUqzILeCuv/tlz1I3ID4sN77akRaBkO3ju2btIqwK5RA9fQCE+H3C9qx+CoREWZI98q+fw6nWF42r7NWhoyYdLZg+9aE3zLEPgMSHwAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRmgBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSKIAAAARb6CgbRs2VALdvxERaI+dLm1+FpzW2vYm758JuqejUYQRwIErDtVcc7gcNshBRcIIQfF76gbfO81fZojo/wTAbLYVnI3TOnVNP8+hqxAulC0shTvXndwFjtrrJtwpGwrhxLWXfw57WIru2cLZi7qnLIOr8L/tGM3Ll+RzHgBYfWhWKRCWYtE9IKxp/edA4+EYKw8uvc4BQleV+ujMq+/zHwFWUDggoAAAALAEAJ0BKhgAGAA+tVCfSqclIqGwGAgA4BaJQBibAaxv5eIhm/eNCxhm2y00+gAA7uwXGljzAT8G0Ld9NCz7oEYxOW0Rp+m7wXb9wes0ngDOi/hyUqzILeCuv/tlz1I3ID4sN77akRaBkO3ju2btIqwK5RA9fQCE+H3C9qx+CoREWZI98q+fw6nWF42r7NWhoyYdLZg+9aE3zLEPgMSHwAA=%27/%3E%3C/svg%3E"
  },
  "assets/samuli-myller.webp": {
   "size": [
@@ -1058,7 +1058,7 @@
    240,
    375
   ],
-  "blur": "data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAEgAAHQAAQUxQSJ4AAAART6CgbRs2VhL7ixoRoQAbPHBbW3ubfBYLOA1AEnWGOtOros5QZ/qoBWR7XfT9niGi/wrbtm2Y7t03AIRRAI7OLGbh5q6FSzHibvVdasnCV0lxsS1x1sdq7m9zu4i5LooHVSYvCt64Kf6OCRCevadmvquAdS67hlgNjMkzBToZdwQ7CIC241pYKYjO0RsL4qBTBeJHR29NFJHbDOFtDFZQOCCMAAAA8AQAnQEqEwAeAD7dYqZOqKWjIigNURAbiWMAx+QG1NAwYiWT8+hpSpbzyfZiiyyAAP0hl86iPTBaIgfAnDgf+g4R6Pgi+iG4D8lBbiWHLiIPHD+e6SQcjsozL4X9D/4nFiUdcZ8jFbtnaf7rJhyLxAAKPE3vVaM47vtsCPtEQ2sJvnAp9cJMQQAugAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27505%27%20viewBox=%270%200%20320%20505%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27505%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAEgAAHQAAQUxQSJ4AAAART6CgbRs2VhL7ixoRoQAbPHBbW3ubfBYLOA1AEnWGOtOros5QZ/qoBWR7XfT9niGi/wrbtm2Y7t03AIRRAI7OLGbh5q6FSzHibvVdasnCV0lxsS1x1sdq7m9zu4i5LooHVSYvCt64Kf6OCRCevadmvquAdS67hlgNjMkzBToZdwQ7CIC241pYKYjO0RsL4qBTBeJHR29NFJHbDOFtDFZQOCCMAAAA8AQAnQEqEwAeAD7dYqZOqKWjIigNURAbiWMAx+QG1NAwYiWT8+hpSpbzyfZiiyyAAP0hl86iPTBaIgfAnDgf+g4R6Pgi+iG4D8lBbiWHLiIPHD+e6SQcjsozL4X9D/4nFiUdcZ8jFbtnaf7rJhyLxAAKPE3vVaM47vtsCPtEQ2sJvnAp9cJMQQAugAA=%27/%3E%3C/svg%3E"
  },
  "assets/sanni-hiltunen-irti.webp": {
   "size": [
@@ -1071,7 +1071,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRmQBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSKcAAAARb6CgbRs2VALdvxER8Km0b05HNZzY2jYlL7gB5uyscdbMEojaNJmNHprDBjQSNVJJkp03ALyr+Qe3ENH/CQAAa9QyoByeNq7C2n/uc0NWz8ilYvAkY1M2fJFJTRYWZOrJIsGXrUudfaVhXUjmM0OoZyR/u44QvkjyuzAAbEuBsQngXEkSF7CulKY+YN1keQDUM0UPqD9kv78GT0UfCF86UaHoAatSAwBWUDgglgAAAJAFAJ0BKhgAGAA+tUycSackIqEwGAwA4BaJZAC7IJlgowvJA4rXVGtMbzKrGY2mtMiMxP0AAP7Y7lHH4Jvx1fX1qFbuwFP4K5kmcyvC8CEJIi1Nf/2pE39FdHrVOHMkBO2413f7gwmarW6FNylrs/f9wzoyPzpGn6FD8nmgSnyAe2TleqN3xyPAdw83RB2WXkvpQAAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRmQBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSKcAAAARb6CgbRs2VALdvxER8Km0b05HNZzY2jYlL7gB5uyscdbMEojaNJmNHprDBjQSNVJJkp03ALyr+Qe3ENH/CQAAa9QyoByeNq7C2n/uc0NWz8ilYvAkY1M2fJFJTRYWZOrJIsGXrUudfaVhXUjmM0OoZyR/u44QvkjyuzAAbEuBsQngXEkSF7CulKY+YN1keQDUM0UPqD9kv78GT0UfCF86UaHoAatSAwBWUDgglgAAAJAFAJ0BKhgAGAA+tUycSackIqEwGAwA4BaJZAC7IJlgowvJA4rXVGtMbzKrGY2mtMiMxP0AAP7Y7lHH4Jvx1fX1qFbuwFP4K5kmcyvC8CEJIi1Nf/2pE39FdHrVOHMkBO2413f7gwmarW6FNylrs/f9wzoyPzpGn6FD8nmgSnyAe2TleqN3xyPAdw83RB2WXkvpQAAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/sanni-hiltunen.webp": {
   "size": [
@@ -1083,7 +1083,7 @@
    360,
    480
   ],
-  "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADQBACdASoVABoAPrVMoUsnJCMhsBgIAOAWiWcAwoAQqHokzHQ0zJyBvrHqXYOEAAD++Lhi/jlvFW6oCBiQVMucsWfRM0jvgcH5bKhrh4z8S/+dZR1/ZNeTz07jZtDQhiC9NVjoE+OfOJDj6upcbf+mRSfKIXr47pBRwTvKtTEEWoNc/qy8aKoR6CTVywAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27396%27%20viewBox=%270%200%20320%20396%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27396%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAADQBACdASoVABoAPrVMoUsnJCMhsBgIAOAWiWcAwoAQqHokzHQ0zJyBvrHqXYOEAAD++Lhi/jlvFW6oCBiQVMucsWfRM0jvgcH5bKhrh4z8S/+dZR1/ZNeTz07jZtDQhiC9NVjoE+OfOJDj6upcbf+mRSfKIXr47pBRwTvKtTEEWoNc/qy8aKoR6CTVywAA%27/%3E%3C/svg%3E"
  },
  "assets/siiri-klubb-irti.webp": {
   "size": [
@@ -1096,7 +1096,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRkYBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJQAAAART6CgbRs2VBT7fxERiPBX6yW4sW1bTW7CBKI9XjvUTu1QO73TRycAueP9/wFDiOj/BACAVXAg1/djU5rFT0+wrkw7UkhODF0+JDffmUL0y1movcmXq6t/yNTTzTIyrRqKdc1Irh2lHpHks6JMM4UTA8BWd84B1oXalwdYV13qA1YgVIF8qKMSCV2gHieZ1EsefzEAVlA4IIwAAABwBACdASoYABgAPt1Yp0yopKOiMBgMARAbiWINu0UEAHJd+3Y8loWtIwnwAAD+uS4/vj+30k9bG1BEEG5comoo4jFFB6lsSJOs4xQu8qxnbHJ1Xobv8aghx8S2YE0YesdrvkbEnJ3wbtBW45UPStbWSefVPx9e2AXPYF4RENDhEtORIKVISpJ0o3oAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRkYBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJQAAAART6CgbRs2VBT7fxERiPBX6yW4sW1bTW7CBKI9XjvUTu1QO73TRycAueP9/wFDiOj/BACAVXAg1/djU5rFT0+wrkw7UkhODF0+JDffmUL0y1movcmXq6t/yNTTzTIyrRqKdc1Irh2lHpHks6JMM4UTA8BWd84B1oXalwdYV13qA1YgVIF8qKMSCV2gHieZ1EsefzEAVlA4IIwAAABwBACdASoYABgAPt1Yp0yopKOiMBgMARAbiWINu0UEAHJd+3Y8loWtIwnwAAD+uS4/vj+30k9bG1BEEG5comoo4jFFB6lsSJOs4xQu8qxnbHJ1Xobv8aghx8S2YE0YesdrvkbEnJ3wbtBW45UPStbWSefVPx9e2AXPYF4RENDhEtORIKVISpJ0o3oAAA==%27/%3E%3C/svg%3E"
  },
  "assets/siiri-klubb.webp": {
   "size": [
@@ -1108,7 +1108,7 @@
    360,
    440
   ],
-  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBQCdASoVAB0APrVQpEwnJKOiKAqo4BaJZwDJEBDRwcCviivMJCmmMHfcr8//vbCAAP736YkqSF8DHYLNZUS0vQlghzJyLsaVI3U1KE49uJqlEUCIngE3aT2EY8kRINssh+7fch+iRHUDWkpZz27lu2ipBfDfSxXaZo/GoL76cGt+o4z5zrgZDMaYn40CGCAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27442%27%20viewBox=%270%200%20320%20442%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27442%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBQCdASoVAB0APrVQpEwnJKOiKAqo4BaJZwDJEBDRwcCviivMJCmmMHfcr8//vbCAAP736YkqSF8DHYLNZUS0vQlghzJyLsaVI3U1KE49uJqlEUCIngE3aT2EY8kRINssh+7fch+iRHUDWkpZz27lu2ipBfDfSxXaZo/GoL76cGt+o4z5zrgZDMaYn40CGCAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/tatu-hirvonen-irti.webp": {
   "size": [
@@ -1121,7 +1121,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRkABAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSI8AAAART6CgbRsWF8bdiYhA/WnuCbe1banKnangWwFo7hA7xE7s5E4B3ypgbr9jJUT0fwIAIKhGMLcvM2k6Ft+GIXiyHApDSh7spJcneRCGB7k04Ki4sBoagofiQheMM/LeEACCzkuR5a0hgM5LkWS5lwieitpfgkpGfdlE62/gAG2LoRgp00KsLJbiaHGQJ5rvDgBWUDggigAAADAFAJ0BKhgAGAA+3VykTKilIyIwGAwBEBuJYwDNwBDwA7wmd3RyOEGzHZEeIVCS7cYAAP7uiTqWwMbI/AeBUJ6gbPH3/c/7U4wmc6cei40yk71tGpftIx42+vYEs1stkUK6mMTb7UJ+kxtZ0PgI23uoZ8V3aVHlsm7SVv5QxkvVaAT4mVTK7/iAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRkABAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSI8AAAART6CgbRsWF8bdiYhA/WnuCbe1banKnangWwFo7hA7xE7s5E4B3ypgbr9jJUT0fwIAIKhGMLcvM2k6Ft+GIXiyHApDSh7spJcneRCGB7k04Ki4sBoagofiQheMM/LeEACCzkuR5a0hgM5LkWS5lwieitpfgkpGfdlE62/gAG2LoRgp00KsLJbiaHGQJ5rvDgBWUDggigAAADAFAJ0BKhgAGAA+3VykTKilIyIwGAwBEBuJYwDNwBDwA7wmd3RyOEGzHZEeIVCS7cYAAP7uiTqWwMbI/AeBUJ6gbPH3/c/7U4wmc6cei40yk71tGpftIx42+vYEs1stkUK6mMTb7UJ+kxtZ0PgI23uoZ8V3aVHlsm7SVv5QxkvVaAT4mVTK7/iAAA==%27/%3E%3C/svg%3E"
  },
  "assets/tatu-hirvonen.webp": {
   "size": [
@@ -1135,7 +1135,7 @@
    600,
    720
   ],
-  "blur": "data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAEwAAHQAAQUxQSJQAAAART6CobSM2VRLjfvsiIqDqGOYTbmPbVpX9fgVGAU7uxD8id2KnAS1AK/jv1PsESojo/wTw9zSU9vNA/TI2vt57k/jK6hzoRW1+a+zsvW2AdP7Wd50D9aeV7jWgV0n6doDS03WsJE0MzDzTiI2BrS+BmeecQO8VSnc2wOwvW2cTY4CZlb5jp6ykRw2g/pIehecpnRMAVlA4IJYAAAAQBQCdASoUAB4APt1gp04opaOiKA1REBuJZwDMX3xATHNawxsu6ik42c0UlHr8P24AAP7r6sYuakqusNVxMfh7FU5ci6u08VTn2IsvwJdkqIx032A4/v3KY/kvcRkCQ11rZ+AVDHHnJO1WU1MwJX2DeZPhYJJfUTc9Dpuv8cCUn/7v09FWjG8uQtfnlYCa2AU/h4SjgAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27480%27%20viewBox=%270%200%20320%20480%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27480%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlABAABXRUJQVlA4WAoAAAAQAAAAEwAAHQAAQUxQSJQAAAART6CobSM2VRLjfvsiIqDqGOYTbmPbVpX9fgVGAU7uxD8id2KnAS1AK/jv1PsESojo/wTw9zSU9vNA/TI2vt57k/jK6hzoRW1+a+zsvW2AdP7Wd50D9aeV7jWgV0n6doDS03WsJE0MzDzTiI2BrS+BmeecQO8VSnc2wOwvW2cTY4CZlb5jp6ykRw2g/pIehecpnRMAVlA4IJYAAAAQBQCdASoUAB4APt1gp04opaOiKA1REBuJZwDMX3xATHNawxsu6ik42c0UlHr8P24AAP7r6sYuakqusNVxMfh7FU5ci6u08VTn2IsvwJdkqIx032A4/v3KY/kvcRkCQ11rZ+AVDHHnJO1WU1MwJX2DeZPhYJJfUTc9Dpuv8cCUn/7v09FWjG8uQtfnlYCa2AU/h4SjgAA=%27/%3E%3C/svg%3E"
  },
  "assets/tyotilanne-1100.webp": {
   "size": [
@@ -1150,7 +1150,7 @@
    1434,
    1800
   ],
-  "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoYAA0APrVMnkonJCKhsAgA4BaJZwCsAB6REHG+sjuw3uWAAP22w0rOVOwwY6bKdWrO036U0P1S6EgcXDiwj7mpbqFcNHFYelUkmBxx+at9qmeJ47LqmW/Twwr5MioVZO/iR1rpcOgCCWG7+aamLE9vAAA="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27173%27%20viewBox=%270%200%20320%20173%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27173%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAADwAwCdASoYAA0APrVMnkonJCKhsAgA4BaJZwCsAB6REHG+sjuw3uWAAP22w0rOVOwwY6bKdWrO036U0P1S6EgcXDiwj7mpbqFcNHFYelUkmBxx+at9qmeJ47LqmW/Twwr5MioVZO/iR1rpcOgCCWG7+aamLE9vAAA=%27/%3E%3C/svg%3E"
  },
  "assets/veikko-haimila-irti.webp": {
   "size": [
@@ -1163,7 +1163,7 @@
    880,
    1100
   ],
-  "blur": "data:image/webp;base64,UklGRlQBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJYAAAART6CgbSQUvwpmiIgAqbSxZ4Tb2trb5JMmkGwPYGKdoc70mTpDnenjvwDWP6/96zBCRP8nAABMPoBc3Ta1tPoeIsGcmErSmansw23lM5JOTC0BY0cliJ2EWirLThJehCplelfHNAxSnatj5vswALBynL6XFMyas0cK5iwsFcxT0jAv4aARS8cQ8Vt4RKj8fKqJT+c/FAFWUDggmAAAAFAFAJ0BKhgAGAA+3V6pTqiko6IwGAgBEBuJYwDLpA6Qjt4BjKaAq3UP4nnINvcSgPEKAADH8WNFNjDUXUCSbJw/cvHCUNTn0Meed4X2+OBkoFVvviAbCvVSmjMX5bx+MLoZ/45St8fP095l6K6AgUW19cuPbz8UQgUMBO4uatKq3w21Z6VhjBe0mGOhxnNer+7cWZVMAAAA"
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRlQBAABXRUJQVlA4WAoAAAAQAAAAFwAAFwAAQUxQSJYAAAART6CgbSQUvwpmiIgAqbSxZ4Tb2trb5JMmkGwPYGKdoc70mTpDnenjvwDWP6/96zBCRP8nAABMPoBc3Ta1tPoeIsGcmErSmansw23lM5JOTC0BY0cliJ2EWirLThJehCplelfHNAxSnatj5vswALBynL6XFMyas0cK5iwsFcxT0jAv4aARS8cQ8Vt4RKj8fKqJT+c/FAFWUDggmAAAAFAFAJ0BKhgAGAA+3V6pTqiko6IwGAgBEBuJYwDLpA6Qjt4BjKaAq3UP4nnINvcSgPEKAADH8WNFNjDUXUCSbJw/cvHCUNTn0Meed4X2+OBkoFVvviAbCvVSmjMX5bx+MLoZ/45St8fP095l6K6AgUW19cuPbz8UQgUMBO4uatKq3w21Z6VhjBe0mGOhxnNer+7cWZVMAAAA%27/%3E%3C/svg%3E"
  },
  "assets/veikko-haimila.webp": {
   "size": [
@@ -1176,7 +1176,7 @@
    480,
    600
   ],
-  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACwBACdASoYABgAPrVQoUwnJKMiKAqo4BaJZwDE2BDP7YCZu+uQwsrG5cT2tFFAAP74suOU4JHO3m/qL5MnXEpJ/2KKIyTmFTYIDViAstoVWbUEP08JkwJWFpoNm/oy6OyIGOrI2ts+0XisxjHV5pVntQ0dscDPb9LB5sx9TBMD2xPSaKAAAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27320%27%20viewBox=%270%200%20320%20320%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27320%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAACwBACdASoYABgAPrVQoUwnJKMiKAqo4BaJZwDE2BDP7YCZu+uQwsrG5cT2tFFAAP74suOU4JHO3m/qL5MnXEpJ/2KKIyTmFTYIDViAstoVWbUEP08JkwJWFpoNm/oy6OyIGOrI2ts+0XisxjHV5pVntQ0dscDPb9LB5sx9TBMD2xPSaKAAAA==%27/%3E%3C/svg%3E"
  },
  "assets/yhteistyo-muistiinpanot-900.webp": {
   "size": [
@@ -1190,6 +1190,6 @@
    1080,
    1400
   ],
-  "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACQBQCdASoYABMAPqFGmUmmJCKhN/qoAMAUCWIAtRrogzSusuxZ5aC3S+CQQeiOdmk9DGZcwAD+9+6pSPJk6lfIcci7b2qTBFn/STnaiCiPUlI/O+Sza8KmfdU/ALlKHO8A7IG277VzPCniaTPijzZay3xaVjKenYAzlLj0asfs50SyzW/qR8btuXWkBG1AsmH+oXvJ0NxQAA=="
+  "blur": "data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%27320%27%20height=%27253%27%20viewBox=%270%200%20320%20253%27%3E%3Cfilter%20id=%27s%27%20x=%270%27%20y=%270%27%20width=%271%27%20height=%271%27%20color-interpolation-filters=%27sRGB%27%3E%3CfeGaussianBlur%20stdDeviation=%2713%27/%3E%3CfeColorMatrix%20values=%271%200%200%200%200%200%201%200%200%200%200%200%201%200%200%200%200%200%2099%200%27/%3E%3C/filter%3E%3Cimage%20width=%27320%27%20height=%27253%27%20preserveAspectRatio=%27none%27%20filter=%27url%28%23s%29%27%20href=%27data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAACQBQCdASoYABMAPqFGmUmmJCKhN/qoAMAUCWIAtRrogzSusuxZ5aC3S+CQQeiOdmk9DGZcwAD+9+6pSPJk6lfIcci7b2qTBFn/STnaiCiPUlI/O+Sza8KmfdU/ALlKHO8A7IG277VzPCniaTPijzZay3xaVjKenYAzlLj0asfs50SyzW/qR8btuXWkBG1AsmH+oXvJ0NxQAA==%27/%3E%3C/svg%3E"
  }
 }
