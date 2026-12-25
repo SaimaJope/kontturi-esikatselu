@@ -7,11 +7,13 @@ const heroVideo = heroMedia?.querySelector('video');
 const heroMotionToggle = heroMedia?.querySelector('.hero-motion-toggle');
 if (heroVideo && heroMotionToggle) {
   const english = document.documentElement.lang === 'en';
-  let userPaused = false;
+  // With data saving on, the video loads only when the visitor presses play.
+  let userPaused = Boolean(navigator.connection?.saveData);
+  let waiting = true;
   let failed = false;
   let playRequest = 0;
   const updateControl = () => {
-    heroMotionToggle.hidden = reduced.matches || capture || failed;
+    heroMotionToggle.hidden = reduced.matches || capture || failed || waiting;
     heroMotionToggle.textContent = english
       ? (heroVideo.paused ? 'Play background video' : 'Pause background video')
       : (heroVideo.paused ? 'Toista taustavideo' : 'Pysäytä taustavideo');
@@ -19,7 +21,7 @@ if (heroVideo && heroMotionToggle) {
   const updateHeroMotion = () => {
     const request = ++playRequest;
     const staticOnly = reduced.matches || capture || failed;
-    if (staticOnly || userPaused || document.hidden) {
+    if (staticOnly || userPaused || waiting || document.hidden) {
       heroVideo.pause();
       if (staticOnly) heroMedia.classList.remove('is-playing');
       updateControl();
@@ -55,6 +57,23 @@ if (heroVideo && heroMotionToggle) {
   reduced.addEventListener('change', updateHeroMotion);
   document.addEventListener('visibilitychange', updateHeroMotion);
   updateHeroMotion();
+  // The video is many times larger than the pictures, so the images on screen load first.
+  // An image that never finishes holds it back for eight seconds at most.
+  const loaded = img => img.complete || new Promise(done => {
+    img.addEventListener('load', done, { once: true });
+    img.addEventListener('error', done, { once: true });
+  });
+  const onScreen = [...document.images].filter(img => {
+    const box = img.getBoundingClientRect();
+    return box.width > 0 && box.bottom > 0 && box.top < innerHeight;
+  });
+  Promise.race([
+    Promise.all(onScreen.map(loaded)),
+    new Promise(done => setTimeout(done, 8000))
+  ]).then(() => {
+    waiting = false;
+    updateHeroMotion();
+  });
 }
 const header = document.querySelector('.site-header');
 let previousY = scrollY;

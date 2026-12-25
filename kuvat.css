@@ -1,0 +1,60 @@
+/* Blurry preview (--sumu) in place of an image that is still loading. kuvat.js removes the
+   data-sumu attribute when the picture is ready, and none of this applies to it any more. */
+@media screen and (scripting: enabled) {
+  img[data-sumu] {
+    background-image: var(--sumu);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* Without kuvat.js the picture still appears after four seconds, and the preview goes away. */
+    animation: sumu-piilossa 4s, sumu-pois 1ms 4s forwards !important;
+  }
+  /* The picture itself is moved out of its box, so it is never seen half painted. */
+  @keyframes sumu-piilossa { from, to { object-position: 200vw 0; } }
+  @keyframes sumu-pois { from, to { background-size: 0 0; } }
+  img[data-sumu="lataa"] { object-position: 200vw 0 !important; animation: none !important; }
+
+  /* Same crop as the object-fit and object-position of the image. */
+  :is(.service-portrait--irti, .profile-portrait--irti, .partner-logo) img[data-sumu],
+  .news-thumbnail[data-sumu] { background-size: contain; }
+  .person-photo img[data-sumu] { background-position: center top; }
+  .person-photo .portrait-tatu[data-sumu] { background-position: center 19%; }
+  .service-portrait img[data-sumu], .profile-portrait img[data-sumu] { background-position: center 4%; }
+  .trainee-hero img[data-sumu] { background-position: center 43%; }
+  /* The cover of a news item has no size of its own before it is loaded. */
+  .news-article-page .news-article-figure img[data-sumu] { width: 100%; object-fit: contain; background-size: contain; }
+  .services-intro-photo img[data-sumu] { background-position: 58% 48%; }
+}
+
+/* A layer on top of the image: the loading mark, and the preview while it fades out. */
+.sumu-peite {
+  position: absolute;
+  top: 0;
+  left: 0;
+  isolation: isolate;
+  pointer-events: none;
+  /* Practically invisible. A layer with nothing but the tiny image would be drawn at the size
+     of that image and stretched on the way to the screen, which frays its edges in Chromium. */
+  background: rgb(255 255 255 / .4%) no-repeat;
+}
+.sumu-lataa::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 28px;
+  height: 28px;
+  margin: auto;
+  border: 1.5px solid #ffffffb3;
+  border-top-color: #006bb6;
+  border-radius: 50%;
+  animation: sumu-kierto 1s linear infinite;
+}
+.service-hero-surface .sumu-lataa::after { border-color: #fff #ffffff59 #ffffff59; }
+/* The hero picture is a backdrop for text, where a mark would only look like a stain. */
+.hero-poster + .sumu-lataa::after { display: none; }
+/* This portrait is 112 % of its frame; the mark belongs in the middle of the frame. */
+.portrait-tatu + .sumu-lataa::after { bottom: 10.7%; }
+/* With both ends given the turning needs no work from the main thread. */
+@keyframes sumu-kierto { from { transform: rotate(0turn); } to { transform: rotate(1turn); } }
+@media (prefers-reduced-motion: reduce) { .sumu-lataa::after { animation: none; } }
+@media print { .sumu-peite { display: none; } }

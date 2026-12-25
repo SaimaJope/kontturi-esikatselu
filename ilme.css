@@ -1,7 +1,8 @@
 /* Uusi sininen ilme: samat pinnat kuin vaaleassa PowerPointissa. */
 :root{--syva:#073a5e;--brand-gradient:linear-gradient(118deg,#1b6fb0 0%,#0a5d9c 45%,#073a5e 100%)}
 .site-header .header-utility{background:var(--syva)}
-.editorial-hero-blue,.footer-band{background:#0a5590 url(assets/k-syva.jpg) right center/cover no-repeat}
+.editorial-hero-blue,.footer-band{background:#0a5590 url(assets/koot/k-syva-2560.jpg) right center/cover no-repeat}
+@media(max-width:700px){.editorial-hero-blue,.footer-band{background-image:url(assets/koot/k-syva-1600.jpg)}}
 /* Palvelusivun yläosa on lähes musta tummansininen, kuten Kontturin hyväksymässä versiossa. */
 .service-hero-surface{background:#071523}
 .service-hero-surface .eyebrow,.service-hero-surface .service-person-caption span>.service-person-label{color:#cfe4f5}
