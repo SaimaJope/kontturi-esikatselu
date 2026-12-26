@@ -1,6 +1,8 @@
 /* 1. Shared design values and base */
 @font-face{font-family:Montserrat;src:url("assets/montserrat-400.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:Montserrat;src:url("assets/montserrat-500.woff2") format("woff2");font-style:normal;font-weight:500;font-display:swap}
+/* Until Montserrat arrives, a system font is stretched to its width and height, so no line moves. */
+@font-face{font-family:"Montserrat vara";src:local("Arial"),local("ArialMT"),local("Roboto"),local("Liberation Sans");size-adjust:112.8%;ascent-override:85.8%;descent-override:22.3%;line-gap-override:0%;unicode-range:U+0-218F}
 :root{--blue:#006bb6;--blue-dark:#073a5e;--ink:#0a1f33;--muted:#59636d;--pale:#f2f6f8;--line:#d8e0e5;--white:#fff;--gutter:clamp(20px,4vw,64px);--section:clamp(64px,7.5vw,112px);--ease:180ms ease}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:112px}
@@ -13,8 +15,8 @@ html{scrollbar-width:auto;scrollbar-color:auto}
 ::-webkit-scrollbar-thumb{background:var(--blue);border-radius:0}
 ::-webkit-scrollbar-thumb:hover{background:var(--blue-dark)}
 }
-body{margin:0;color:var(--ink);background:var(--white);font-family:Montserrat,Arial,sans-serif;font-weight:400;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
-body,input,select,textarea,button{font-family:Montserrat,Arial,sans-serif}
+body{margin:0;color:var(--ink);background:var(--white);font-family:Montserrat,"Montserrat vara",Arial,sans-serif;font-weight:400;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+body,input,select,textarea,button{font-family:Montserrat,"Montserrat vara",Arial,sans-serif}
 h1,h2,h3,h4,p,figure{margin:0}
 h1,h2,h3,h4,strong,b{font-weight:500}
 h1{font-size:clamp(32px,4.44vw,64px);line-height:1.14;letter-spacing:-.047em}

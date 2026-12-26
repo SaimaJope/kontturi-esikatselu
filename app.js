@@ -277,3 +277,21 @@ if (form) {
   readSelection();
   byId('contact-fields').disabled = false;
 }
+
+// The next page is fetched while the visitor is still pressing its link, so it opens at once.
+if (!navigator.connection?.saveData) {
+  const fetched = new Set([location.pathname]);
+  const fetchPage = event => {
+    const link = event.target.closest?.('a[href]');
+    if (!link || link.origin !== location.origin || link.target || link.hasAttribute('download')) return;
+    if (!/^\/(admin|account)\//.test(link.pathname) && /(\/|\.html)$/.test(link.pathname) && !fetched.has(link.pathname)) {
+      fetched.add(link.pathname);
+      const hint = document.createElement('link');
+      hint.rel = 'prefetch';
+      hint.href = link.pathname + link.search;
+      document.head.append(hint);
+    }
+  };
+  document.addEventListener('pointerover', fetchPage, { passive: true });
+  document.addEventListener('focusin', fetchPage);
+}
