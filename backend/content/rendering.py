@@ -259,7 +259,7 @@ def apply_shared_content(soup, source_file=""):
 
 
 @lru_cache(maxsize=64)
-def _fingerprint(path, _modified):
+def fingerprint(path, _modified):
     return sha256(Path(path).read_bytes()).hexdigest()[:12]
 
 
@@ -276,7 +276,7 @@ def root_relative_assets(soup):
         if name:
             path = Path(settings.PROJECT_ROOT) / name[1]
             if path.is_file():
-                tag[attribute] = f"/{name[1]}?v={_fingerprint(str(path), path.stat().st_mtime_ns)}"
+                tag[attribute] = f"/{name[1]}?v={fingerprint(str(path), path.stat().st_mtime_ns)}"
         if tag.get("srcset"):
             parts = []
             for candidate in tag["srcset"].split(","):

@@ -2,6 +2,7 @@
 import json
 import re
 from io import StringIO
+from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
@@ -33,7 +34,7 @@ class SiteCase(TestCase):
     @classmethod
     def setUpClass(cls):
         cls.media = TemporaryDirectory()
-        cls.media_settings = override_settings(MEDIA_ROOT=cls.media.name)
+        cls.media_settings = override_settings(MEDIA_ROOT=Path(cls.media.name))
         cls.media_settings.enable()
         super().setUpClass()
 
@@ -155,6 +156,27 @@ class BrokenBackend:
 
 
 @override_settings(ALLOWED_HOSTS=["testserver"], WAGTAILADMIN_BASE_URL="https://kontturi.example.invalid")
+class SharedLinkTests(SiteCase):
+    def shared(self, url):
+        soup = BeautifulSoup(self.client.get(url).content, "html.parser")
+        return {tag["property"]: tag["content"] for tag in soup.select('meta[property^="og:"]')}
+
+    def test_a_shared_link_shows_title_text_and_picture(self):
+        data = self.shared("/rikosoikeus.html")
+        self.assertIn("Rikosoikeus", data["og:title"])
+        self.assertTrue(data["og:description"])
+        self.assertEqual(data["og:url"], "https://kontturi.example.invalid/rikosoikeus.html")
+        self.assertEqual(self.client.get(data["og:image"].removeprefix("https://kontturi.example.invalid")).status_code, 200)
+        self.assertEqual(self.shared("/in-english.html")["og:locale"], "en_GB")
+
+    def test_every_news_item_has_a_picture_that_exists(self):
+        for article in ArticlePage.objects.live():
+            data = self.shared(article.url)
+            self.assertEqual(data["og:type"], "article")
+            self.assertEqual(self.client.get(data["og:image"].removeprefix("https://kontturi.example.invalid")).status_code, 200, article.title)
+
+
+@override_settings(ALLOWED_HOSTS=["testserver"], WAGTAILADMIN_BASE_URL="https://kontturi.example.invalid")
 class DeliveryTests(SiteCase):
     """Speed, video for iPhones and error pages."""
 
@@ -197,6 +219,15 @@ class DeliveryTests(SiteCase):
         first = self.client.get("/styles.css")
         again = self.client.get("/styles.css", headers={"If-Modified-Since": first["Last-Modified"]})
         self.assertEqual((again.status_code, again.content), (304, b""))
+
+    def test_browser_keeps_files_until_they_change(self):
+        soup = BeautifulSoup(self.client.get("/").content, "html.parser")
+        address = soup.select_one('link[href^="/styles.css"]')["href"]
+        self.assertIn("immutable", self.client.get(address)["Cache-Control"])
+        for other in ("/styles.css", "/styles.css?v=20260912-menu"):
+            self.assertEqual(self.client.get(other)["Cache-Control"], "public, max-age=3600", other)
+        self.assertIn("max-age=86400", self.client.get("/assets/montserrat-400.woff2")["Cache-Control"])
+        self.assertEqual(self.client.get("/site-data.js")["Cache-Control"], "no-cache")
 
     def test_text_is_compressed_but_the_admin_and_images_are_not(self):
         encoding = {"Accept-Encoding": "gzip"}

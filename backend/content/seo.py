@@ -14,6 +14,7 @@ PROFILES = [
     "https://www.instagram.com/asianajotoimisto_kontturi",
     "https://www.linkedin.com/company/attorneys-at-law-kontturi-&-co-ltd-",
 ]
+SHARE_IMAGE = "assets/jakokuva.jpg"
 OFFICE_PAGES = {"index.html", "yhteydenotto.html", "toimipaikat.html", "toimisto.html", "contact.html"}
 NOT_LISTED = {"404.html", "index-tumma.html", "riidanratkaisu.html", "trainee-ohjelma.html"}
 
@@ -87,6 +88,33 @@ def office_description(office):
     return f"Asianajotoimisto Kontturi & Co, {office.name}. {office.street}, {office.postal}. Puhelin {office.phone}. {office.hours}."
 
 
+def share_image(page):
+    """The picture that WhatsApp, LinkedIn and Facebook show beside a link."""
+    if isinstance(page, ArticlePage) and page.show_cover:
+        if page.cover_image:
+            return page.cover_image.file.url
+        if page.cover_asset:
+            return page.cover_asset
+    return SHARE_IMAGE
+
+
+def add_share_data(soup, page):
+    description = soup.find("meta", attrs={"name": "description"})
+    values = {
+        "og:type": "article" if isinstance(page, ArticlePage) else "website",
+        "og:site_name": COMPANY,
+        "og:locale": "en_GB" if soup.html and soup.html.get("lang") == "en" else "fi_FI",
+        "og:title": soup.title.get_text().strip() if soup.title else page.title,
+        "og:description": description.get("content", "") if description else "",
+        "og:url": absolute(public_path(page)),
+        "og:image": absolute(share_image(page)),
+    }
+    for name, value in values.items():
+        if value:
+            soup.head.append(soup.new_tag("meta", attrs={"property": name, "content": value}))
+    soup.head.append(soup.new_tag("meta", attrs={"name": "twitter:card", "content": "summary_large_image"}))
+
+
 def add_search_data(soup, page):
     if getattr(page, "source_file", "") in NOT_LISTED or soup.head is None:
         return
@@ -102,6 +130,7 @@ def add_search_data(soup, page):
         layout = f"{office.original.get('street')}, {office.original.get('postal')}"
         if description and page.search_description in {"", layout}:
             description["content"] = office_description(office)
+    add_share_data(soup, page)
     data = structured_data(page)
     if data:
         tag = soup.new_tag("script", type="application/ld+json")

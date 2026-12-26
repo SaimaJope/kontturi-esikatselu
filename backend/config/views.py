@@ -9,6 +9,8 @@ from django.utils.cache import get_conditional_response
 from django.utils.http import http_date
 from django.views.decorators.http import require_safe
 
+from content.rendering import fingerprint
+
 ROOT_ASSETS = frozenset(path.name for pattern in ("*.css", "*.js") for path in settings.PROJECT_ROOT.glob(pattern))
 SOURCE_EXTENSIONS = {".svg", ".png", ".jpg", ".jpeg", ".webp", ".gif", ".woff2", ".woff", ".mp4", ".ico"}
 UPLOAD_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp"}
@@ -66,14 +68,23 @@ def _file_response(request, root: Path, name: str, extensions):
 
 @require_safe
 def source_asset(request, path):
-    return _file_response(request, settings.PROJECT_ROOT / "assets", path, SOURCE_EXTENSIONS)
+    response = _file_response(request, settings.PROJECT_ROOT / "assets", path, SOURCE_EXTENSIONS)
+    # Pictures and fonts come from the browser's own store. After a day it asks for
+    # a newer file in the background, so a returning visitor never waits for them.
+    response["Cache-Control"] = "public, max-age=86400, stale-while-revalidate=2592000"
+    return response
 
 
 @require_safe
 def root_asset(request, filename):
     if filename not in ROOT_ASSETS:
         raise Http404
-    return _file_response(request, settings.PROJECT_ROOT, filename, {".css", ".js"})
+    response = _file_response(request, settings.PROJECT_ROOT, filename, {".css", ".js"})
+    path = settings.PROJECT_ROOT / filename
+    # The address of a published page's stylesheet or script changes with its content.
+    if response.status_code == 200 and request.GET.get("v") == fingerprint(str(path), path.stat().st_mtime_ns):
+        response["Cache-Control"] = "public, max-age=31536000, immutable"
+    return response
 
 
 @require_safe
