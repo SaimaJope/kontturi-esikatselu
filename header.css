@@ -4,13 +4,14 @@ html { scroll-padding-top: 144px; }
 html {
   --scrollbar-header-bottom: 0px;
   --scrollbar-utility-bottom: 0px;
+  --scrollbar-utility-color: var(--syva, #073a5e); /* Same as .header-utility in ilme.css */
   --scrollbar-header-color: #fff;
   --scrollbar-track-color: #e8e8e8;
 }
 @supports selector(::-webkit-scrollbar) {
   html::-webkit-scrollbar, body::-webkit-scrollbar {
     background: linear-gradient(to bottom,
-      #0a1f33 0 var(--scrollbar-utility-bottom),
+      var(--scrollbar-utility-color) 0 var(--scrollbar-utility-bottom),
       var(--scrollbar-header-color) var(--scrollbar-utility-bottom) var(--scrollbar-header-bottom),
       var(--scrollbar-track-color) var(--scrollbar-header-bottom) 100%);
   }
