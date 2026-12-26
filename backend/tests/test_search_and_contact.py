@@ -98,6 +98,8 @@ class PublicSiteTests(SiteCase):
         self.assertEqual(self.client.get("/lakipalvelut/perhe-ja-perintooikeus")["Location"], "/perhe-ja-perinto.html")
         self.assertEqual(self.client.get("/asiantuntijat/hillevi-kontturi-karvinen")["Location"], "/hillevi-kontturi.html")
         self.assertEqual(self.client.get("/asiantuntijat/poistunut-henkilo")["Location"], "/asiantuntijat.html")
+        guide = "/yhteistyossa/osuuskaupan-asiakasomistaja/asiakasomistajakirjasto/kauppa-ja-sopimusoikeus"
+        self.assertEqual(self.client.get(guide)["Location"], "/osuuskaupan-asiakasomistaja.html")
 
     def test_old_news_lead_to_the_same_news(self):
         articles = [article for article in ArticlePage.objects.live() if "asianajotoimisto.com/uutiset/" in article.source_url]

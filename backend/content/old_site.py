@@ -22,7 +22,8 @@ SERVICES = {
 PEOPLE = {"hillevi-kontturi-karvinen": "hillevi-kontturi"}
 PARTNERS = {"osuuskaupan-asiakasomistaja": "osuuskaupan-asiakasomistaja", "yritysjuristi": "yritysjuristi"}
 # Old section -> its new main page. An old address without a page of its own
-# (a removed service, a person who has left) leads to the main page.
+# (a removed service, a person who has left) leads to the main page, and a page
+# below another one (a partner's guides) leads to the page above it.
 SECTIONS = {
     "lakipalvelut": "palvelut",
     "asiantuntijat": "asiantuntijat",
