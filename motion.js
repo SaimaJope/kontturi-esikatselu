@@ -27,7 +27,11 @@ if (heroVideo && heroMotionToggle) {
       updateControl();
       return;
     }
-    if (!heroVideo.getAttribute('src')) heroVideo.src = heroVideo.dataset.src;
+    if (!heroVideo.getAttribute('src')) {
+      // Phones get a file cropped to the part they show. Same limit as the phone poster.
+      const phone = heroVideo.dataset.srcPuhelin && matchMedia('(max-width: 440px)').matches;
+      heroVideo.src = phone ? heroVideo.dataset.srcPuhelin : heroVideo.dataset.src;
+    }
     heroVideo.muted = true;
     heroVideo.play().catch(error => {
       if (request !== playRequest) return;
