@@ -417,5 +417,5 @@ class DeliveryTests(SimpleTestCase):
             target.mkdir(parents=True)
             (target / "x-480.webp").write_bytes(picture_bytes((480, 320), kind="WEBP"))
             response = self.client.get("/assets/koot/news/x-480.webp")
-            self.assertEqual((response.status_code, response["Content-Type"], response["Cache-Control"]), (200, "image/webp", "public, max-age=3600"))
+            self.assertEqual((response.status_code, response["Content-Type"], response["Cache-Control"]), (200, "image/webp", "public, max-age=86400, stale-while-revalidate=2592000"))
             response.close()
