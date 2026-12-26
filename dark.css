@@ -130,6 +130,7 @@ a:hover { color:#b6ddf8; }
 @supports selector(::-webkit-scrollbar) {
   html[data-theme="dark"] {
     scrollbar-color: auto;
+    --scrollbar-utility-color: #111920;
     --scrollbar-header-color: #0b0f13;
     --scrollbar-track-color: #0c0f13;
   }
